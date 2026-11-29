@@ -31,7 +31,9 @@ The assessment form sends enquiries to a dedicated Google Apps Script web app. T
 4. Choose **Deploy → New deployment → Web app**. Select **Me** under **Execute as** and **Anyone** under **Who has access** so visitors can submit without a Google login. For an existing deployment, use **Deploy → Manage deployments → Edit → New version** to retain the same URL. Keep the spreadsheet sharing private. Copy the web app URL ending in `/exec`. [Google Apps Script web app deployment](https://developers.google.com/apps-script/guides/web)
 5. Set `enquiryEndpoint` in `config.js` to that `/exec` URL and rebuild using `npm run build`. Test the form on the preview with a synthetic enquiry, verify that one row appears in `Leads`, then publish the configured site and repeat the check on the public origin.
 
-An empty `enquiryEndpoint` keeps the preview in download mode. Update the public privacy information with the actual operator identity, contact details and retention arrangements before accepting enquiries. The prepared Sheets integration stores names, contact details and review information for assessment follow-up. Keep spreadsheet credentials in Google and use only the public web app URL in `config.js`.
+An empty `enquiryEndpoint` keeps the preview in download mode. The privacy notice uses `support@reviewresolve.co.uk` for enquiries about personal information. Verify that the address receives mail before enabling public submissions. Keep spreadsheet credentials in Google and use only the public web app URL in `config.js`.
+
+Review the `Leads` tab regularly and remove assessment-only enquiries within 90 days of receipt. Keep any required paid work records under the applicable service and business retention arrangements.
 
 ## Domain and publication
 
