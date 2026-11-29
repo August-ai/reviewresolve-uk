@@ -8,40 +8,59 @@ const source = readFileSync(path.join(__dirname, 'Code.gs'), 'utf8');
 const properties = new Map();
 const cache = new Map();
 const rows = [];
+const timestampNotes = new Map();
 let sheetExists = false;
 let canLock = true;
 let locked = false;
 let failWrite = false;
 let flushed = false;
+let maxRows = 2;
 const sheet = {
   getMaxColumns: () => 26,
+  getMaxRows: () => maxRows,
   getLastRow: () => rows.length,
+  insertRowsAfter(after, count) {
+    assert.ok(locked);
+    assert.equal(after, maxRows);
+    maxRows += count;
+  },
   setFrozenRows: count => assert.equal(count, 1),
   getRange(row, column, length, columns = 1) {
     const start = row - 1;
     const offset = column - 1;
+    assert.ok(start + length <= maxRows, 'The range must fit within the sheet grid');
     return {
       getValues: () => rows.slice(start, start + length).map(r => r.slice(offset, offset + columns)),
-      setValues: headers => {
-        assert.equal(row, 1);
-        assert.equal(rows.length, 0);
-        rows.push(Array.from(headers[0]));
+      getValue: () => rows[start]?.[offset] ?? '',
+      getNotes() {
+        assert.equal(column, 1);
+        assert.equal(columns, 1);
+        return Array.from({ length }, (_, index) => [timestampNotes.get(row + index) ?? '']);
       },
-      createTextFinder(id) {
-        return {
-          matchEntireCell(whole) {
-            assert.equal(whole, true);
-            return { findNext: () => rows.slice(start, start + length).find(r => r[offset] === id) };
-          }
-        };
+      setNote(note) {
+        assert.ok(locked);
+        assert.equal(column, 1);
+        assert.equal(length, 1);
+        assert.equal(columns, 1);
+        timestampNotes.set(row, note);
+        flushed = false;
+      },
+      setValues(values) {
+        assert.equal(column, 1);
+        assert.equal(length, 1);
+        assert.equal(columns, 8);
+        assert.equal(row, rows.length + 1);
+        assert.equal(values.length, 1);
+        assert.equal(values[0].length, columns);
+        if (row > 1) {
+          assert.ok(locked);
+          assert.ok(timestampNotes.has(row) && flushed, 'Persist the request note before writing lead values');
+          if (failWrite) throw new Error('Simulated unavailable storage');
+        }
+        rows.push(Array.from(values[0]));
+        flushed = false;
       }
     };
-  },
-  appendRow(row) {
-    assert.ok(locked);
-    if (failWrite) throw new Error('Simulated unavailable storage');
-    rows.push(Array.from(row));
-    flushed = false;
   }
 };
 const spreadsheet = {
@@ -121,6 +140,10 @@ const payload = {
   status: 'untrusted input',
   spreadsheetId: 'untrusted input'
 };
+const headers = [
+  'Received time', 'Service + number of reviews', 'Name', 'Business name',
+  'Email', 'Business link', 'Review link', 'Additional context'
+];
 const post = (fields, type = 'application/x-www-form-urlencoded;charset=UTF-8') =>
   JSON.parse(context.doPost({ postData: { length: 600, type }, parameter: fields }));
 
@@ -129,11 +152,7 @@ assert.deepEqual(post(payload), { result: 'error', code: 'unavailable' });
 context.setupReviewResolve();
 context.setupReviewResolve();
 assert.equal(properties.get('REVIEWRESOLVE_SPREADSHEET_ID'), 'mock-spreadsheet');
-assert.deepEqual(rows[0], [
-  'Reference', 'Received at (UTC)', 'Status', 'Full name', 'Business name', 'Email address',
-  'Phone number', 'Review count', 'Google profile or review URL', 'Review concern', 'Review links',
-  'Additional context', 'Source'
-]);
+assert.deepEqual(rows[0], headers);
 assert.equal(rows.length, 1);
 
 for (const invalid of [
@@ -148,11 +167,11 @@ assert.equal(rows.length, 1);
 const success = { result: 'success', reference: payload.request_id };
 assert.deepEqual(post(payload), success);
 assert.ok(flushed && !locked);
-assert.equal(rows[1][0], payload.request_id);
-assert.equal(new Date(rows[1][1]).toISOString(), rows[1][1]);
-assert.deepEqual(rows[1].slice(2), [
-  'New', payload.full_name, "'=Example Store", payload.email_address, "'+44 7700 900123", 2,
-  payload.review_url, payload.concern_category, payload.review_links, payload.reason, 'ReviewResolve.co.uk'
+assert.equal(timestampNotes.get(2), payload.request_id);
+assert.equal(new Date(rows[1][0]).toISOString(), rows[1][0]);
+assert.deepEqual(rows[1].slice(1), [
+  'Google review removal · 2 reviews', payload.full_name, "'=Example Store", payload.email_address,
+  payload.review_url, payload.review_links, payload.reason
 ]);
 assert.deepEqual(post(payload), success);
 assert.equal(rows.length, 2);
@@ -165,25 +184,33 @@ failWrite = true;
 assert.deepEqual(post(other), { result: 'error', code: 'unavailable' });
 assert.equal(locked, false);
 assert.equal(rows.length, 2);
+assert.equal(maxRows, 3);
+assert.equal(timestampNotes.get(3), other.request_id);
 failWrite = false;
+assert.deepEqual(post({ ...other, review_count: '1' }), { result: 'success', reference: other.request_id });
+assert.equal(rows.length, 3);
+assert.equal(rows[2][1], 'Google review removal · 1 review');
+assert.deepEqual(post(other), { result: 'success', reference: other.request_id });
+assert.equal(rows.length, 3);
 cache.clear();
 for (let suffix = 1; suffix <= 5; suffix++) {
   const reference = '1e286afe-8ec3-44a4-9228-149fefd145c' + suffix;
   assert.deepEqual(post({ ...payload, request_id: reference }), { result: 'success', reference });
 }
-assert.deepEqual(post(other), { result: 'error', code: 'throttled' });
-assert.equal(rows.length, 7);
+const unrecorded = { ...other, request_id: '1e286afe-8ec3-44a4-9228-149fefd145b9' };
+assert.deepEqual(post(unrecorded), { result: 'error', code: 'throttled' });
+assert.equal(rows.length, 8);
 assert.deepEqual(post(payload), success);
-assert.equal(rows.length, 7);
+assert.equal(rows.length, 8);
 
 rows[0][0] = 'Different schema';
-assert.throws(() => context.setupReviewResolve(), /different header row/);
+assert.throws(() => context.setupReviewResolve(), /header/i);
 assert.equal(rows[0][0], 'Different schema');
 assert.deepEqual(post(other), { result: 'error', code: 'unavailable' });
 console.log('Passed: setup, lead validation, fixed sheet, literal text, duplicate retries, rate limits and write failures.');
 
 async function checkFormRetry() {
-  rows[0][0] = 'Reference';
+  rows[0][0] = headers[0];
   cache.clear();
   const startingRows = rows.length;
   const selector = id => elements.get(id);

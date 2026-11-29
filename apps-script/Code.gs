@@ -1,19 +1,14 @@
 const LEADS_TAB = 'Leads';
 const SHEET_PROPERTY = 'REVIEWRESOLVE_SPREADSHEET_ID';
 const LEAD_HEADERS = [
-  'Reference',
-  'Received at (UTC)',
-  'Status',
-  'Full name',
+  'Received time',
+  'Service + number of reviews',
+  'Name',
   'Business name',
-  'Email address',
-  'Phone number',
-  'Review count',
-  'Google profile or review URL',
-  'Review concern',
-  'Review links',
-  'Additional context',
-  'Source'
+  'Email',
+  'Business link',
+  'Review link',
+  'Additional context'
 ];
 const TEXT_LIMITS = {
   full_name: 120,
@@ -82,8 +77,7 @@ function doPost(event) {
     if (!sheet || !hasLeadHeaders_(sheet)) return json_({ result: 'error', code: 'unavailable' });
 
     const lastRow = sheet.getLastRow();
-    // A retry with the same request ID must never append a second row.
-    if (lastRow > 1 && sheet.getRange(2, 1, lastRow - 1).createTextFinder(lead.request_id).matchEntireCell(true).findNext()) {
+    if (hasSavedLead_(sheet, lastRow, lead.request_id)) {
       return json_({ result: 'success', reference: lead.request_id });
     }
 
@@ -91,21 +85,21 @@ function doPost(event) {
       return json_({ result: 'error', code: 'throttled' });
     }
 
-    sheet.appendRow([
-      lead.request_id,
+    const row = lastRow + 1;
+    if (row > sheet.getMaxRows()) sheet.insertRowsAfter(lastRow, 1);
+    // Record the reference first so a lost response cannot duplicate a saved lead.
+    sheet.getRange(row, 1, 1, 1).setNote(lead.request_id);
+    SpreadsheetApp.flush();
+    sheet.getRange(row, 1, 1, LEAD_HEADERS.length).setValues([[
       new Date().toISOString(),
-      'New',
+      'Google review removal · ' + lead.review_count + (lead.review_count === 1 ? ' review' : ' reviews'),
       textCell_(lead.full_name),
       textCell_(lead.business_name),
       textCell_(lead.email_address),
-      textCell_(lead.phone_number),
-      lead.review_count,
       textCell_(lead.review_url),
-      textCell_(lead.concern_category),
       textCell_(lead.review_links),
-      textCell_(lead.reason),
-      'ReviewResolve.co.uk'
-    ]);
+      textCell_(lead.reason)
+    ]]);
     SpreadsheetApp.flush();
     return json_({ result: 'success', reference: lead.request_id });
   } catch (error) {
@@ -115,6 +109,13 @@ function doPost(event) {
   } finally {
     if (locked) lock.releaseLock();
   }
+}
+
+function hasSavedLead_(sheet, lastRow, requestId) {
+  if (lastRow < 2) return false;
+  const notes = sheet.getRange(2, 1, lastRow - 1, 1).getNotes();
+  // A note on its own can remain after a failed write. Confirm the timestamp exists.
+  return notes.some(([note], index) => note === requestId && sheet.getRange(index + 2, 1, 1, 1).getValue() !== '');
 }
 
 function validateLead_(event) {

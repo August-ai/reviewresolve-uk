@@ -23,6 +23,6 @@ for (const page of pages) {
 }
 const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 assert.match(home, /£29/); assert.match(home, /£99/); assert.match(home, /£285/);
-assert.match(home, /Luke Hapher/); assert.match(home, /ReviewRemoval customer/);
+assert.match(home, /Luke Hapher/); assert.match(home, /A great team to have on your side\./);
 assert.ok(!/5,000|4\.9\/5|Canadian Owned|1–2 weeks/.test(home), 'No unverified cross-brand statistics');
 console.log(`Passed: JavaScript syntax, page structure, ${checked} local links/assets, UK pricing and testimonial attribution.`);
