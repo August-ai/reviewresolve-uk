@@ -39,10 +39,8 @@
   margin-right: 9px;
   color: #748799;
 }
-.resource-breadcrumb a,
-.resource-panel-link,
-.resource-contents a,
-.resource-prose a:not(.button) {
+.resource-breadcrumb a { color: var(--blue); }
+.resource-prose :is(p:not(.resource-related), li, figcaption, td, th) a:not(.button, .resource-link) {
   text-decoration: underline;
   text-underline-offset: .2em;
   text-decoration-thickness: 1px;
@@ -163,9 +161,10 @@
 .resource-prose ul { padding-left: 1.3em; }
 .resource-prose li + li { margin-top: 9px; }
 .resource-prose a:not(.button) { color: var(--blue); }
-.resource-prose a:hover,
+.resource-prose a:not(.button):hover,
 .resource-contents a:hover,
-.resource-breadcrumb a:hover { text-decoration-thickness: 2px; }
+.resource-breadcrumb a:hover { color: var(--green-dark); }
+.resource-panel-link:hover { color: #d9edff; }
 .resource-prose .resource-link {
   display: inline-block;
   margin-top: 12px;
@@ -226,31 +225,63 @@
 .resource-action h3 { margin: 0; }
 .resource-action .button { margin-top: 16px; }
 .resource-related { font-size: .94rem; }
+.worksheet-inputs {
+  margin-top: 24px;
+  padding: clamp(15px, 3vw, 25px);
+  border: 1px solid var(--article-line);
+  border-top: 3px solid var(--blue);
+  border-radius: 4px;
+  background: #f7fafc;
+}
 .worksheet-fields {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px 18px;
-  margin-block: 18px;
+  gap: 14px 18px;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
-.worksheet-field > span {
+.worksheet-fields + .worksheet-fields { margin-top: 22px; }
+.worksheet-fields legend {
+  margin-bottom: 10px;
+  padding: 0;
+  color: var(--navy);
+  font-size: 1.02rem;
+  font-weight: 690;
+}
+.worksheet-field { min-inline-size: 0; }
+.worksheet-field label {
   display: block;
-  font-size: .91rem;
+  margin-bottom: 5px;
   font-weight: 600;
+  font-size: .88rem;
+  line-height: 1.42;
   color: var(--navy);
 }
 .worksheet-entry {
-  min-height: 4.2em;
-  margin-top: 5px;
-  padding: 8px 10px;
+  display: block;
+  width: 100%;
+  min-inline-size: 0;
+  min-height: 44px;
+  padding: 8px 11px;
   border: 1px solid #8294a4;
-  border-radius: 2px;
+  border-radius: 3px;
   background: #fff;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-  cursor: text;
+  color: var(--navy);
+  font: 1rem/1.48 var(--sans);
 }
+.worksheet-entry:is(textarea) { resize: vertical; }
+.worksheet-entry::placeholder { color: #536679; opacity: 1; }
+.worksheet-tools { margin-top: 17px; }
+.worksheet-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.worksheet-actions .button { gap: 9px; min-height: 44px; padding: 10px 15px; }
+.worksheet-actions .worksheet-secondary { background: #fff; color: var(--blue); }
+.worksheet-actions .worksheet-secondary:hover { background: #edf4fa; color: var(--green-dark); }
+.resource-prose .worksheet-status { margin: 0; font-size: .89rem; }
+.resource-prose .worksheet-status:not(:empty) { margin-top: 8px; }
 .worksheet-attribution,
-.worksheet-print[hidden] { display: none; }
+.worksheet-print-fields { display: none; }
 
 @media (max-width: 820px) {
   .resource-layout { grid-template-columns: minmax(140px, .6fr) minmax(0, 1.8fr); gap: 26px; }
@@ -266,18 +297,20 @@
   .resource-contents ul { display: flex; flex-wrap: wrap; gap: 2px 18px; }
   .resource-credit { margin-top: 8px; }
 }
+@media (max-width: 540px) {
+  .worksheet-fields { grid-template-columns: 1fr; }
+}
 @media (max-width: 430px) {
   .resource-intro h1 { font-size: 2.22rem; }
   .resource-table th { padding-inline: 3px; font-size: .82rem; }
   .resource-table td { padding-inline: 3px; }
   .resource-table td { font-size: .95rem; }
-  .worksheet-fields { grid-template-columns: 1fr; }
 }
 @media print {
   .resource-page { color: #000; background: #fff; font: 10pt/1.32 sans-serif; }
   .resource-page .utility, .resource-page .masthead, .resource-page .site-colophon,
   .resource-page .skip-link, .resource-rail, .resource-breadcrumb, .resource-action,
-  .resource-related, .worksheet-print { display: none; }
+  .resource-related, .worksheet-tools { display: none; }
   .resource-page .container { width: 100%; }
   .resource-intro, .resource-layout { display: block; padding: 0; }
   .resource-panel { margin-top: 10pt; border: 1px solid #888; }
@@ -288,9 +321,27 @@
   .worksheet-edition .resource-header,
   .worksheet-edition .resource-prose > :not(#worksheet) { display: none; }
   .worksheet-edition #worksheet { border: 0; padding: 0; margin: 0; }
+  .worksheet-inputs { padding: 0; border: 0; background: #fff; }
   .worksheet-fields { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12pt; }
   .worksheet-field { break-inside: avoid; }
-  .worksheet-field > span { font-size: 10pt; }
-  .worksheet-entry { min-height: 51pt; border-color: #888; }
+  .worksheet-field label, .worksheet-entry { font-size: 10pt; }
+  .worksheet-entry { min-height: 32pt; border-color: #888; color: #000; }
+  #worksheet[data-print-notes] .worksheet-inputs { display: none; }
+  #worksheet[data-print-notes] .worksheet-print-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12pt;
+    margin: 12pt 0 0;
+  }
+  .worksheet-print-fields div { break-inside: avoid; }
+  .worksheet-print-fields dt { margin-bottom: 3pt; font-weight: 700; }
+  .worksheet-print-fields dd {
+    min-height: 47pt;
+    margin: 0;
+    padding: 6pt;
+    border: 1px solid #888;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
   .worksheet-attribution { display: block; font-size: 9pt; }
 }

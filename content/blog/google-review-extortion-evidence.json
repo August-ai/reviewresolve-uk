@@ -1,7 +1,8 @@
 {
   "slug": "google-review-extortion-evidence",
-  "published": "2026-11-29",
+  "published": "2026-04-29",
   "updated": "2026-11-29",
+  "updateNote": "Added what to record if Google temporarily pauses new reviews during an extortion incident.",
   "title": "Someone Offered to Delete Our One-Star Reviews for Money. What Evidence Should We Keep?",
   "description": "Received a demand to pay for removing Google reviews? Save the message, link it to the right reviews and prepare Google's merchant extortion report.",
   "category": "Policy and evidence",
@@ -85,6 +86,10 @@
       "blocks": [
         {
           "type": "p",
+          "text": "Google announced in April 2026 that when it detects a spike in spam reviews, it can remove fake content, pause new submissions and notify the profile owner. If your listing shows a pause, record the notice and which review links are still visible. Submit the direct demand and its supporting evidence through the merchant extortion form so Google can assess the wider incident."
+        },
+        {
+          "type": "p",
           "text": "Write a short chronology with the branch name and Google listing link, the first time you noticed the reviews, and the first time you received the demand. State exactly what was demanded and how you were contacted. Attach the messages through the official form. Store the evidence securely with access limited to the people responsible for the report."
         },
         {
@@ -100,6 +105,11 @@
     }
   ],
   "sources": [
+    {
+      "title": "Google Maps — new protections against review scams",
+      "url": "https://blog.google/products-and-platforms/products/maps/new-ways-were-protecting-businesses-on-maps/",
+      "note": "Describes how Google can pause contributions and alert a business following a spam spike."
+    },
     {
       "title": "Google’s merchant extortion report",
       "url": "https://support.google.com/business/contact/merchant_extortion"

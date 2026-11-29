@@ -1,7 +1,8 @@
 {
   "slug": "google-review-appeal-finished",
-  "published": "2026-11-29",
+  "published": "2025-11-12",
   "updated": "2026-11-29",
+  "updateNote": "Explained why an escalated status may remain visible after Google sends a final decision.",
   "title": "Our one-time Google review appeal is finished. What should we check before paying anyone else?",
   "description": "Confirm the appeal outcome, check what has changed and use a written scope to evaluate paid Google review help after a completed appeal.",
   "category": "Hiring and pricing",
@@ -17,6 +18,10 @@
     {
       "title": "Read the outcome and match it to the review",
       "blocks": [
+        {
+          "type": "p",
+          "text": "Keep the final email even if the dashboard still shows the appeal as escalated. Google says that status can remain visible when it decides to keep the review. Use the email, the review link and what appears on the listing to verify the outcome before paying anyone to check the same decision."
+        },
         {
           "type": "p",
           "text": "Use the authorised Business Profile account to check the original case in Google's Reviews Management Tool. Find the result email that matches the branch and review. Google says a review it decides is compliant can stay live, with the tool still showing the escalated status directing you to email. A screenshot of that status alone cannot tell you whether a decision has arrived."

@@ -1,7 +1,8 @@
 {
   "slug": "google-review-affiliate-link",
-  "published": "2026-11-29",
+  "published": "2024-04-18",
   "updated": "2026-11-29",
+  "updateNote": "Clarified how Google’s review rules apply to incentivised content and why UK disclosure is a separate question.",
   "title": "A customer’s Google review contains an affiliate link. When is it promotional?",
   "description": "Assess a product mention, referral code or sales link in a Google review and report the passage that raises a policy concern.",
   "category": "Policy and evidence",
@@ -17,6 +18,10 @@
     {
       "title": "Read the line around the link",
       "blocks": [
+        {
+          "type": "p",
+          "text": "Check whether the link earns a commission, redirects to a seller or represents a deal offered in exchange for posting. Google’s review policy prohibits offers of payment, discounts or gifts tied to publishing or changing a review. UK consumer reviews guidance also addresses concealed incentives. In a Google report, explain what the review actually asks a reader to do and what you can verify about any reward."
+        },
         {
           "type": "p",
           "text": "Record the part of the review that points readers elsewhere and any nearby call to buy, book or use a code. A page address with a long string of parameters can be tracking for many reasons. If all you can see is the link, tell Google it is a link. If there is also a discount offer or an instruction to buy from the reviewer, record those visible facts."
@@ -92,6 +97,11 @@
     }
   ],
   "sources": [
+    {
+      "title": "Competition and Markets Authority — fake and incentivised reviews guidance",
+      "url": "https://www.gov.uk/government/publications/fake-reviews",
+      "note": "Explains the consumer review rules for businesses and review publishers in the UK."
+    },
     {
       "title": "Google Maps content policy",
       "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",

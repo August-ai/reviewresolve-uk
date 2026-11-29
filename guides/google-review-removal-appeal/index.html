@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="/design.css">
   <link rel="stylesheet" href="/resource-pages.css">
   <script src="/app.js" defer></script>
+  <script src="/guides/google-review-removal-appeal/worksheet.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -168,24 +169,63 @@
 
         <section id="worksheet" class="resource-worksheet">
           <h2>Review appeal worksheet</h2>
-          <p>Use one sheet per review. Enter short notes in the boxes, or print a blank copy to complete by hand. Entries stay in this tab. Use your browser’s Print or Save as PDF option before leaving if you want to keep a copy.</p>
-          <p>Use public links and redact personal details. For a clinic or practice, keep patient names and appointment records out of the worksheet.</p>
-          <div class="worksheet-fields">
-              <div class="worksheet-field"><span id="worksheet-field-1">Business listing or branch</span><div contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-labelledby="worksheet-field-1" class="worksheet-entry" spellcheck="false"></div></div>
-              <div class="worksheet-field"><span id="worksheet-field-2">Review link or public reference</span><div contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-labelledby="worksheet-field-2" class="worksheet-entry" spellcheck="false"></div></div>
-              <div class="worksheet-field"><span id="worksheet-field-3">Date reported</span><div contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-labelledby="worksheet-field-3" class="worksheet-entry" spellcheck="false"></div></div>
-              <div class="worksheet-field"><span id="worksheet-field-4">Current report status</span><div contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-labelledby="worksheet-field-4" class="worksheet-entry" spellcheck="false"></div></div>
-              <div class="worksheet-field"><span id="worksheet-field-5">Wording or rating at issue</span><div contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-labelledby="worksheet-field-5" class="worksheet-entry" spellcheck="false"></div></div>
-              <div class="worksheet-field"><span id="worksheet-field-6">Relevant Google policy</span><div contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-labelledby="worksheet-field-6" class="worksheet-entry" spellcheck="false"></div></div>
-              <div class="worksheet-field"><span id="worksheet-field-7">Supporting public evidence and dates</span><div contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-labelledby="worksheet-field-7" class="worksheet-entry" spellcheck="false"></div></div>
-              <div class="worksheet-field"><span id="worksheet-field-8">What remains uncertain</span><div contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-labelledby="worksheet-field-8" class="worksheet-entry" spellcheck="false"></div></div>
+          <p>Use one worksheet per review. Fill in what you know and save a copy before leaving. Your notes stay in this tab.</p>
+          <p>Use public links and remove private details, including patient names and appointment records.</p>
+          <div class="worksheet-inputs">
+            <fieldset class="worksheet-fields">
+              <legend>Review and report</legend>
+              <div class="worksheet-field">
+                <label for="worksheet-branch">Business listing or branch</label>
+                <input id="worksheet-branch" class="worksheet-entry" type="text" autocomplete="off" maxlength="240">
+              </div>
+              <div class="worksheet-field">
+                <label for="worksheet-review">Review link or public reference</label>
+                <input id="worksheet-review" class="worksheet-entry" type="text" autocomplete="off" spellcheck="false" maxlength="2048">
+              </div>
+              <div class="worksheet-field">
+                <label for="worksheet-date">Date reported</label>
+                <input id="worksheet-date" class="worksheet-entry" type="date" autocomplete="off">
+              </div>
+              <div class="worksheet-field">
+                <label for="worksheet-stage">Current report status</label>
+                <select id="worksheet-stage" class="worksheet-entry" autocomplete="off">
+                  <option value="">Select if known</option>
+                  <option value="pending">Decision pending</option>
+                  <option value="declined">No policy violation</option>
+                  <option value="escalated">Escalated – check your email</option>
+                  <option value="final">Final decision received</option>
+                </select>
+              </div>
+            </fieldset>
+            <fieldset class="worksheet-fields">
+              <legend>Evidence for the appeal</legend>
+              <div class="worksheet-field">
+                <label for="worksheet-wording">Wording or rating at issue</label>
+                <textarea id="worksheet-wording" class="worksheet-entry" rows="3" maxlength="2000" placeholder="Quote only the relevant part."></textarea>
+              </div>
+              <div class="worksheet-field">
+                <label for="worksheet-policy">Relevant Google policy</label>
+                <textarea id="worksheet-policy" class="worksheet-entry" rows="3" maxlength="2000" placeholder="Name the rule and explain why it applies."></textarea>
+              </div>
+              <div class="worksheet-field">
+                <label for="worksheet-evidence">Supporting public evidence and dates</label>
+                <textarea id="worksheet-evidence" class="worksheet-entry" rows="3" maxlength="3000" placeholder="Add public links and what each one shows."></textarea>
+              </div>
+              <div class="worksheet-field">
+                <label for="worksheet-uncertain">What remains uncertain</label>
+                <textarea id="worksheet-uncertain" class="worksheet-entry" rows="3" maxlength="2000" placeholder="Record what you could not verify."></textarea>
+              </div>
+            </fieldset>
           </div>
-          <button type="button" class="button worksheet-print" hidden>Print worksheet</button>
-          <script>
-            const printWorksheet = document.querySelector('.worksheet-print');
-            printWorksheet.hidden = false;
-            printWorksheet.addEventListener('click', () => window.print());
-          </script>
+          <div class="worksheet-tools" hidden>
+            <div class="worksheet-actions">
+              <button type="button" class="button" data-worksheet-download>Download notes <span aria-hidden="true">↓</span></button>
+              <button type="button" class="button worksheet-secondary" data-worksheet-copy hidden>Copy notes</button>
+              <button type="button" class="button worksheet-secondary" data-worksheet-print>Print or save as PDF</button>
+            </div>
+            <p class="worksheet-status" role="status"></p>
+          </div>
+          <noscript><p>Use your browser’s print command to save a copy or print a blank worksheet.</p></noscript>
           <p class="worksheet-attribution">ReviewResolve · UK business review appeal worksheet</p>
         </section>
 
@@ -213,5 +253,6 @@
       <div><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div>
     </div>
   </footer>
+  <a class="button floating-prices" href="/#pricing">Google Removal Prices <span aria-hidden="true">↗</span></a>
 </body>
 </html>

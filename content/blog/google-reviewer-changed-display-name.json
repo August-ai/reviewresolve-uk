@@ -1,6 +1,7 @@
 {
-  "published": "2026-11-29",
+  "published": "2026-08-18",
   "updated": "2026-11-29",
+  "updateNote": "Added Google’s current guidance on public display names across Maps and Search.",
   "slug": "google-reviewer-changed-display-name",
   "brief": 49,
   "title": "A Google reviewer changed their display name after we reported them. Can we still find the review?",
@@ -17,6 +18,10 @@
     {
       "title": "Match the item before interpreting the change",
       "blocks": [
+        {
+          "type": "p",
+          "text": "Google lets people contribute using their account name and photo or a custom public name and photo. A custom name or photo changed in Maps also updates in Search. When you compare captures from both places, use the review link, listing and exact wording as identifiers. Save any impersonation or other policy issue separately from the name change."
+        },
         {
           "type": "p",
           "text": "Open the original review from the case note and check that it points to the right Business Profile. A branch’s general Maps link may open the page without identifying the individual contribution. Look for the original report date, rating and a short excerpt that helps distinguish it from other reviews. Open Google’s Reviews Management Tool using the account associated with the business profile and check which item the tool shows."

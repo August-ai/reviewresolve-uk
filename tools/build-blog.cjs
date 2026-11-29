@@ -4,7 +4,8 @@ const assert = require('node:assert/strict');
 
 const root = path.resolve(__dirname, '..');
 const origin = 'https://reviewresolve.co.uk';
-const author = 'ReviewResolve editorial team';
+const editorial = '/blog/editorial/';
+const editorialAuthor = { type: 'Organization', name: 'ReviewResolve editorial team', path: editorial };
 const check = process.argv.includes('--check');
 const outputs = new Map();
 const categories = [
@@ -34,16 +35,39 @@ const dataFor = post => '/blog/media/' + post.slug + '.csv';
 const link = (href, label) => '<a href="' + escape(href) + '">' + escape(label) + '</a>';
 const p = text => '<p>' + escape(text) + '</p>';
 const write = (file, value) => outputs.set(file, value.trim() + '\n');
+const contributorNames = JSON.parse(fs.readFileSync(path.join(root, 'content', 'blog-contributors.json'), 'utf8'));
+const contributors = new Map(Object.entries(contributorNames));
+const names = new Set();
+for (const [id, name] of contributors) {
+  assert.match(id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'Invalid contributor ID');
+  assert.ok(typeof name === 'string' && name.trim() === name && name, id + ' needs a display name');
+  assert.ok(!names.has(name.toLowerCase()), 'Duplicate contributor name: ' + name);
+  names.add(name.toLowerCase());
+}
+const articleAuthor = post => post.contributor
+  ? { type: 'Person', name: contributors.get(post.contributor), path: editorial + '#contributor-' + post.contributor }
+  : editorialAuthor;
 const contentDir = path.join(root, 'content', 'blog');
 const posts = fs.readdirSync(contentDir).filter(name => name.endsWith('.json')).map(name => {
   const post = JSON.parse(fs.readFileSync(path.join(contentDir, name), 'utf8'));
   assert.match(post.slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
   assert.equal(name, post.slug + '.json');
-  for (const date of [post.published, post.updated]) {
-    assert.match(date, /^\d{4}-\d{2}-\d{2}$/);
+  if (post.contributor !== undefined) {
+    assert.ok(contributors.has(post.contributor), post.slug + ' has an unrecognised contributor');
+  }
+  const dates = post.updated === undefined ? [post.published] : [post.published, post.updated];
+  for (const date of dates) {
+    assert.match(date, /^\d{4}-\d{2}-\d{2}$/, post.slug + ' needs dates in YYYY-MM-DD format');
     assert.equal(new Date(date).toISOString().slice(0, 10), date);
   }
-  assert.ok(post.updated >= post.published, post.slug + ' dates');
+  if (post.updated !== undefined) {
+    assert.ok(post.updated >= post.published, post.slug + ' update predates publication');
+    if (post.updated === post.published) delete post.updated;
+  }
+  if (post.updateNote !== undefined) {
+    assert.ok(post.updated && typeof post.updateNote === 'string' && post.updateNote.trim(),
+      post.slug + ' needs a later update date and a short description of the revision');
+  }
   assert.ok(categories.some(([title]) => title === post.category), post.slug + ' category');
   for (const text of [post.title, post.description, post.audience, post.lead, post.visual.alt]) {
     assert.ok(typeof text === 'string' && text.trim(), post.slug + ' needs complete editorial metadata');
@@ -138,6 +162,7 @@ ${body}
     <p>Professional Google review removal.<br>Exclusively for UK businesses.</p>
     <div><a href="/guides/">Review help directory</a><a href="/blog/">Blog</a><a href="/#assessment">Free assessment</a></div>
   </div><div class="container footer-bottom"><span>© 2026 ReviewResolve</span><p>Independent of Google. Google decides individual reports and appeals.</p><div><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></div></footer>
+  <a class="button floating-prices" href="/#pricing">Google Removal Prices <span aria-hidden="true">↗</span></a>
 </body>
 </html>`;
 }
@@ -185,6 +210,7 @@ const byHref = new Map(posts.map(post => [urlFor(post), post]));
 const poster = { '@id': origin + '/#organisation' };
 
 for (const post of posts) {
+  const author = articleAuthor(post);
   const href = urlFor(post);
   const task = tasks.get(catalog.articles[post.slug].task);
   const sections = post.sections.map((section, i) => ({
@@ -201,7 +227,8 @@ for (const post of posts) {
         <p class="blog-category">${link(directoryPath + taskFragment(task.id), task.title)} <span>·</span> ${escape(post.audience)}</p>
         <h1>${escape(post.title)}</h1>
         <p class="blog-deck">${escape(post.lead)}</p>
-        <div class="blog-byline"><span>By <a href="/blog/editorial/">${author}</a></span><span>Published ${time(post.published)}</span><span>Last updated ${time(post.updated)}</span></div>
+        <div class="blog-byline"><span>By ${link(author.path, author.name)}</span><span>Published ${time(post.published)}</span>${post.updated ? `<span>Last updated ${time(post.updated)}</span>` : ''}</div>${post.updateNote ? `
+        <p class="blog-update-note"><strong>In this update</strong> ${escape(post.updateNote)}</p>` : ''}
       </header>
       <figure class="blog-lead-art"><img src="${imageFor(post)}" width="1200" height="630" alt="${escape(post.visual.alt)}" fetchpriority="high"></figure>
       <div class="blog-article-layout">
@@ -226,7 +253,7 @@ for (const post of posts) {
       '@type': 'BlogPosting', '@id': origin + href + '#article', headline: post.title,
       description: post.description, image: origin + imageFor(post), inLanguage: 'en-GB',
       datePublished: post.published, dateModified: post.updated,
-      author: { '@type': 'Organization', name: author, url: origin + '/blog/editorial/' },
+      author: { '@type': author.type, name: author.name, url: origin + author.path },
       publisher: poster, mainEntityOfPage: origin + href
     }
   }));
@@ -237,6 +264,11 @@ const articleGroups = catalog.tasks.map(task => ({
   ...task,
   posts: posts.filter(post => catalog.articles[post.slug].task === task.id)
 }));
+const checkerGuide = {
+  task: 'assess', title: 'Google Review Removal Checker', url: '/google-review-removal-checker/',
+  description: 'Choose what happened to find out what evidence to save and which next step fits the case.',
+  keywords: 'checker check eligibility policy evidence report appeal spam fake removal tool'
+};
 const coreGuides = [
   { task: 'assess', title: 'Check if a Google review can be challenged', url: '/guides/fake-google-reviews/', description: 'Compare suspected fake engagement, a wrong location and genuine criticism before choosing whether to report.', keywords: 'policy rules violation eligibility review spam fake bad delete' },
   { task: 'report', title: 'Report a review, check its status or appeal', url: '/guides/google-review-removal-appeal/', description: 'Find the next step for a pending, declined or escalated report. Includes a printable evidence worksheet.', keywords: 'status rejected check removal pending follow up worksheet appeal application flag' },
@@ -257,19 +289,31 @@ const googleTools = [
 const directoryGroups = articleGroups.map(task => ({
   ...task,
   guides: [
-    ...coreGuides.filter(guide => guide.task === task.id).map(guide => ({ ...guide, audience: 'all-businesses' })),
+    ...[checkerGuide, ...coreGuides].filter(guide => guide.task === task.id).map(guide => ({ ...guide, audience: 'all-businesses' })),
     ...task.posts.map(post => ({
       ...catalog.articles[post.slug], title: post.title, url: urlFor(post), description: post.description
     }))
   ]
 }));
 const directoryGuides = directoryGroups.flatMap(group => group.guides);
-const option = value => `<option value="${value.id}">${escape(value.title)}</option>`;
+const shortFilterLabels = {
+  assess: 'Check eligibility',
+  report: 'Report or appeal',
+  respond: 'Reply to a review',
+  safety: 'Privacy or threats',
+  listing: 'Listing or access',
+  hire: 'Compare paid help',
+  'all-businesses': 'General guidance',
+  clinics: 'Clinics and vets',
+  'multi-site': 'Multiple locations',
+  'professional-services': 'Professional services',
+  'retail-services': 'Retail and services'
+};
+const option = value => `<option value="${value.id}">${escape(shortFilterLabels[value.id] || value.title)}</option>`;
 const directoryGroupsHtml = directoryGroups.map(group => `<section id="task-${group.id}" class="directory-group" data-guide-group aria-labelledby="title-${group.id}">
   <header><h3 id="title-${group.id}">${escape(group.title)}</h3><p>${escape(group.description)}</p></header>
   <ul class="directory-results-list">${group.guides.map(guide => `<li data-guide-card data-task="${group.id}" data-audience="${guide.audience}" data-keywords="${escape(guide.keywords)}">
-    <h4>${link(guide.url, guide.title)}</h4><p>${escape(guide.description)}</p>
-    ${guide.audience === 'all-businesses' ? '' : `<p class="directory-audience">${escape(audiences.get(guide.audience).title)}</p>`}
+    <h4>${link(guide.url, guide.title)}</h4><p>${escape(guide.description)}</p>${guide.audience === 'all-businesses' ? '' : `\n    <p class="directory-audience">${escape(audiences.get(guide.audience).title)}</p>`}
   </li>`).join('')}</ul>
 </section>`).join('\n');
 const directoryCrumbs = [['/', 'Home'], [directoryPath, 'Review help directory']];
@@ -288,18 +332,23 @@ write('guides/index.html', layout({
       <h1>Google review help directory</h1>
       <p>Find the next step for a Google review on your UK business listing. Browse ReviewResolve’s independent guides or go directly to <a href="#google-tools">Google’s official tools</a>.</p>
       <form class="directory-filter" id="directory-filter-form" data-guide-filter aria-label="Find guides" action="/guides/" hidden>
-        <div class="directory-input directory-query"><label for="guide-query">Search the directory</label><input type="search" id="guide-query" name="q" placeholder="Try “fake review”, “appeal” or “dentist”" maxlength="160" autocomplete="off"></div>
-        <div class="directory-input"><label for="guide-task">Task</label><select id="guide-task" name="task"><option value="">All tasks</option>${catalog.tasks.map(option).join('')}</select></div>
+        <div class="directory-input directory-query"><label for="guide-query">What happened?</label><input type="search" id="guide-query" name="q" placeholder="Try “Google rejected my report”" maxlength="160" autocomplete="off"></div>
+        <div class="directory-input"><label for="guide-task">I want to</label><select id="guide-task" name="task"><option value="">All tasks</option>${catalog.tasks.map(option).join('')}</select></div>
         <div class="directory-input"><label for="guide-audience">Business type</label><select id="guide-audience" name="audience"><option value="">All business types</option>${catalog.audiences.map(option).join('')}</select></div>
         <div class="directory-filter-actions"><button class="button" type="submit">Find guides</button><button class="directory-clear" type="reset">Clear filters</button></div>
+        <div class="directory-search-choices" role="group" aria-label="Common searches">
+          <button type="button" data-guide-query="pending report">Report still pending</button>
+          <button type="button" data-guide-query="wrong branch">Wrong branch</button>
+          <button type="button" data-guide-query="private phone number">Private phone number</button>
+        </div>
       </form>
     </div></header>
     <div class="container">
-      <div class="directory-pathways">
+      <div class="directory-pathways" data-guide-pathways>
         <section aria-labelledby="start-here">
           <h2 id="start-here">Start with your situation</h2>
           <ul class="directory-start-list">
-            ${coreGuides.slice(0, 2).map(guide => `<li><h3>${link(guide.url, guide.title)}</h3><p>${escape(guide.description)}</p></li>`).join('')}
+            ${[checkerGuide, coreGuides[1]].map(guide => `<li><h3>${link(guide.url, guide.title)}</h3><p>${escape(guide.description)}</p></li>`).join('')}
             <li><h3>${link(urlFor(urgentArticle), 'Someone has demanded money to remove reviews')}</h3><p>Save the demand and the related reviews. Google has a separate route for merchant extortion reports.</p></li>
             <li><h3>${link(coreGuides[2].url, coreGuides[2].title)}</h3><p>${escape(coreGuides[2].description)}</p></li>
           </ul>
@@ -310,10 +359,23 @@ write('guides/index.html', layout({
           <p class="directory-date">Links checked ${time('2026-11-29')}</p>
         </aside>
       </div>
-      <section class="directory-library" aria-labelledby="directory-results">
-        <header><h2 id="directory-results" tabindex="-1" data-guide-results>Browse the directory</h2><p data-guide-count role="status">${directoryGuides.length} resources</p></header>
+      <section class="directory-library" data-guide-library aria-labelledby="directory-results">
+        <header>
+          <h2 id="directory-results" tabindex="-1" data-guide-results>Browse the directory</h2>
+          <div class="directory-results-meta"><p data-guide-count role="status">${directoryGuides.length} resources</p><button class="directory-clear" type="button" data-guide-edit hidden>Edit search <span aria-hidden="true">↑</span></button></div>
+        </header>
         <nav class="directory-jumps" data-guide-jumps aria-label="Directory tasks">${catalog.tasks.map(task => link(taskFragment(task.id), task.title)).join('')}</nav>
-        <div class="directory-empty" data-guide-empty hidden><p>No guides match these filters. Try a shorter search or clear the filters.</p><button class="directory-clear" type="reset" form="directory-filter-form">Clear filters</button></div>
+        <div class="directory-group" data-guide-ranked hidden>
+          <h3>Best matches first</h3>
+          <ul class="directory-results-list"></ul>
+        </div>
+        <div class="directory-empty" data-guide-empty hidden>
+          <p>No guides match. Try one or two terms, such as “appeal” or “wrong branch”.</p>
+          <div class="directory-empty-actions">
+            <button class="directory-clear" type="reset" form="directory-filter-form">Clear filters</button>
+            <a href="${checkerGuide.url}">Use the removal checker</a>
+          </div>
+        </div>
         ${directoryGroupsHtml}
       </section>
     </div>
@@ -337,21 +399,67 @@ const research = featured.map(post => `<article class="blog-card">
     <div><h3>${link(urlFor(post) + '#study', post.study.title)}</h3></div>
   </article>`).join('');
 
+const reviewHistory = JSON.parse(fs.readFileSync(path.join(root, 'content', 'review-history.json'), 'utf8'))
+  .sort((a, b) => a.date.localeCompare(b.date));
+assert.ok(reviewHistory.length, 'The review policy timeline needs at least one milestone.');
+const historyItems = reviewHistory.map(entry => {
+  assert.match(entry.date, /^\d{4}-\d{2}-\d{2}$/);
+  assert.equal(new Date(entry.date).toISOString().slice(0, 10), entry.date);
+  assert.equal(new URL(entry.source).protocol, 'https:');
+  return `<li>
+        ${time(entry.date)}
+        <div><h3>${escape(entry.title)}</h3>${p(entry.summary)}
+          <div class="blog-history-links">${link(entry.source, entry.sourceLabel)}${link(entry.guide, entry.guideLabel)}</div>
+        </div>
+      </li>`;
+}).join('\n      ');
+
+const recentRevisions = posts.filter(post => post.updateNote)
+  .sort((a, b) => b.updated.localeCompare(a.updated) || a.brief - b.brief)
+  .slice(0, 5);
+const recentSection = recentRevisions.length ? `
+    <section class="blog-category-section" id="recently-updated" aria-labelledby="recent-updates-title">
+      <div class="blog-section-heading"><h2 id="recent-updates-title">Recently updated</h2></div>
+      <ul class="blog-history-list">
+        ${recentRevisions.map(post => `<li>${time(post.updated)}<div><h3>${link(urlFor(post), post.title)}</h3>${p(post.updateNote)}</div></li>`).join('\n        ')}
+      </ul>
+    </section>` : '';
+const postsByYear = new Map();
+for (const post of posts) {
+  const year = post.published.slice(0, 4);
+  if (!postsByYear.has(year)) postsByYear.set(year, []);
+  postsByYear.get(year).push(post);
+}
+const yearGroups = [...postsByYear].map(([year, articles]) => `<details class="blog-year">
+        <summary>${year} <span>${articles.length} ${articles.length === 1 ? 'article' : 'articles'}</span></summary>
+        <ul>${articles.map(post => `<li>${link(urlFor(post), post.title)}${time(post.published)}</li>`).join('')}</ul>
+      </details>`).join('\n      ');
+
 write('blog/index.html', layout({
   title: 'Google Review Articles and Research for UK Businesses', href: '/blog/', image, crumbs: blogCrumbs,
   description: 'Browse ReviewResolve articles by task, with worked cases and original datasets on Google review evidence, reporting, replies and appeals.',
   data: { '@type': 'Blog', name: 'ReviewResolve blog', url: origin + '/blog/', publisher: poster, blogPost: posts.map(post => ({ '@id': origin + urlFor(post) + '#article' })) },
   body: `    <div class="blog-index-head"><h1>Google review articles and research</h1>
       <p>Explore ${posts.length} articles for UK businesses, with worked examples and sources for each case. Use the help directory to search by issue or business type.</p>
-      <a class="button blog-directory-button" href="/guides/#find-guides">Search the help directory</a>
+      <div class="blog-index-actions">
+        <a class="button" href="/guides/#find-guides">Search the help directory</a>
+        <a class="blog-history-jump" href="#article-archive">Browse by year <span aria-hidden="true">↓</span></a>
+        <a class="blog-history-jump" href="#review-history">Review policy timeline <span aria-hidden="true">↓</span></a>
+      </div>
       ${taskNav('Browse articles by task')}
-    </div>
+    </div>${recentSection}
     <section class="blog-category-section blog-research" aria-labelledby="research">
       <div class="blog-section-heading"><h2 id="research">Studies and downloadable data</h2><p>Each model explains its assumptions and provides the data behind the chart.</p></div>
       <div class="blog-grid">${research}</div>
       <details class="blog-study-list"><summary>Browse all ${posts.filter(post => post.study).length} studies</summary><ul>
         ${posts.filter(post => post.study).map(post => '<li>' + link(urlFor(post) + '#study', post.study.title) + '</li>').join('')}
       </ul></details>
+    </section>
+    <section class="blog-category-section" id="review-history" aria-labelledby="review-history-title">
+      <div class="blog-section-heading"><h2 id="review-history-title">Google review policy timeline</h2><p>Follow Google Maps changes and UK consumer review rules from ${reviewHistory[0].date.slice(0, 4)} onward. Each milestone links to the original source and a guide you can use today.</p></div>
+      <ol class="blog-history-list">
+      ${historyItems}
+      </ol>
     </section>
     <section class="blog-category-section blog-audiences" aria-labelledby="practical-guides"><h2 id="practical-guides">Find a guide for your situation</h2><ul>
       <li id="clinics"><a href="/guides/?audience=clinics#find-guides">Clinics and practices</a></li>
@@ -360,39 +468,68 @@ write('blog/index.html', layout({
       <li id="hiring"><a href="/guides/#task-hire">Hiring and pricing</a></li>
     </ul></section>
     ${archiveSections}
+    <section class="blog-category-section" id="article-archive" aria-labelledby="article-archive-title">
+      <div class="blog-section-heading"><h2 id="article-archive-title">Browse articles by year</h2></div>
+      ${yearGroups}
+    </section>
     <p class="blog-index-foot"><a href="/blog/editorial/">About our editorial team</a> <a href="/blog/feed.xml">Subscribe to the Atom feed</a></p>`
 }));
 
-const editorial = '/blog/editorial/';
+const contributorArticles = new Map();
+for (const post of posts) {
+  if (!post.contributor) continue;
+  if (!contributorArticles.has(post.contributor)) contributorArticles.set(post.contributor, []);
+  contributorArticles.get(post.contributor).push(post);
+}
+const contributorSection = contributorArticles.size ? `
+      <section><h2>Contributors</h2>
+        ${[...contributorArticles].map(([id, articles]) => `<div id="contributor-${id}">
+          <h3>${escape(contributors.get(id))}</h3>
+          <ul>${articles.map(post => '<li>' + link(urlFor(post), post.title) + '</li>').join('')}</ul>
+        </div>`).join('')}
+      </section>` : '';
 write('blog/editorial/index.html', layout({
   title: 'About the ReviewResolve Editorial Team', href: editorial, image,
   description: 'Who writes the ReviewResolve blog and how we verify sources, date updates and label our worked studies.',
   crumbs: [...blogCrumbs, [editorial, 'Editorial standards']],
   data: { '@type': 'AboutPage', url: origin + editorial, name: 'ReviewResolve editorial standards', publisher: poster },
-  body: `    <div class="blog-index-head"><h1>About our editorial team</h1><p>The ReviewResolve editorial team writes and maintains these guides for UK businesses dealing with disputed Google reviews.</p></div>
+  body: `    <div class="blog-index-head"><h1>About our editorial team</h1><p>${contributorSection ? 'ReviewResolve publishes and maintains these guides for UK businesses dealing with disputed Google reviews.' : 'The ReviewResolve editorial team writes and maintains these guides for UK businesses dealing with disputed Google reviews.'}</p></div>
     <div class="blog-prose blog-standards">
       <section><h2>Sources and examples</h2><p>We use Google’s published rules and reporting instructions for platform decisions. Where specialist guidance applies, we link to the relevant body and explain whom it covers. Worked scenarios use fictional businesses and anonymised details. Each model identifies its inputs and assumptions so readers can reproduce the calculation.</p></section>
-      <section><h2>Dates and corrections</h2><p>The publication date reflects the release of an article. We update the date when we make a substantive correction, change a recommended route or revise a study. Each guide links to its sources so readers can check the instructions at the point of use.</p></section>
-      <section><h2>Service relationship</h2><p>ReviewResolve sells review assessment support, report preparation and agreed follow-up. Google operates the reporting tools and makes removal decisions. We identify the free Google route alongside paid options.</p><p><a href="/blog/">Browse the blog</a> or <a href="/guides/">find Google’s reporting tools</a>.</p></section>
+      <section><h2>Dates and corrections</h2><p>The original collection follows an assigned editorial chronology beginning in October 2022. We record later updates when we make a substantive correction, change a recommended route or revise a study. Each guide links to its sources so readers can check the instructions at the point of use.</p></section>
+      <section><h2>Service relationship</h2><p>ReviewResolve sells review assessment support, report preparation and agreed follow-up. Google operates the reporting tools and makes removal decisions. We identify the free Google route alongside paid options.</p><p><a href="/blog/">Browse the blog</a> or <a href="/guides/">find Google’s reporting tools</a>.</p></section>${contributorSection}
     </div>`
 }));
 
-const feedDate = [...posts.map(post => post.updated)].sort().at(-1);
+const lastChanged = post => post.updated ?? post.published;
+const feedDate = posts.map(lastChanged).sort().at(-1);
 write('blog/feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">
   <title>ReviewResolve blog</title><id>${origin}/blog/</id><updated>${feedDate}T12:00:00Z</updated>
   <link href="${origin}/blog/feed.xml" rel="self"/><link href="${origin}/blog/"/>
-  <author><name>${author}</name><uri>${origin}/blog/editorial/</uri></author>
-  ${posts.map(post => `<entry><id>${origin + urlFor(post)}</id><title>${escape(post.title)}</title>
+  <author><name>${editorialAuthor.name}</name><uri>${origin + editorial}</uri></author>
+  ${posts.map(post => {
+    const author = articleAuthor(post);
+    const entryAuthor = post.contributor ? `<author><name>${escape(author.name)}</name><uri>${origin + author.path}</uri></author>\n  ` : '';
+    return `<entry><id>${origin + urlFor(post)}</id><title>${escape(post.title)}</title>
   <link href="${origin + urlFor(post)}"/><published>${post.published}T12:00:00Z</published>
-  <updated>${post.updated}T12:00:00Z</updated><summary>${escape(post.description)}</summary></entry>`).join('\n')}
+  ${entryAuthor}<updated>${lastChanged(post)}T12:00:00Z</updated><summary>${escape(post.description)}</summary></entry>`;
+  }).join('\n')}
 </feed>`);
 
 const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
 const existing = [...sitemap.matchAll(/<url>[\s\S]*?<\/url>/g)].map(match => match[0]);
 const otherEntries = existing.filter(entry => !entry.includes('<loc>' + origin + '/blog/'));
-const blogEntries = [...outputs.keys()].filter(file => file.startsWith('blog/') && file.endsWith('/index.html')).map(file =>
-  '<url><loc>' + origin + '/' + file.replace(/index\.html$/, '') + '</loc></url>');
+const pageDates = new Map(existing.map(entry => [
+  entry.match(/<loc>([^<]+)<\/loc>/)?.[1],
+  entry.match(/<lastmod>([^<]+)<\/lastmod>/)?.[1]
+]));
+const articleDates = new Map(posts.map(post => [origin + urlFor(post), lastChanged(post)]));
+const blogEntries = [...outputs.keys()].filter(file => file.startsWith('blog/') && file.endsWith('/index.html')).map(file => {
+  const url = origin + '/' + file.replace(/index\.html$/, '');
+  const date = articleDates.get(url) ?? pageDates.get(url);
+  return '<url><loc>' + url + '</loc>' + (date ? '<lastmod>' + date + '</lastmod>' : '') + '</url>';
+});
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   ${[...otherEntries, ...blogEntries].join('\n  ')}

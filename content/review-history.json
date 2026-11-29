@@ -1,0 +1,65 @@
+[
+  {
+    "date": "2022-03-24",
+    "title": "Google reports the scale of Maps review moderation",
+    "summary": "Google said it blocked or removed more than 95 million policy-violating reviews worldwide in 2021. This count includes reviews blocked before publication and removals after publication.",
+    "source": "https://blog.google/products-and-platforms/products/maps/how-we-kept-maps-reliable-2021/",
+    "sourceLabel": "Google Maps report",
+    "guide": "/blog/one-star-google-rating-no-text/",
+    "guideLabel": "Assess a low rating with no text"
+  },
+  {
+    "date": "2023-11-22",
+    "title": "Google explains how it investigates review spikes",
+    "summary": "Google described how it monitors unusual contribution patterns, including a sudden rise in low ratings, and how it can temporarily limit new reviews while investigating.",
+    "source": "https://blog.google/products-and-platforms/products/maps/how-google-maps-protects-against-fake-content/",
+    "sourceLabel": "Google Maps announcement",
+    "guide": "/blog/duplicate-google-reviews-two-accounts/",
+    "guideLabel": "Document repeated reviews"
+  },
+  {
+    "date": "2024-05-24",
+    "title": "UK Parliament sets out new rules on fake reviews",
+    "summary": "The Digital Markets, Competition and Consumers Act received Royal Assent. Schedule 20 sets out rules covering fake reviews, reviews that conceal incentives and the misleading publication of consumer reviews.",
+    "source": "https://www.legislation.gov.uk/ukpga/2024/13/enacted#schedule-20-paragraph-13",
+    "sourceLabel": "Digital Markets, Competition and Consumers Act",
+    "guide": "/google-review-removal-checker/",
+    "guideLabel": "Check a review against Google’s policy"
+  },
+  {
+    "date": "2025-01-24",
+    "title": "CMA secures Google commitments on fake reviews",
+    "summary": "Google committed to improving fake-review detection and enforcement, including sanctions for UK businesses that artificially boost their ratings and people who repeatedly post fake reviews.",
+    "source": "https://www.gov.uk/government/news/cma-secures-important-changes-from-google-to-tackle-fake-reviews",
+    "sourceLabel": "CMA announcement",
+    "guide": "/guides/fake-google-reviews/",
+    "guideLabel": "Gather evidence for a suspected fake review"
+  },
+  {
+    "date": "2025-04-04",
+    "title": "CMA publishes guidance for businesses that publish reviews",
+    "summary": "The CMA explained how review publishers should comply with the new UK consumer review rules, including taking reasonable and proportionate steps to prevent and remove prohibited reviews.",
+    "source": "https://www.gov.uk/government/publications/fake-reviews",
+    "sourceLabel": "CMA guidance",
+    "guide": "/blog/hotel-third-party-google-review/",
+    "guideLabel": "Identify the publisher of a third-party review"
+  },
+  {
+    "date": "2026-04-16",
+    "title": "Google announces new protections against review extortion",
+    "summary": "Google announced a global rollout that can remove spam during suspicious spikes, temporarily pause new reviews and alert the Business Profile owner.",
+    "source": "https://blog.google/products-and-platforms/products/maps/new-ways-were-protecting-businesses-on-maps/",
+    "sourceLabel": "Google Maps announcement",
+    "guide": "/blog/google-review-extortion-evidence/",
+    "guideLabel": "Save evidence of a review extortion attempt"
+  },
+  {
+    "date": "2026-09-28",
+    "title": "CMA updates its inquiry into incentivised delivery reviews",
+    "summary": "The CMA confirmed that its inquiry into possible undisclosed discounts for five-star reviews on delivery apps was still open. The update concerned the case timetable.",
+    "source": "https://www.gov.uk/cma-cases/pasta-evangelists-consumer-protection-enforcement-case",
+    "sourceLabel": "CMA case update",
+    "guide": "/blog/restaurant-delivery-google-review/",
+    "guideLabel": "Handle a review about a delivery order"
+  }
+]

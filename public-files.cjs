@@ -34,6 +34,13 @@ if (pages.has('/guides/')) {
   files.add('guides/directory.css');
   files.add('guides/find-guides.js');
 }
+if (pages.has('/guides/google-review-removal-appeal/')) {
+  files.add('guides/google-review-removal-appeal/worksheet.js');
+}
+if (pages.has('/google-review-removal-checker/')) {
+  files.add('google-review-removal-checker/checker.css');
+  files.add('google-review-removal-checker/checker.js');
+}
 
 function fileForPath(pathname) {
   const file = pathname.slice(1);

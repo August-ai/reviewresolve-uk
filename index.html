@@ -17,9 +17,9 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="design.css">
-  <link rel="stylesheet" href="lower.css">
+  <link rel="stylesheet" href="lower.css?v=20261129-calculator">
   <script src="config.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=20261129-calculator" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -77,7 +77,7 @@
             <figure class="client-quote">
               <figcaption>
                 <img class="client-avatar" src="assets/luke-hapher.webp" alt="" width="54" height="54">
-                <div><strong>Luke Hapher</strong><span>Feedback on review removal support</span></div>
+                <div><strong>Luke Hapher</strong><span>ReviewResolve customer</span></div>
               </figcaption>
               <blockquote>“A great team to have on your side.”</blockquote>
             </figure>
@@ -116,7 +116,7 @@
               </div>
             </div>
           </div>
-          <div class="calculator" role="group" aria-labelledby="calculator-title">
+          <div class="calculator" id="fee-calculator" role="group" aria-labelledby="calculator-title">
             <div class="calculator-head"><h3 id="calculator-title">Estimate your fees</h3><span>GBP</span></div>
             <label for="review-count">How many reviews need attention?</label>
             <div class="quantity-row">
@@ -134,16 +134,25 @@
               <button type="button" data-count="10" aria-label="10 reviews" aria-pressed="false">10<span class="preset-unit"> reviews</span></button>
             </div>
             <div class="outcomes">
-              <label for="removed-count">If <strong id="removed-label">1 review is</strong> removed</label>
-              <input type="range" id="removed-count" min="0" max="1" value="1">
-              <div><span>None removed</span><span>All removed</span></div>
+              <div class="outcome-heading">
+                <label for="removed-exact">Reviews removed</label>
+                <div class="outcome-value">
+                  <input id="removed-exact" type="number" min="0" max="1" step="1" value="1" inputmode="numeric" aria-describedby="removed-limit">
+                  <span id="removed-limit">of <strong id="removed-maximum">1</strong></span>
+                </div>
+              </div>
+              <input type="range" id="removed-count" min="0" max="1" value="1" aria-label="Estimated successful removals" aria-valuetext="1 of 1 review">
+              <div class="outcome-presets" role="group" aria-label="Choose a removal outcome">
+                <button type="button" data-removal-outcome="none" aria-pressed="false">None removed</button>
+                <button type="button" data-removal-outcome="all" aria-pressed="true">All removed</button>
+              </div>
             </div>
             <div class="estimate" aria-live="polite" aria-atomic="true">
-              <p><span>Upfront service fees</span><strong id="upfront-total">£29</strong></p>
-              <p><span>Successful removal fees</span><strong id="success-total">£99</strong></p>
-              <p class="estimate-total"><span>Total service fees</span><strong id="estimate-total">£128</strong></p>
+              <p><span>Case preparation <small id="upfront-details">£29 × 1 review</small></span><strong id="upfront-total">£29</strong></p>
+              <p><span>Successful removals <small id="success-details">£99 × 1 review</small></span><strong id="success-total">£99</strong></p>
+              <p class="estimate-total"><span>Estimated total</span><strong id="estimate-total">£128</strong></p>
             </div>
-            <a class="button" href="#assessment">Start with a free assessment</a>
+            <a class="button calculator-cta" href="#assessment">Start with a free assessment <span aria-hidden="true">↓</span></a>
             <p class="small-text">Service fees shown in pounds sterling, before any applicable tax.</p>
           </div>
         </div>
@@ -152,28 +161,28 @@
 
     <section class="section assessment-section" id="assessment"><div class="container assessment-grid"><div class="assessment-intro">
         <h2>Request a free assessment</h2>
-        <p>Tell us what happened, which review concerns you and whether you have already reported it. A public Google link helps us identify the right listing.</p>
+        <p>Tell us which UK business and reviews you need help with. We’ll reply by email with our assessment and the next steps.</p>
         <aside class="coverage-note"><h3>UK business locations</h3><p>Available to businesses with one or more locations in England, Scotland, Wales or Northern Ireland.</p></aside>
       </div>
       <div class="form-panel">
         <form id="assessment-form" method="post" aria-labelledby="assessment-form-title">
           <h3 id="assessment-form-title">Your details</h3>
           <div class="form-row">
-            <label>Your name <span>*</span>
-              <input name="full_name" autocomplete="name" maxlength="120" required>
+            <label>Your name <span aria-hidden="true">*</span>
+              <input name="full_name" autocomplete="name" maxlength="120" pattern=".*\S.*" title="Enter your name." required>
             </label>
-            <label>Business name <span>*</span>
-              <input name="business_name" autocomplete="organization" maxlength="180" required>
+            <label>Business name <span aria-hidden="true">*</span>
+              <input name="business_name" autocomplete="organization" maxlength="180" pattern=".*\S.*" title="Enter your business name." required>
             </label>
           </div>
-          <label>Email address <span>*</span>
-            <input type="email" name="email_address" autocomplete="email" maxlength="254" required>
+          <label>Email address <span aria-hidden="true">*</span>
+            <input type="email" name="email_address" autocomplete="email" maxlength="254" pattern="[^@]+@[^@.]+(?:\.[^@.]+)+" title="Enter an email address with a full domain, such as name@example.co.uk." required>
           </label>
-          <label>Google profile link or business details <span class="optional">(optional)</span>
-            <input name="review_url" type="text" placeholder="Google profile link or business location" maxlength="2000">
+          <label>Google profile link or business location <span class="optional">(optional)</span>
+            <input name="review_url" type="text" placeholder="A Google link or your town and postcode" maxlength="2000">
           </label>
           <div class="assessment-count">
-            <label for="form-count">Number of reviews <span>*</span></label>
+            <label for="form-count">Number of reviews <span aria-hidden="true">*</span></label>
             <div class="stepper">
               <button type="button" id="form-decrease" data-review-step="-1" aria-label="One fewer review in this request" disabled>−</button>
               <input id="form-count" name="review_count" type="number" value="1" min="1" max="50" step="1" inputmode="numeric" required>
@@ -181,7 +190,7 @@
             </div>
           </div>
           <details class="assessment-options">
-            <summary>Add review details or a phone number (optional)</summary>
+            <summary>Add review details or a phone number</summary>
             <div class="assessment-option-fields">
               <label>Review concern <span class="optional">(optional)</span>
                 <select name="concern_category">
@@ -197,10 +206,10 @@
               </label>
               <label>Review links <span class="optional">(optional)</span>
                 <textarea name="review_links" rows="2" maxlength="4000" placeholder="Paste one review link per line, if available." aria-describedby="review-links-help"></textarea>
-                <small class="option-help" id="review-links-help">If you don’t have a link, use Additional context to tell us how to find the review.</small>
+                <small class="option-help" id="review-links-help">Use public links. If you don’t have one, describe the review below.</small>
               </label>
               <label>Additional context <span class="optional">(optional)</span>
-                <textarea name="reason" rows="3" maxlength="5000" placeholder="Describe what happened."></textarea>
+                <textarea name="reason" rows="3" maxlength="4800" placeholder="What happened? If you’ve reported it, what did Google say?"></textarea>
               </label>
               <label>Phone <span class="optional">(optional)</span>
                 <input type="tel" name="phone_number" autocomplete="tel" maxlength="50">
@@ -210,7 +219,7 @@
           <div class="honeypot" aria-hidden="true">
             <label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
           </div>
-          <p class="form-disclosure">UK business locations only. See our <a href="privacy.html">privacy information</a> and <a href="terms.html">service terms</a>.</p>
+          <p class="form-disclosure">The assessment is free. See our <a href="privacy.html">privacy information</a> and <a href="terms.html">service terms</a>.</p>
           <button class="button" id="submit-request" type="submit" disabled>Request my free assessment</button>
           <p id="preview-notice" class="form-help" hidden></p>
           <p id="form-message" role="status" aria-live="polite"></p>

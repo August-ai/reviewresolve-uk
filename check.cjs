@@ -23,7 +23,7 @@ function allFiles(directory) {
 
 for (const file of files) assert.ok(fs.statSync(path.join(root, file)).isFile(), file);
 if (checkingBuild) assert.deepEqual(allFiles(root).sort(), [...files].sort(), 'Unexpected files in dist/');
-for (const file of ['app.js', 'config.js']) new vm.Script(read(file), { filename: file });
+for (const file of [...files].filter(name => name.endsWith('.js'))) new vm.Script(read(file), { filename: file });
 assert.equal('https://' + read('CNAME').trim(), origin);
 assert.ok(read('robots.txt').includes('Sitemap: ' + origin + '/sitemap.xml'));
 assert.equal(read('sitemap.xml'), fs.readFileSync(path.join(__dirname, 'sitemap.xml'), 'utf8'));
@@ -35,6 +35,9 @@ for (const file of [...files].filter(name => name.endsWith('.html'))) {
   const pathname = '/' + file.replace(/(^|\/)index\.html$/, '$1');
   const base = origin + pathname;
   const tags = Array.from(html.matchAll(/<[a-z][\w:-]*\b[^>]*>/gi), match => match[0]);
+  const priceLinks = tags.filter(tag => /^<a\b/i.test(tag) && attr(tag, 'class')?.split(/\s+/).includes('floating-prices'));
+  assert.equal(priceLinks.length, pathname === '/' ? 0 : 1, file + ' floating price link');
+  if (priceLinks.length) assert.equal(attr(priceLinks[0], 'href'), '/#pricing', file + ' floating price destination');
   const ids = tags.map(tag => attr(tag, 'id')).filter(Boolean);
   assert.equal(ids.length, new Set(ids).size, file + ' has duplicate IDs');
   assert.equal((html.match(/<h1\b/gi) || []).length, 1, file + ' needs one H1');

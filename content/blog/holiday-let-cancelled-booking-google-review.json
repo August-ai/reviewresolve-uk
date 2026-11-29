@@ -1,7 +1,8 @@
 {
   "slug": "holiday-let-cancelled-booking-google-review",
-  "published": "2026-11-29",
+  "published": "2026-03-10",
   "updated": "2026-11-29",
+  "updateNote": "Clarified who handles a disputed third-party review on a UK listing.",
   "brief": 30,
   "category": "UK business sectors",
   "audience": "Holiday-let owners, hosts and property managers",
@@ -17,6 +18,10 @@
     {
       "title": "Identify the publisher and the property",
       "blocks": [
+        {
+          "type": "p",
+          "text": "Open the publisher link from the review or its rating on Google. If the review was written on the booking platform, give that platform its own review URL and the dates of the relevant booking or cancellation. If the source page identifies a different property, capture the two listing URLs so the display or property match can be investigated separately."
+        },
         {
           "type": "p",
           "text": "Open the public review and save the precise holiday let or management company listing where it appears. Check the named property, its public address and the booking channel. A letting agent may handle several cottages with similar names. Someone writing about the booking service may have dealt with the operator even if they never stayed at the cottage the review names."

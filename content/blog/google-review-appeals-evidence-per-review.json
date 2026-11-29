@@ -1,7 +1,8 @@
 {
   "slug": "google-review-appeals-evidence-per-review",
-  "published": "2026-11-29",
+  "published": "2024-07-18",
   "updated": "2026-11-29",
+  "updateNote": "Added the current review appeal steps and explained which tool UK businesses should use.",
   "title": "Google Declined Three Review Reports. Should We Use the Same Evidence for Every Appeal?",
   "description": "Build a precise evidence note for each eligible Google review appeal. See a three-review worked example with a chart and downloadable evidence matrix.",
   "category": "Policy and evidence",
@@ -17,6 +18,10 @@
     {
       "title": "Check which reviews can still be appealed",
       "blocks": [
+        {
+          "type": "p",
+          "text": "In Google’s Reviews Management Tool, choose the branch and open the screen for existing reports and appeal options. Choose eligible reviews, then open the appeal form and submit the evidence for each item. Google's separate Business Profile appeals tool handles issues such as profile suspensions and rejected business edits in the UK."
+        },
         {
           "type": "p",
           "text": "Open the Reviews Management Tool with the account associated with the Business Profile. Match the status to each individual review. For a declined report, confirm whether the tool currently shows an appeal option. Google describes a one-time appeal and allows selection of up to ten eligible reviews in the tool. In a mixed group, a pending review needs a status check and a completed appeal needs its decision recorded."
@@ -136,6 +141,11 @@
     ]
   },
   "sources": [
+    {
+      "title": "Google Business Profile Help — choose the appeals tool by decision type",
+      "url": "https://support.google.com/business/answer/13597551?hl=en-GB",
+      "note": "Google’s UK guidance identifies the Reviews Management Tool as the route for customer review removal decisions."
+    },
     {
       "title": "Google Business Profile Help — reporting status and one-time appeal",
       "url": "https://support.google.com/business/answer/4596773?hl=en-GB",

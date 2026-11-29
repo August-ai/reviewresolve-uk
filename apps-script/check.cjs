@@ -273,6 +273,7 @@ async function checkFormRetry() {
   assert.equal(requests.length, 2);
   assert.equal(requests[0], requests[1]);
   assert.equal(rows.length, startingRows + 1);
+  assert.equal(rows[startingRows][7], [payload.reason, 'Review concern: ' + payload.concern_category, 'Phone: ' + payload.phone_number].join('\n'));
   assert.equal(form.hidden, true);
   assert.equal(result.hidden, false);
   assert.equal(result.focused, true);

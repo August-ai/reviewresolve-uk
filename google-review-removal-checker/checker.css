@@ -1,0 +1,167 @@
+.checker-intro {
+  padding-block: clamp(20px, 3vw, 42px) clamp(22px, 3.5vw, 49px);
+}
+
+.checker-intro .rr-kicker { margin-bottom: 10px; }
+.checker-intro h1 {
+  font: 620 clamp(2rem, 4vw, 3.8rem)/1.08 var(--sans);
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+.checker-intro .resource-summary { margin-top: 12px; }
+
+.checker-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.95fr) minmax(245px, 1fr);
+  align-items: start;
+  gap: clamp(18px, 3.3vw, 46px);
+  padding-block: clamp(20px, 3.4vw, 46px) clamp(48px, 6vw, 80px);
+}
+
+.checker-workspace, .checker-aside { min-width: 0; }
+.checker-card {
+  padding: clamp(16px, 3vw, 37px);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--blue);
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 8px 26px #142d4609;
+}
+.checker-card h2 {
+  margin-bottom: 16px;
+  font: 650 clamp(1.42rem, 2.3vw, 1.9rem)/1.15 var(--sans);
+  letter-spacing: -.04em;
+}
+#checker-fields {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.checker-field + .checker-field { margin-top: 21px; }
+.checker-field label {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 9px;
+  margin-bottom: 7px;
+  font-size: .94rem;
+  font-weight: 650;
+}
+.checker-field label span {
+  color: var(--muted);
+  font-size: .8rem;
+  font-weight: 480;
+}
+.checker-field select {
+  min-width: 0;
+  min-height: 48px;
+  margin: 0;
+  border-color: #aebdc9;
+  background-color: #fcfdff;
+  font-size: 1rem;
+}
+.checker-field select:valid, .checker-field select:focus { background-color: #fff; }
+.checker-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.checker-shortcuts button, .checker-reset {
+  min-height: 44px;
+  padding: 7px 11px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--navy);
+  font-size: .81rem;
+  font-weight: 620;
+  line-height: 1.3;
+}
+.checker-shortcuts button:is(:hover, [aria-pressed=true]),
+.checker-reset:hover {
+  border-color: #9bb5d8;
+  background: #f1f5fb;
+  color: var(--blue);
+}
+.checker-submit {
+  gap: 18px;
+  margin-top: 23px;
+}
+.checker-submit span { font-size: 1.22em; }
+.checker-no-script { margin-top: 14px; }
+.checker-no-script a { color: var(--blue); text-decoration: underline; text-underline-offset: .16em; }
+
+.checker-result {
+  margin-top: 18px;
+  scroll-margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+.checker-result h2 { margin-bottom: 8px; }
+.checker-result h3, .checker-aside h2 {
+  font: 670 1.06rem/1.35 var(--sans);
+  letter-spacing: -.015em;
+}
+.checker-result-summary { color: var(--article-ink); }
+.checker-next {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-inline-start: 3px solid var(--blue);
+  background: #f1f5fb;
+}
+.checker-next p { margin-top: 6px; }
+.checker-evidence { margin-top: 20px; }
+.checker-evidence ul { margin: 8px 0 0; padding-left: 22px; color: var(--article-ink); }
+.checker-evidence li + li { margin-top: 5px; }
+.checker-result-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-top: 19px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.checker-action-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  color: var(--blue);
+  font-size: .92rem;
+  font-weight: 660;
+  text-decoration: none;
+}
+.checker-action-link:hover { color: var(--green-dark); }
+
+.checker-aside {
+  padding: clamp(17px, 2.4vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--soft);
+}
+.checker-aside-item + .checker-aside-item {
+  margin-top: 22px;
+  padding-top: 19px;
+  border-top: 1px solid var(--line);
+}
+.checker-aside p { margin-top: 8px; font-size: .92rem; }
+.checker-aside-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  margin-top: 15px;
+}
+.checker-aside-actions .button { min-height: 46px; padding: 9px 13px; gap: 8px; }
+
+@media (max-width: 720px) {
+  .checker-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 460px) {
+  .checker-submit { width: 100%; }
+  .checker-layout .checker-shortcuts button { padding-inline: 8px; }
+}

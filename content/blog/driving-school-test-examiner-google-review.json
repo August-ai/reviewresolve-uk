@@ -2,8 +2,9 @@
   "slug": "driving-school-test-examiner-google-review",
   "brief": 45,
   "category": "UK business sectors",
-  "published": "2026-11-29",
+  "published": "2026-06-04",
   "updated": "2026-11-29",
+  "updateNote": "Added the June 2026 rules on moving car tests and explained what changes when DVSA moves an appointment.",
   "title": "A driving school review criticises the test examiner. What should the school check?",
   "description": "Separate a lesson, use of the school car and the official test decision before reporting a Google review. Find the DVSA and DVA complaint routes.",
   "audience": "UK driving school owners and instructors",
@@ -17,6 +18,10 @@
     {
       "title": "Identify who did what on test day",
       "blocks": [
+        {
+          "type": "p",
+          "text": "Check the booking confirmation and any change notice. Since 9 June 2026, a learner moving a Great Britain car test can generally choose one of the three centres nearest the current appointment or return to the original centre where the rule permits. When DVSA moves the test, the learner gets two changes again. The confirmation helps separate a DVSA move from a lesson or car hire change arranged by the school."
+        },
         {
           "type": "p",
           "text": "Make a simple timeline. Start with any lessons, then note any support the school agreed to provide on the day, such as use of its vehicle. Identify who accompanied the learner and who conducted the official test. For car tests in Great Britain, GOV.UK explains that a learner can ask their instructor to observe the test and hear the feedback. That observer takes no part in the test."

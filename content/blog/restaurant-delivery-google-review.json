@@ -1,7 +1,8 @@
 {
   "slug": "restaurant-delivery-google-review",
-  "published": "2026-11-29",
+  "published": "2023-10-12",
   "updated": "2026-11-29",
+  "updateNote": "Added the current Google rules on incentivised reviews and the CMA’s September 2026 case update.",
   "brief": 22,
   "title": "Can a restaurant challenge a Google review about a delivery that never arrived?",
   "description": "Check who accepted, prepared and delivered the order before responding. Use six worked scenarios to find evidence for a disputed UK restaurant review.",
@@ -49,6 +50,10 @@
     {
       "title": "Choose the response you can defend",
       "blocks": [
+        {
+          "type": "p",
+          "text": "A refund for a delivery problem and an offer tied to a rating are separate decisions. Google’s policy prohibits offering a discount, refund or other incentive in exchange for a review, a revision or removal. The CMA’s September 2026 update showed its investigation into whether a food business offered undisclosed rewards for five-star delivery-app reviews was ongoing. For a Google review, keep the refund discussion focused on resolving the order and document any rating-linked offer separately."
+        },
         {
           "type": "list",
           "items": [
@@ -140,6 +145,11 @@
     ]
   },
   "sources": [
+    {
+      "title": "Competition and Markets Authority — September 2026 update on incentivised delivery-app reviews",
+      "url": "https://www.gov.uk/cma-cases/pasta-evangelists-consumer-protection-enforcement-case",
+      "note": "Records the regulator’s inquiry into possible undisclosed discounts and its case timetable."
+    },
     {
       "title": "Google Maps content policy",
       "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",

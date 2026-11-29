@@ -1,7 +1,8 @@
 {
   "slug": "pending-google-review-report",
-  "published": "2026-11-29",
+  "published": "2025-12-11",
   "updated": "2026-11-29",
+  "updateNote": "Clarified how to confirm an appeal outcome when the status screen still says escalated.",
   "title": "Google says our review report is pending. Is it worth paying for help?",
   "description": "Check a pending Google review report for free. Decide whether to wait for Google's decision or commission specific evidence work before it arrives.",
   "category": "Hiring and pricing",
@@ -85,6 +86,10 @@
     {
       "title": "Match the next action to the decision",
       "blocks": [
+        {
+          "type": "p",
+          "text": "After an appeal, check the email on the account that submitted it for the final decision. Google explains that a review can remain live with the status reading ‘Escalated – check your email for updates’ even after it has decided the review complies with policy. Save the decision email alongside the review link and note whether the review still appears."
+        },
         {
           "type": "p",
           "text": "If Google finds no policy violation, check whether it offers the one-time appeal and decide what evidence would improve it. If an appeal has already been escalated, check the relevant email for its outcome. Keep the review link and dated status together. If there is no actionable evidence, the useful next step may simply be recording what happened and moving on."

@@ -75,9 +75,8 @@
 .evidence-foot a, .guidance-link {
   color: var(--rr-accent);
   font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: .24em;
 }
+.evidence-foot a:hover, .guidance-link:hover { color: var(--green-dark); }
 
 .case-process { border-block: 1px solid var(--rr-rule); background: var(--rr-ice); }
 .process-layout, .pricing-grid, .assessment-grid, .faq-grid {
@@ -168,16 +167,65 @@
 .calculator .calculator-head h3 { font-size: 1.3rem; }
 .calculator-head > span { padding: 3px 8px; border-radius: 3px; color: var(--rr-navy); font-size: .8rem; background: var(--rr-ice); }
 .calculator > label, .outcomes label { color: var(--rr-navy); font-weight: 600; font-size: 1rem; }
-.quantity-row > span, .outcomes > div { font-size: .84rem; color: var(--rr-text); }
+.quantity-row > span { font-size: .84rem; color: var(--rr-text); }
 .stepper, .quantity-presets button, .stepper input { border-color: #b9c5d0; }
 .stepper button, .estimate strong, .quantity-presets button { color: var(--rr-navy); }
 .quantity-presets button { min-height: 40px; font-size: .88rem; }
 .quantity-presets button[aria-pressed=true] { border-color: var(--rr-accent); background: #edf3fd; color: #123c85; }
-.outcomes input, .checkbox-label input { accent-color: var(--rr-accent); }
+.calculator .outcomes { margin-top: 18px; }
+.calculator .outcome-heading, .calculator .outcome-value {
+  display: flex;
+  align-items: center;
+  color: var(--rr-text);
+}
+.calculator .outcome-heading { justify-content: space-between; gap: 6px 12px; flex-wrap: wrap; }
+.calculator .outcome-value { gap: 8px; font-size: .87rem; }
+.outcome-value input {
+  width: 3.5rem;
+  min-height: 44px;
+  padding: 5px;
+  margin: 0;
+  appearance: textfield;
+  border: 1px solid #b9c5d0;
+  border-radius: 3px;
+  background: white;
+  color: var(--rr-navy);
+  text-align: center;
+}
+.outcome-value input::-webkit-inner-spin-button { appearance: none; }
+.outcomes input[type=range] { min-height: 32px; margin: 5px 0; accent-color: var(--rr-accent); }
+.outcomes input[type=range]:focus-visible { outline-offset: 1px; }
+.calculator .outcome-presets { display: flex; flex-wrap: wrap; gap: 6px 10px; }
+.outcome-presets button {
+  min-height: 44px;
+  padding: 5px 10px;
+  border: 1px solid #b9c5d0;
+  border-radius: 3px;
+  background: white;
+  color: var(--rr-navy);
+  font-size: .85rem;
+  font-weight: 550;
+}
+.outcome-presets button:hover { background: #f4f7fb; }
+.outcome-presets button[aria-pressed=true] {
+  border-color: var(--rr-accent);
+  background: #edf3fd;
+  color: #123c85;
+}
+.checkbox-label input { accent-color: var(--rr-accent); }
 .calculator .estimate { margin-block: 16px; border-radius: 3px; padding: 8px 16px; background: var(--rr-ice); }
 .estimate p, .estimate p span { color: var(--rr-text); font-size: .91rem; }
+.calculator .estimate p { align-items: center; }
+.calculator .estimate small {
+  display: block;
+  margin-top: 2px;
+  font-size: .8rem;
+  line-height: 1.35;
+}
+.calculator .estimate strong { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .calculator .estimate p:not(.estimate-total) > strong { font-size: 1.0625rem; }
 .estimate-total strong { color: var(--rr-accent); font: 620 1.7rem/1.05 var(--sans); }
+.calculator .calculator-cta { gap: 8px; }
 .calculator > .small-text { font-size: .8rem !important; color: var(--rr-text); }
 .faq-section { border-top: 1px solid var(--rr-rule); }
 .faq-list details { border-bottom: 1px solid var(--rr-rule); }
@@ -236,6 +284,14 @@
   font-weight: 400;
 }
 #form-message:empty { margin: 0; }
+#form-message:not(:empty) {
+  padding: 10px 12px;
+  border-inline-start: 3px solid #a34a28;
+  background: #fff6f1;
+  color: #662d18;
+  font-size: .9rem;
+  line-height: 1.5;
+}
 .form-panel .button { min-height: 46px; padding-block: 9px; }
 :is(.calculator, .form-panel) .button { color: white; background: var(--rr-accent); border-color: var(--rr-accent); }
 :is(.calculator, .form-panel) .button:hover { background: #113d88; }
@@ -244,7 +300,9 @@
 .site-colophon .footer-top .rr-brand { color: white; }
 .site-colophon .footer-bottom { border-color: #4a6075; font-size: .86rem; }
 .site-colophon .footer-top > p, .site-colophon .footer-top > div, .site-colophon .footer-bottom p { font-size: .86rem; }
-.site-colophon :is(.footer-top, .footer-bottom) a:hover { text-decoration: underline; }
+.site-colophon :is(.footer-top, .footer-bottom) a:hover { color: #d9edff; }
+.request-result .text-link { border-bottom: 0; }
+.request-result .text-link:hover { color: var(--green-dark); }
 
 @media (max-width: 850px) {
   .eligibility-heading, .process-layout, .pricing-grid, .faq-grid, .assessment-grid { grid-template-columns: 1fr; gap: 26px; }

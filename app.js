@@ -7,10 +7,46 @@ navigation?.querySelectorAll('a').forEach(link => link.addEventListener('click',
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && navigation?.classList.contains('open')) { closeMenu(); menuButton.focus(); } });
 document.addEventListener('click', event => { if (!event.target.closest('.navigation')) closeMenu(); });
 
+const priceDock = document.querySelector('.floating-prices');
+const main = document.querySelector('main');
+if (priceDock && main) {
+  const controlSelector = 'a[href], button, input:not([type="hidden"]), select, textarea, summary, [tabindex="0"]';
+  let frame;
+  const updateDock = () => {
+    frame = undefined;
+    if (document.activeElement === priceDock) return;
+    const bounds = priceDock.getBoundingClientRect();
+    let overlaps = false;
+    for (const control of main.querySelectorAll(controlSelector)) {
+      const rect = control.getBoundingClientRect();
+      if (rect.width && rect.height && rect.right > bounds.left && rect.left < bounds.right &&
+          rect.bottom > bounds.top && rect.top < bounds.bottom) {
+        overlaps = true;
+        break;
+      }
+    }
+    priceDock.classList.toggle('price-dock-overlap', overlaps);
+  };
+  const scheduleDockUpdate = () => {
+    if (frame === undefined) frame = requestAnimationFrame(updateDock);
+  };
+  const resizeObserver = new ResizeObserver(scheduleDockUpdate);
+  resizeObserver.observe(main);
+  window.addEventListener('scroll', scheduleDockUpdate, { passive: true });
+  window.addEventListener('resize', scheduleDockUpdate);
+  main.addEventListener('focusin', scheduleDockUpdate);
+  main.addEventListener('input', scheduleDockUpdate);
+  priceDock.addEventListener('blur', scheduleDockUpdate);
+  scheduleDockUpdate();
+}
+
 const countInput = document.querySelector('#review-count');
 const formCount = document.querySelector('#form-count');
 const removedInput = document.querySelector('#removed-count');
+const exactRemovedInput = document.querySelector('#removed-exact');
 const reviewSteppers = document.querySelectorAll('[data-review-step]');
+const countPresets = document.querySelectorAll('[data-count]');
+const outcomePresets = document.querySelectorAll('[data-removal-outcome]');
 // The initial estimate also works with a cached or unavailable configuration file.
 const fees = window.REVIEWRESOLVE_CONFIG?.fees ?? {
   preparation: Number(document.querySelector('#upfront-total')?.textContent?.replace('£', '')),
@@ -18,14 +54,23 @@ const fees = window.REVIEWRESOLVE_CONFIG?.fees ?? {
 };
 const money = amount => new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP', maximumFractionDigits: 0 }).format(amount);
 const normaliseCount = value => Math.max(1, Math.min(50, Math.trunc(Number(value) || 1)));
+const reviewQuantity = count => `${count} ${count === 1 ? 'review' : 'reviews'}`;
 let previousCount = 1;
-function updateEstimate(value, fromRange = false) {
-  if (!countInput) return;
+let selectedOutcome = 'all';
+function updateEstimate(value) {
+  if (!countInput || !removedInput || !exactRemovedInput) return;
   const count = normaliseCount(value);
-  const wasAll = Number(removedInput.value) === previousCount;
-  const removed = fromRange ? Number(removedInput.value) : wasAll ? count : Math.min(Number(removedInput.value), count);
-  countInput.value = count; formCount.value = count; removedInput.max = count; removedInput.value = removed;
-  document.querySelector('#removed-label').textContent = `${removed} ${removed === 1 ? 'review is' : 'reviews are'}`;
+  const removed = selectedOutcome === 'all' ? count : Math.min(selectedOutcome, count);
+  if (countInput.value !== String(count)) countInput.value = count;
+  if (formCount && formCount.value !== String(count)) formCount.value = count;
+  removedInput.max = count;
+  removedInput.value = removed;
+  removedInput.setAttribute('aria-valuetext', `${removed} of ${reviewQuantity(count)}`);
+  exactRemovedInput.max = count;
+  if (exactRemovedInput.value !== String(removed)) exactRemovedInput.value = removed;
+  document.querySelector('#removed-maximum').textContent = count;
+  document.querySelector('#upfront-details').textContent = `${money(fees.preparation)} × ${reviewQuantity(count)}`;
+  document.querySelector('#success-details').textContent = `${money(fees.removal)} × ${reviewQuantity(removed)}`;
   document.querySelector('#upfront-total').textContent = money(count * fees.preparation);
   document.querySelector('#success-total').textContent = money(removed * fees.removal);
   document.querySelector('#estimate-total').textContent = money(count * fees.preparation + removed * fees.removal);
@@ -33,22 +78,50 @@ function updateEstimate(value, fromRange = false) {
     const nextCount = count + Number(button.dataset.reviewStep);
     button.disabled = nextCount < 1 || nextCount > 50;
   });
-  document.querySelectorAll('[data-count]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.count) === count)));
+  countPresets.forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.count) === count)));
+  outcomePresets.forEach(button => {
+    const active = button.dataset.removalOutcome === 'all' ? selectedOutcome === 'all' : removed === 0;
+    button.setAttribute('aria-pressed', String(active));
+  });
   previousCount = count;
 }
-countInput?.addEventListener('input', () => { if (countInput.value !== '') updateEstimate(countInput.value); });
-countInput?.addEventListener('blur', () => updateEstimate(countInput.value));
+countInput?.addEventListener('input', () => {
+  if (Number.isInteger(countInput.valueAsNumber) && countInput.validity.valid) updateEstimate(countInput.value);
+});
+countInput?.addEventListener('blur', () => updateEstimate(countInput.value || previousCount));
 formCount?.addEventListener('input', () => {
   const count = formCount.valueAsNumber;
   if (Number.isInteger(count) && count >= 1 && count <= 50) updateEstimate(count);
 });
 formCount?.addEventListener('change', () => updateEstimate(formCount.value));
-removedInput?.addEventListener('input', () => updateEstimate(countInput.value, true));
+removedInput?.addEventListener('input', () => {
+  const removed = removedInput.valueAsNumber;
+  selectedOutcome = removed === previousCount ? 'all' : removed;
+  updateEstimate(previousCount);
+});
+exactRemovedInput?.addEventListener('input', () => {
+  if (Number.isInteger(exactRemovedInput.valueAsNumber) && exactRemovedInput.validity.valid) {
+    selectedOutcome = exactRemovedInput.valueAsNumber;
+    updateEstimate(previousCount);
+  }
+});
+exactRemovedInput?.addEventListener('blur', () => {
+  if (Number.isFinite(exactRemovedInput.valueAsNumber) && !exactRemovedInput.validity.valid) {
+    selectedOutcome = Math.max(0, Math.min(previousCount, Math.trunc(exactRemovedInput.valueAsNumber)));
+  }
+  updateEstimate(previousCount);
+});
+outcomePresets.forEach(button => {
+  button.addEventListener('click', () => {
+    selectedOutcome = button.dataset.removalOutcome === 'all' ? 'all' : 0;
+    updateEstimate(previousCount);
+  });
+});
 reviewSteppers.forEach(button => {
   button.addEventListener('click', () => updateEstimate(previousCount + Number(button.dataset.reviewStep)));
 });
-document.querySelectorAll('[data-count]').forEach(button => button.addEventListener('click', () => updateEstimate(button.dataset.count)));
-updateEstimate(1);
+countPresets.forEach(button => button.addEventListener('click', () => updateEstimate(button.dataset.count)));
+updateEstimate(countInput?.value);
 
 const form = document.querySelector('#assessment-form');
 const message = document.querySelector('#form-message');
@@ -75,21 +148,22 @@ form?.addEventListener('submit', async event => {
   const count = normaliseCount(values.get('review_count'));
   values.set('review_count', count);
   message.textContent = '';
+  const detail = name => values.get(name)?.trim() || '';
   if (!live) {
-    const detail = name => values.get(name)?.trim() || 'Not provided';
+    const previewDetail = name => detail(name) || 'Not provided';
     const text = [
       'ReviewResolve — assessment request (not submitted)',
       '',
-      `Name: ${detail('full_name')}`,
-      `Business: ${detail('business_name')}`,
-      `Email: ${detail('email_address')}`,
-      `Phone: ${detail('phone_number')}`,
+      `Name: ${previewDetail('full_name')}`,
+      `Business: ${previewDetail('business_name')}`,
+      `Email: ${previewDetail('email_address')}`,
+      `Phone: ${previewDetail('phone_number')}`,
       `Number of reviews: ${count}`,
-      `Google profile link or business details: ${detail('review_url')}`,
+      `Google profile link or business details: ${previewDetail('review_url')}`,
       '',
-      `Review concern: ${detail('concern_category')}`,
-      `Review links:\n${detail('review_links')}`,
-      `Context: ${detail('reason')}`,
+      `Review concern: ${previewDetail('concern_category')}`,
+      `Review links:\n${previewDetail('review_links')}`,
+      `Context: ${previewDetail('reason')}`,
       '',
       `Upfront service fees if approved: ${money(count * fees.preparation)}`,
       `Success fees: ${money(fees.removal)} per successful removal`,
@@ -104,6 +178,14 @@ form?.addEventListener('submit', async event => {
     form.hidden = true; resultPanel.hidden = false; resultPanel.focus();
     return;
   }
+  // Keep optional details with the lead in its existing Additional context column.
+  const concern = detail('concern_category');
+  const phone = detail('phone_number');
+  const context = [detail('reason'), concern && 'Review concern: ' + concern, phone && 'Phone: ' + phone]
+    .filter(Boolean).join('\n');
+  values.set('reason', context);
+  values.delete('concern_category');
+  values.delete('phone_number');
   submit.disabled = true; submit.textContent = 'Sending your request…';
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 20000);
@@ -117,6 +199,14 @@ form?.addEventListener('submit', async event => {
     const response = await fetch(endpoint, { method: 'POST', body, credentials: 'omit', signal: controller.signal });
     if (!response.ok) throw new Error('Request not confirmed');
     const result = await response.json();
+    if (result.result === 'error' && result.code === 'throttled') {
+      message.textContent = 'You’ve reached the submission limit. Your details are still here. Please try again later.';
+      return;
+    }
+    if (result.result === 'error' && result.code === 'invalid_input') {
+      message.textContent = 'We couldn’t accept some of the details. Check your email address and review count, then try again.';
+      return;
+    }
     if (result.result !== 'success' || result.reference !== pendingRequest.id) throw new Error('Delivery not confirmed');
     pendingRequest = undefined;
     document.querySelector('#result-title').textContent = 'Your request has been received.';

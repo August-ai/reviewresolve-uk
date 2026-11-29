@@ -39,6 +39,8 @@ Review the `Leads` tab regularly and remove assessment-only enquiries within 90 
 
 The site uses `reviewresolve.co.uk` as its canonical domain. The sitemap supplies the page inventory to the builder, preview and checker. When adding a guide, include the canonical directory URL in `sitemap.xml`, add an editorial link from the relevant directory or service section, and register any new assets in `public-files.cjs`.
 
+For a significant change to a page outside the article collection, record the date in its `<lastmod>` entry. Article entries use the date in their editorial source.
+
 For GitHub Pages, select **Settings → Pages → Build and deployment → Source → GitHub Actions** using a repository maintainer account. The Pages workflow runs the checks and publishes `dist/` on a push to `main` or a manual run. The artifact includes the custom domain and nested 404 recovery. [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 After release, check the public directory, all three linked guides, the custom-domain sitemap and a deep missing URL. Verify an approved synthetic enquiry with plain-text business details against the deployed Apps Script version. Record the website release and first observed recrawl separately in the [acquisition plan](_planning/UK-SEO-PLAN.md).
@@ -47,7 +49,13 @@ The [50 article titles and directory roadmap](_planning/UK-EDITORIAL-DIRECTORY.m
 
 ## Blog publishing
 
-Edit article sources in `content/blog/`. Each article has an audience, a lead illustration, an optional worked study and links to primary sources. Record its actual publication date and update the modification date after a substantive revision. The first collection uses 29 November 2026. Set `published` and `updated` explicitly for subsequent releases.
+Edit article sources in `content/blog/`. Each article has an audience, a lead illustration, an optional worked study and links to primary sources. The original collection uses assigned editorial dates beginning in October 2022. For new articles, set `published` to the original release date. Add `updated` after a substantive revision on a later date. Unrevised articles display their publication date only.
+
+When updating guidance, check the relevant official instructions for the UK reader, revise the affected paragraph and update its source link when needed. Set `updateNote` to one sentence describing the change. The blog uses it to show readers what changed and surface recent revisions.
+
+Articles use the ReviewResolve editorial byline by default. `content/blog-contributors.json` lists eight suggested pen names. For an individually authored article, set `contributor` to the identifier for the writer’s approved public name. Keep author-to-article approvals in the editorial records. A name is shown on the site only when an article has that credit. With 50 articles, a 50% editorial and 50% individually authored split would require 25 verified individual credits.
+
+The blog’s policy timeline reads `content/review-history.json`. Record each announcement or legislative milestone with its original date and primary source, plus a relevant ReviewResolve guide.
 
 Add every new article to `content/guide-directory.json` with a task, business type and useful search terms. Run `npm run blog` after changes. It refreshes the public articles, help directory, blog index, editorial page, feed, study data and sitemap. Commit the generated files alongside the source. For new or revised illustrations, edit `tools/blog-art.py` and run it with Python and Pillow. The release build uses the committed WebP files and Node.js alone.
 

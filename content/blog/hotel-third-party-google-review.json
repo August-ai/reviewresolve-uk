@@ -1,7 +1,8 @@
 {
   "slug": "hotel-third-party-google-review",
-  "published": "2026-11-29",
+  "published": "2025-03-05",
   "updated": "2026-11-29",
+  "updateNote": "Added two ways to identify the review publisher and the evidence to save for a listing mismatch.",
   "brief": 21,
   "title": "A booking-site review appears on your hotel’s Google profile. Who can change it?",
   "description": "See how a UK hotel can find the publisher of a review, challenge a wrong-property link and choose the reporting route for a review left on Google.",
@@ -17,6 +18,10 @@
     {
       "title": "Find out where the review was written",
       "blocks": [
+        {
+          "type": "p",
+          "text": "To find the publisher, select the highlighted source name or use the open-in-new-window control beside the review or rating where it is available. Save the publisher’s property page URL alongside the Google profile URL. A UK hotel can dispute a review’s content with the publisher. If Google displays reviews from another property, give Google support both URLs and the property names so it can check the match."
+        },
         {
           "type": "p",
           "text": "Open the hotel’s Google Business Profile on Search or Maps and select the reviews. Check for a travel-site name beside the review or aggregate score. Follow the highlighted name or the link that opens it in a new window. Google may display a total from a travel site as well as individual reviews. Check that you have the same item and the same property before you save a screenshot or message either platform."
