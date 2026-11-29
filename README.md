@@ -22,13 +22,17 @@ Preview: http://127.0.0.1:4187/. Build output: `dist/`. You can also open `index
 - Luke Hapher's existing ReviewRemoval quote and photo are reused with permission supplied by the owner. Attribution remains ReviewRemoval; it does not imply Luke is a UK customer of this new brand. No aggregate ratings, customer volumes, turnaround promises or success rates have been copied.
 - No changes to ReviewRemoval.ca or ReviewsBoost.ca.
 
-## Enquiry delivery — still to configure
+## Enquiry delivery
 
-`config.js` intentionally has an empty `enquiryEndpoint`. The owner supplied UK fees but has not yet supplied or selected a UK enquiry inbox/pipeline. The local preview validates the form, prepares a downloadable request and explicitly says it has not been sent. It does not transmit data to the Canadian sites or invent a successful submission.
+The assessment form sends enquiries to a dedicated Google Apps Script web app. The web app records each enquiry on the `Leads` tab of the bound spreadsheet and confirms it with a request reference. A retry of the same submission keeps the same reference and writes one row. Check the sheet for enquiries with status `New`.
 
-To enable delivery, set a confirmed HTTPS endpoint in `config.js`. It must accept URL-encoded POST requests, allow the site origin through CORS, validate input and UK location on the server, provide spam protection/rate limiting, and return JSON `{"result":"success"}` only after the request is durably accepted and notifications are arranged. The UI handles failure/timeouts without discarding the user's input. Do not put private credentials into browser code.
+1. Open [ReviewResolve UK Leads](https://docs.google.com/spreadsheets/d/1EuCL171-xTixbFXiMRtgl4LXT1NNa_-xOrc-k5wnJi4/edit) and choose **Extensions → Apps Script**.
+2. Paste `apps-script/Code.gs` into `Code.gs`. In **Project Settings**, enable **Show "appsscript.json" manifest file in editor**, then replace its contents with `apps-script/appsscript.json`.
+3. Save, select `setupReviewResolve`, and click **Run**. Authorise the spreadsheet access so the script can write to the bound `Leads` tab.
+4. Choose **Deploy → New deployment → Web app**. Select **Me** under **Execute as** and **Anyone** under **Who has access** so visitors can submit without a Google login. Keep the spreadsheet sharing private. Copy the web app URL ending in `/exec`. [Google Apps Script web app deployment](https://developers.google.com/apps-script/guides/web)
+5. Set `enquiryEndpoint` in `config.js` to that `/exec` URL and rebuild using `npm run build`. Test the form on the preview with a synthetic enquiry, verify that one row appears in `Leads`, then publish the configured site and repeat the check on the public origin.
 
-Before public launch, replace the preview privacy information with the actual operator identity, contact details, retention and processor information; confirm business-specific service/cancellation terms and tax treatment; and configure the enquiry destination. `privacy.html` and `terms.html` describe the current local preview and proposed pricing; they are not a completed UK legal policy pack.
+An empty `enquiryEndpoint` keeps the preview in download mode. Update the public privacy information with the actual operator identity, contact details and retention arrangements before accepting enquiries. The prepared Sheets integration stores names, contact details and review information for assessment follow-up. Keep spreadsheet credentials in Google and use only the public web app URL in `config.js`.
 
 ## Domain and publication
 

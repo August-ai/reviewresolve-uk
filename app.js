@@ -50,8 +50,9 @@ const message = document.querySelector('#form-message');
 const submit = document.querySelector('#submit-request');
 const resultPanel = document.querySelector('#request-result');
 const endpoint = window.REVIEWRESOLVE_CONFIG?.enquiryEndpoint || '';
-const live = /^https:\/\//.test(endpoint);
+const live = /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(endpoint);
 let downloadUrl;
+let pendingRequest;
 if (form) {
   submit.disabled = false;
   if (live) {
@@ -66,10 +67,6 @@ form?.addEventListener('submit', async event => {
   if (values.get('website')) return;
   const count = normaliseCount(values.get('review_count'));
   values.set('review_count', count);
-  values.set('source', 'ReviewResolve.co.uk');
-  values.set('currency', 'GBP');
-  values.set('plan', `ReviewResolve UK: ${count} reviews; GBP ${count * 29} upfront + GBP 99 per successful removal`);
-  values.set('contact_detail', values.get('email_address'));
   message.textContent = '';
   if (!live) {
     const detail = name => values.get(name)?.trim() || 'Not provided';
@@ -104,10 +101,17 @@ form?.addEventListener('submit', async event => {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 20000);
   try {
-    const response = await fetch(endpoint, { method: 'POST', body: new URLSearchParams(values), credentials: 'omit', signal: controller.signal });
+    const body = new URLSearchParams(values);
+    const details = body.toString();
+    if (pendingRequest?.details !== details) {
+      pendingRequest = { details, id: crypto.randomUUID() };
+    }
+    body.set('request_id', pendingRequest.id);
+    const response = await fetch(endpoint, { method: 'POST', body, credentials: 'omit', signal: controller.signal });
     if (!response.ok) throw new Error('Request not confirmed');
     const result = await response.json();
-    if (result.result !== 'success' || result.notification_sent === false) throw new Error('Delivery not confirmed');
+    if (result.result !== 'success' || result.reference !== pendingRequest.id) throw new Error('Delivery not confirmed');
+    pendingRequest = undefined;
     document.querySelector('#result-title').textContent = 'Your request has been received.';
     document.querySelector('#result-copy').textContent = 'We’ll review your details and reply to the email address you provided. No payment has been taken.';
     document.querySelector('#download-request').hidden = true;
