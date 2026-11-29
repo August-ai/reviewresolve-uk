@@ -3,6 +3,7 @@
   "published": "2025-06-05",
   "updated": "2026-04-21",
   "title": "Can Head Office Commission Google Review Removal for a Franchisee?",
+  "searchTitle": "Who can approve Google review removal for a franchise?",
   "description": "Help for UK franchise teams agreeing who signs off review removal costs, who controls the branch’s Google Business Profile and who follows up.",
   "category": "Hiring and pricing",
   "audience": "UK franchise directors and brand operations teams",
@@ -115,6 +116,8 @@
     "text": "Provide the public listing and review references, tell us whether head office or the franchisee is coordinating, and include the latest Google report status. We’ll explain the proposed scope before you decide whether to approve paid work."
   },
   "related": [
+    "/google-review-removal-cost/",
+    "/#how-it-works",
     "/blog/multi-location-google-review-removal/",
     "/blog/google-review-removal-quote/",
     "/guides/google-review-removal-appeal/"

@@ -3,7 +3,8 @@
   "published": "2022-12-27",
   "brief": 23,
   "title": "A wedding supplier reviewed our venue after a booking dispute. What should we check?",
-  "description": "Distinguish a supplier’s dispute with a wedding venue from their direct experience as a guest or customer. See what public evidence can support a Google review report.",
+  "searchTitle": "Can a wedding venue challenge a supplier's Google review?",
+  "description": "A supplier left your wedding venue a Google review after a dispute. Check whether it describes a guest experience or a trade relationship before you report.",
   "category": "UK business sectors",
   "audience": "Wedding venue directors and events teams",
   "lead": "Identify what the person experienced and what interest they had in the transaction. A supplier may also have booked the venue or attended as a guest. A review arising from a commercial dispute may raise a conflict of interest if you can connect the reviewer, the relationship and the content of the post.",
@@ -103,6 +104,7 @@
     "text": "Send the public review link and the public evidence that connects the post to the supplier’s role. We can assess whether there is a case worth preparing."
   },
   "related": [
+    "/blog/wedding-guest-one-star-google-reviews/",
     "/blog/former-employee-google-review/",
     "/guides/fake-google-reviews/",
     "/blog/google-review-quote-only/"

@@ -2,6 +2,7 @@ const LEADS_TAB = 'Leads';
 const SHEET_PROPERTY = 'REVIEWRESOLVE_SPREADSHEET_ID';
 const LEADS_TIME_ZONE = 'America/Toronto';
 const RECEIVED_TIME_FORMAT = 'yyyy-mm-dd hh:mm:ss';
+const FORM_VERSION = '2026-11-29-form-v2';
 const LEAD_HEADERS = [
   'Received time',
   'Service + number of reviews',
@@ -16,22 +17,12 @@ const TEXT_LIMITS = {
   full_name: 120,
   business_name: 180,
   email_address: 254,
-  phone_number: 50,
   review_url: 2000,
-  concern_category: 100,
   review_links: 4000,
   reason: 5000
 };
-const REVIEW_CONCERNS = [
-  'No genuine experience',
-  'Conflict of interest',
-  'Harassment or threats',
-  'Personal information',
-  'Spam or advertising',
-  'Off-topic content',
-  'Unsure — please assess'
-];
 const REQUEST_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+const EMAIL_ADDRESS = /^[^\s@<>]+@[a-z\d](?:[a-z\d-]*[a-z\d])?(?:\.[a-z\d](?:[a-z\d-]*[a-z\d])?)*$/i;
 
 // Run from the Apps Script editor opened from the dedicated lead spreadsheet.
 function setupReviewResolve() {
@@ -58,13 +49,23 @@ function setupReviewResolve() {
   properties.setProperty(SHEET_PROPERTY, spreadsheet.getId());
 }
 
-function doGet() {
-  return json_({ result: 'error', code: 'post_required' });
+function doGet(event) {
+  if (!event || !event.parameter || event.parameter.health !== '1') {
+    return json_({ result: 'error', code: 'post_required' });
+  }
+  let ready = false;
+  try {
+    const spreadsheetId = PropertiesService.getScriptProperties().getProperty(SHEET_PROPERTY);
+    ready = Boolean(spreadsheetId && leadSheet_(spreadsheetId));
+  } catch (error) {
+    // Publish readiness without revealing spreadsheet details or error data.
+  }
+  return json_({ result: 'success', version: FORM_VERSION, ready });
 }
 
 function doPost(event) {
-  const lead = validateLead_(event);
-  if (!lead) return json_({ result: 'error', code: 'invalid_input' });
+  const { lead, field } = validateLead_(event);
+  if (!lead) return json_({ result: 'error', code: 'invalid_input', field });
 
   let lock;
   let locked = false;
@@ -76,8 +77,8 @@ function doPost(event) {
     locked = lock.tryLock(5000);
     if (!locked) return json_({ result: 'error', code: 'unavailable' });
 
-    const sheet = SpreadsheetApp.openById(spreadsheetId).getSheetByName(LEADS_TAB);
-    if (!sheet || !hasLeadHeaders_(sheet)) return json_({ result: 'error', code: 'unavailable' });
+    const sheet = leadSheet_(spreadsheetId);
+    if (!sheet) return json_({ result: 'error', code: 'unavailable' });
 
     const lastRow = sheet.getLastRow();
     if (hasSavedLead_(sheet, lastRow, lead.request_id)) {
@@ -125,26 +126,44 @@ function hasSavedLead_(sheet, lastRow, requestId) {
 
 function validateLead_(event) {
   const post = event && event.postData;
-  if (!post || !/^application\/x-www-form-urlencoded(?:;|$)/i.test(post.type || '')) return null;
-  if (Number(post.length) > 131072) return null;
+  if (!post || !/^application\/x-www-form-urlencoded(?:;|$)/i.test(post.type || '')) return {};
+  if (Number(post.length) > 131072) return {};
   const params = event.parameter;
-  if (!params || params.website || !REQUEST_ID.test(params.request_id || '')) return null;
-  if (!/^(?:[1-9]|[1-4][0-9]|50)$/.test(params.review_count || '')) return null;
-
-  const lead = { request_id: params.request_id.toLowerCase(), review_count: Number(params.review_count) };
-  for (const [name, maximum] of Object.entries(TEXT_LIMITS)) {
-    const value = params[name];
-    if (value === undefined) {
-      lead[name] = '';
-      continue;
-    }
-    if (typeof value !== 'string' || value.length > maximum || /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(value)) return null;
-    lead[name] = value.trim();
-    if (name !== 'reason' && name !== 'review_links' && /[\r\n\t]/.test(lead[name])) return null;
+  if (!params || params.website || params.assessment_website || typeof params.request_id !== 'string' || !REQUEST_ID.test(params.request_id)) {
+    return {};
   }
-  if (!lead.full_name || !lead.business_name || !/^[^\s@<>]+@[^\s@<>.]+(?:\.[^\s@<>.]+)+$/.test(lead.email_address)) return null;
-  if (lead.concern_category && !REVIEW_CONCERNS.includes(lead.concern_category)) return null;
-  return lead;
+  const lead = { request_id: params.request_id.toLowerCase() };
+  for (const field of ['full_name', 'business_name', 'email_address']) {
+    const value = cleanText_(params[field], false);
+    if (!value || value.length > TEXT_LIMITS[field]) return { field };
+    lead[field] = value;
+  }
+  if (!EMAIL_ADDRESS.test(lead.email_address)) return { field: 'email_address' };
+
+  const count = params.review_count === undefined ? '' : String(params.review_count).trim();
+  lead.review_count = count === '' ? 1 : Number(count);
+  if ((count && !/^\d+$/.test(count)) || lead.review_count < 1 || lead.review_count > 50) {
+    return { field: 'review_count' };
+  }
+
+  for (const field of ['review_url', 'review_links', 'reason']) {
+    lead[field] = cleanText_(params[field], field !== 'review_url')
+      .slice(0, TEXT_LIMITS[field])
+      .replace(/[\ud800-\udbff]$/, '')
+      .trimEnd();
+  }
+  return { lead };
+}
+
+function cleanText_(value, multiline) {
+  if (typeof value !== 'string') return '';
+  const text = value.replace(/[\u0000-\u0008\u000e-\u001f\u007f]/g, '');
+  return (multiline ? text.replace(/\r\n?|[\u2028\u2029]/g, '\n').replace(/[\v\f]/g, ' ') : text.replace(/\s+/g, ' ')).trim();
+}
+
+function leadSheet_(spreadsheetId) {
+  const sheet = SpreadsheetApp.openById(spreadsheetId).getSheetByName(LEADS_TAB);
+  return sheet && hasLeadHeaders_(sheet) ? sheet : null;
 }
 
 function hasLeadHeaders_(sheet) {

@@ -425,6 +425,204 @@ def render(post):
         flow(draw, 243, [("Driving school", "Lessons or vehicle"), ("Test provider", "Conduct of test"), ("Review", "Specific claim")])
         panel(draw, 382, 175, "Match the complaint to the right route",
               ("Use the test provider for examiner conduct.", "Check a separate claim about the school."))
+    elif slug == "google-review-removal-agency-owner-access":
+        panel(draw, 56, 131, "Disputed review", ("Identify the review and policy concern.",), 1, RUST)
+        panel(draw, 210, 145, "Agency requests primary ownership",
+              ("Ask which task requires access.", "Keep the business in control of its profile."))
+        flow(draw, 407, [("Define scope", "Agree the work"), ("Check roles", "Limit permissions"),
+                          ("Record exit", "Set a handover date")])
+    elif slug == "remove-one-sentence-google-review":
+        panel(draw, 56, 221, "Review of a repair shop",
+              ("“My repair wasn’t ready when they said it would be.”", ""), 2, RUST)
+        draw.rounded_rectangle((608, 160, 1059, 194), 5, fill=NAVY)
+        label(draw, (622, 162), "Another customer’s home address redacted", 20, WHITE)
+        label(draw, (608, 214), "Flag the sentence that discloses private details.", 21, MUTED)
+        panel(draw, 309, 101, "The author can edit their review", ("They control their own wording.",))
+        panel(draw, 436, 120, "The business can report the review",
+              ("Point Google to the private disclosure.",))
+    elif slug == "google-fake-review-warning-appeal":
+        draw.rounded_rectangle((556, 56, 1136, 250), 15, fill=WHITE, outline=RULE, width=2)
+        label(draw, (581, 73), "Google Maps business listing", 27, NAVY, True)
+        draw.rounded_rectangle((580, 121, 1112, 182), 7, fill="#f9e9c9")
+        label(draw, (602, 132), "Warning about removed fake reviews", 24, "#734a14", True)
+        stars(draw, 597, 215, 0)
+        panel(draw, 275, 119, "Google notice about your profile",
+              ("Open the restriction appeal route.",))
+        panel(draw, 419, 130, "A disputed individual review",
+              ("Check the post and its report status separately.",), 1, RUST)
+    elif slug == "google-review-impersonates-clinic-consultant":
+        for x, label_text, detail, colour in [
+            (556, "Clinic staff page", "Published consultant", BLUE),
+            (853, "Maps contributor", "Claims same identity", RUST),
+        ]:
+            draw.rounded_rectangle((x, 56, x + 283, 290), 15, fill=WHITE, outline=RULE, width=2)
+            label(draw, (x + 21, 78), label_text, 24, colour, True)
+            draw.ellipse((x + 21, 126, x + 108, 213), fill=SOFT, outline=RULE, width=2)
+            draw.ellipse((x + 51, 140, x + 78, 167), fill=BLUE)
+            draw.rounded_rectangle((x + 39, 172, x + 90, 199), 13, fill=BLUE)
+            label(draw, (x + 21, 236), detail, 21, NAVY)
+        panel(draw, 324, 184, "A separate review on the clinic listing",
+              ("Record its link and the claim of authority.", "Save the contributor and clinic page links too."), 1, RUST)
+    elif slug == "delete-google-business-profile-remove-reviews":
+        panel(draw, 56, 138, "Remove profile content and managers",
+              ("Account access and owner replies can be lost.",))
+        panel(draw, 219, 143, "Public customer review",
+              ("The customer’s review can remain on Maps.",), 1, RUST)
+        flow(draw, 422, [("Open business", "Keep the listing"), ("Duplicate", "Resolve the listing"),
+                          ("One review", "Check the policy")])
+    elif slug == "google-review-fraud-allegation-solicitor":
+        panel(draw, 56, 148, "One-star review of the business",
+              ("Save the exact allegation and its public link.",), 1, RUST)
+        draw.rounded_rectangle((608, 152, 921, 183), 5, fill="#f9e9c9")
+        label(draw, (622, 154), "“Fraud” allegation marked", 20, "#734a14", True)
+        panel(draw, 231, 128, "Google Maps policy",
+              ("Identify a specific policy concern in the post.",))
+        panel(draw, 388, 159, "Solicitor and legal route",
+              ("Record the exact words, context and dates.", "Ask a solicitor to assess the legal issue."), tone=RUST)
+    elif slug == "paid-one-star-google-reviews":
+        panel(draw, 47, 110, "Cash offer naming a workshop", ("Target · North Bristol branch",), tone=RUST)
+        for y, title, note in [
+            (175, "Review A", "Publicly acknowledges the payment offer"),
+            (292, "Review B", "Repeats the phrase “purple service envelope”"),
+            (409, "Review C", "Similar timing. Connection unconfirmed"),
+        ]:
+            panel(draw, y, 100, title, (note,), 1, RUST if y < 409 else BLUE)
+    elif slug == "ai-written-google-review-fake-evidence":
+        panel(draw, 51, 140, "Review A · MRI scan",
+              ("The branch page lists ultrasound only.", "Check what the branch offered at the time."), 1, RUST)
+        panel(draw, 222, 140, "Review B · ultrasound delay",
+              ("The branch offers this appointment.", "Investigate the complaint privately."), 1)
+        draw.rounded_rectangle((556, 405, 1136, 546), 15, fill=WHITE, outline=RULE, width=2)
+        label(draw, (608, 429), "Writing style alone", 26, BLUE, True)
+        label(draw, (608, 471), "Cannot tell you whether a visit took place.", 23, NAVY)
+    elif slug == "google-maps-review-report-cancelled":
+        panel(draw, 45, 106, "Maps report history", ("Status · Report cancelled",), tone=RUST)
+        panel(draw, 176, 145, "Monday · original review",
+              ("The customer describes a delay.", ""), 1, RUST)
+        draw.rounded_rectangle((608, 264, 1020, 296), 5, fill=NAVY)
+        label(draw, (622, 267), "Staff member’s private number redacted", 20, WHITE)
+        panel(draw, 348, 153, "Wednesday · same review link",
+              ("The complaint about the delay is still visible.", "The private number is gone."), 1)
+        label(draw, (608, 530), "Record what changed before reporting again.", 22, MUTED, True)
+    elif slug == "google-review-removal-invoice-check":
+        panel(draw, 52, 148, "Invoice · success fees",
+              ("Review A     £99", "Review C     £99"))
+        for y, title, note, tone in [
+            (224, "A · matched decision", "The outcome matches the invoiced review.", BLUE),
+            (330, "B · still visible", "No success fee in this example.", MUTED),
+            (436, "C · outcome unconfirmed", "Ask for a record tied to this review.", RUST),
+        ]:
+            panel(draw, y, 91, title, (note,), tone=tone)
+    elif slug == "google-maps-review-summary-wrong-business":
+        panel(draw, 55, 160, "Google Maps listing · fictional Leeds hotel",
+              ("An unfamiliar phrase appears under the name.",))
+        draw.rounded_rectangle((608, 158, 1000, 194), 6, fill="#f9e9c9")
+        label(draw, (623, 161), "“24-hour room service”", 24, "#734a14", True)
+        panel(draw, 245, 123, "Editorial summary",
+              ("Check whether the hotel offers that service.",))
+        panel(draw, 401, 141, "An individual customer review",
+              ("Open the contribution and check its wording.", "Report the item where the issue actually appears."), 2, RUST)
+    elif slug == "google-review-still-in-website-widget":
+        panel(draw, 56, 164, "Google Maps · current listing",
+              ("4.3 average · 49 ratings", "The disputed review is no longer displayed."), 4)
+        panel(draw, 248, 164, "Branch website · older widget feed",
+              ("4.2 average · 50 ratings", "The older copy still includes the review."), 4, RUST)
+        flow(draw, 450, [("Source", "Compare the listing"), ("Feed", "Check the refresh"),
+                          ("Website", "Verify both displays")])
+    elif slug == "google-review-fake-clinic-payment-link":
+        panel(draw, 50, 167, "Review on a clinic listing",
+              ("A post asks for an appointment deposit.", ""), 1, RUST)
+        draw.rounded_rectangle((608, 145, 1020, 181), 5, fill=NAVY)
+        label(draw, (622, 149), "Suspected payment link redacted", 22, WHITE)
+        panel(draw, 239, 110, "Use the clinic’s established booking contact",
+              ("Check the public website or usual phone number.",))
+        panel(draw, 376, 159, "Two reports cover two different items",
+              ("Google · flag the review on Maps.", "NCSC · report the suspected scam destination."))
+    elif slug == "restaurant-food-hygiene-rating-google-review":
+        panel(draw, 52, 130, "Google review · 24 October",
+              ("“It still has a council hygiene rating of 2.”",), 1, RUST)
+        for x, heading, value, date_line, colour in [
+            (556, "Earlier inspection", "2", "4 June", RUST),
+            (853, "Later inspection", "5", "9 October", BLUE),
+        ]:
+            draw.rounded_rectangle((x, 211, x + 283, 421), 15, fill=WHITE, outline=RULE, width=2)
+            label(draw, (x + 22, 231), heading, 25, colour, True)
+            label(draw, (x + 23, 267), value, 70, colour, True)
+            label(draw, (x + 22, 366), date_line, 23, NAVY)
+        panel(draw, 447, 111, "Same premises, different dates",
+              ("The manager verified the later record on 20 October.",))
+    elif slug == "clone-firm-google-reviews":
+        panel(draw, 52, 128, "One-star Google review",
+              ("The reviewer describes paying a deposit.",), 1, RUST)
+        panel(draw, 202, 129, "Genuine firm · contact listed by the FCA",
+              ("Compare the published website and number.",))
+        panel(draw, 354, 128, "Reported clone · different contact details",
+              ("The firm reference number appears to match.",), tone=RUST)
+        label(draw, (590, 521), "Check full contact details, including the domain.", 22, NAVY, True)
+    elif slug == "hotel-google-review-photo-wrong-property":
+        panel(draw, 51, 104, "Room photo in a one-star review",
+              ("Compare the image to dated room references.",), 1, RUST)
+        for x, heading, arched, tone in [
+            (556, "Review photo", True, RUST),
+            (753, "York reference", False, MUTED),
+            (950, "Harrogate reference", True, BLUE),
+        ]:
+            draw.rounded_rectangle((x, 186, x + 186, 387), 13, fill=WHITE, outline=RULE, width=2)
+            label(draw, (x + 12, 204), heading, 18, tone, True)
+            window = (x + 49, 243, x + 139, 320)
+            if arched:
+                draw.rounded_rectangle(window, 38, fill=SOFT, outline=BLUE, width=3)
+                draw.rectangle((x + 49, 281, x + 139, 320), fill=SOFT, outline=BLUE, width=3)
+                for offset in (79, 109):
+                    draw.line((x + offset, 281, x + offset, 320), fill=BLUE, width=2)
+                draw.rounded_rectangle((x + 66, 335, x + 122, 359), 3, fill=SOFT, outline=BLUE, width=2)
+                draw.line((x + 94, 335, x + 94, 359), fill=BLUE, width=2)
+            else:
+                draw.rectangle(window, fill=SOFT, outline=MUTED, width=3)
+                draw.line((x + 94, 243, x + 94, 320), fill=MUTED, width=3)
+        panel(draw, 422, 139, "Look for features that distinguish the rooms",
+              ("Compare the window and the tiled recess.", "A match on a common fixture tells you less."))
+    elif slug == "wedding-guest-one-star-google-reviews":
+        panel(draw, 50, 107, "Six one-star reviews",
+              ("All refer to the same reception.",), 1, RUST)
+        for y, heading, line, tone in [
+            (180, "First-hand account", "The guest describes what happened at the venue.", BLUE),
+            (301, "Explicitly second-hand", "A friend described the reception.", RUST),
+            (422, "Experience unclear", "The rating alone gives little to check.", MUTED),
+        ]:
+            panel(draw, y, 100, heading, (line,), tone=tone)
+    elif slug == "google-review-reveals-home-address":
+        panel(draw, 49, 109, "Service-area Business Profile",
+              ("Home address hidden on profile.",))
+        draw.rounded_rectangle((993, 67, 1110, 140), 6, fill=SOFT)
+        draw.line((1004, 111, 1045, 92, 1099, 116), fill=RULE, width=5)
+        draw.line((1050, 73, 1073, 134), fill=RULE, width=4)
+        draw.ellipse((1031, 81, 1084, 132), outline=BLUE, width=2)
+        panel(draw, 185, 159, "One-star review text",
+              ("The reviewer publishes a home address.", ""), 1, RUST)
+        draw.rounded_rectangle((608, 278, 1004, 311), 4, fill=NAVY)
+        label(draw, (622, 281), "Residential address redacted", 20, WHITE)
+        panel(draw, 373, 154, "Separate photo attached to the review", ())
+        draw.rounded_rectangle((608, 431, 714, 498), 5, fill=SOFT, outline=RULE, width=2)
+        draw.polygon(((618, 474), (649, 445), (701, 477), (701, 490), (618, 490)), fill=RULE)
+        draw.rounded_rectangle((643, 470, 693, 482), 2, fill=NAVY)
+        label(draw, (732, 438), "The photo can expose the same detail.", 20, NAVY, True)
+        label(draw, (732, 469), "Report the exact photo separately.", 20, NAVY)
+    elif slug == "letting-agency-deposit-dispute-google-review":
+        panel(draw, 52, 154, "One-star review of a letting agent",
+              ("“The scheme let them keep the full £200.”", "The tenant also describes slow replies."), 1, RUST)
+        draw.line((607, 140, 1021, 140), fill=GOLD, width=3)
+        panel(draw, 230, 160, "Deposit decision · fictional England case",
+              ("Cleaning awarded  £100", "Damage awarded  £0"))
+        panel(draw, 418, 129, "What the decision can establish",
+              ("Compare the award with the exact claim.", "Check any complaint about replies separately."))
+    elif slug == "google-ads-shop-rating-vs-maps-reviews":
+        panel(draw, 54, 150, "Google search ad · UK shop domain",
+              ("3.8 stars · shop rating", "Check the domain, country and review source."))
+        panel(draw, 226, 150, "Google Maps · high-street branch",
+              ("4.6 stars · 50 Google ratings", "Find the individual review on the branch listing."))
+        flow(draw, 429, [("Capture", "Record the stars"), ("Trace", "Identify the source"),
+                          ("Report", "Use the right route")])
     elif slug == "google-reviews-public-event-politics":
         panel(draw, 56, 151, "Google review after an event",
               ("Check for a visit or a service.", "Read the full review first."), 1, RUST)

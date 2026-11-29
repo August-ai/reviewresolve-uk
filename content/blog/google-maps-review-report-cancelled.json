@@ -1,0 +1,129 @@
+{
+  "slug": "google-maps-review-report-cancelled",
+  "brief": 59,
+  "published": "2026-11-29",
+  "category": "Policy and evidence",
+  "title": "Google Maps Says “Report Cancelled”. Should We Report the Review Again?",
+  "searchTitle": "Google Maps review report cancelled: what to check next",
+  "description": "Google Maps cancelled a review report. Check what changed in the review or listing, then decide whether to close the case or report a current policy issue.",
+  "audience": "UK business owners and managers following up a cancelled Maps report",
+  "lead": "Check whether the review is still visible and whether the original policy concern remains. In Google Maps report history, “Report cancelled” can appear after the content or place was edited or removed. Start a fresh report only if you can identify a current review and explain the policy issue it raises.",
+  "visual": {
+    "title": "A Maps report was cancelled",
+    "subtitle": "Check the current review before acting again.",
+    "alt": "An illustrated cancelled-report notice sits above dated captures of a one-star review. The second capture shows that the private detail was removed from the review."
+  },
+  "sections": [
+    {
+      "title": "Check which screen shows the status",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google documents “Report cancelled” in the Maps app’s Reports section, which can show reports of reviews or other contributions such as photos. Open the entry and confirm what you flagged. Use the original review link if you have it. If you flagged a photo, check that photo, even if the attached review still appears."
+        },
+        {
+          "type": "p",
+          "text": "Google’s Reviews Management Tool has its own statuses for business reports. If that tool shows a decision pending or says Google found no policy violation, follow the route for that status. A Maps cancellation on another report does not create an appeal or tell you what happened to the business report."
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s Maps report history status definitions",
+          "href": "https://support.google.com/contributionpolicy/answer/7445749?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Compare the original review with what is live",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the original link and check the business name and location. Look at the rating, the exact passage you flagged and any image that supported your concern. Save the date, time and where you checked. Google says the date shown on an edited review can reflect the last edit, so record your own observation separately."
+        },
+        {
+          "type": "table",
+          "caption": "Three reasons to pause before submitting another report",
+          "headers": ["What you can verify now", "What to record", "What to do next"],
+          "rows": [
+            ["The review wording or photo changed", "Keep the original observation and describe what is visible today. Check whether the flagged material remains.", "Close the policy issue if the edit resolved it. If the current review still raises a specific concern, check whether another report for that same item is already open before reporting the live version."],
+            ["The place changed", "Record the listing the original link now opens. Check the business name, branch and address against your original record.", "Resolve a wrong or duplicate listing through the appropriate profile route. Assess any review still visible on your own listing on its current facts."],
+            ["The review or flagged photo is no longer visible", "Record what you checked and when. A broken deep link alone may be inconclusive, so check the listing too.", "Keep the record and pause. If material appears again, match the new reference to the original before deciding how to proceed."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The cancellation label alone does not establish who changed the content, whether Google agreed with the report or whether anyone you hired caused it to disappear. Record the visible outcome and keep any confirmation from Google alongside it."
+        }
+      ]
+    },
+    {
+      "title": "Worked example from a repair shop",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional case with two observations",
+          "text": "On Monday, a repair shop reports a one-star review. It describes a real delay and gives a member of staff’s private mobile number. On Wednesday, Maps displays a cancellation. The review link still opens on the same shop listing, but the number is gone. The manager records that the disclosure is no longer visible and handles the delay as a separate customer service matter."
+        },
+        {
+          "type": "p",
+          "text": "Suppose the current review instead paraphrases the complaint while leaving the number in place. The manager identifies exactly where the disclosure remains and checks for an open business report. If a new report is appropriate, it should describe the current item and its policy issue. Use a redacted capture for any internal handover that does not require the number itself."
+        },
+        {
+          "type": "example",
+          "title": "Case note to adapt",
+          "text": "Maps report entry and date ___ · Original review or photo link ___ · Branch checked ___ · Date and time observed ___ · What changed ___ · What remains visible ___ · Any existing business report or decision ___ · Next action ___"
+        }
+      ]
+    },
+    {
+      "title": "Choose the route for the item you find",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If the affected listing still belongs to your business and the review remains visible, use the business reporting route for a new policy concern. If a business report is already open, check its status in the account that manages that location. If it has been declined, learn what an eligible appeal requires before preparing more evidence."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Reviews Management Tool for the business",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Read the UK guide to checking a business report or appeal",
+          "href": "/guides/google-review-removal-appeal/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps Help for reporting and tracking content",
+      "url": "https://support.google.com/contributionpolicy/answer/7445749?hl=en-GB",
+      "note": "Defines the cancellation status for reviews and media reported in Maps."
+    },
+    {
+      "title": "Google Business Profile Help for reporting individual reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains business report statuses, the Reviews Management Tool and eligible appeals."
+    },
+    {
+      "title": "Google Maps Help for edited reviews and ratings",
+      "url": "https://support.google.com/maps/answer/6230175?hl=en-GB",
+      "note": "Describes what a reviewer can edit and how an edit can change the displayed date."
+    },
+    {
+      "title": "Google’s guidance on duplicate Business Profiles",
+      "url": "https://support.google.com/business/answer/12756178?hl=en-GB",
+      "note": "Gives the separate routes for a duplicate listing or ownership issue."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment of the current review",
+    "href": "/#assessment",
+    "text": "If a review still visible on your UK listing raises a policy concern, send its public link, the listing and the status you see. A short description of what changed is enough to start. Keep any private information out of your message."
+  },
+  "related": [
+    "/guides/google-review-removal-appeal/",
+    "/blog/google-review-disappeared-came-back/",
+    "/blog/remove-one-sentence-google-review/"
+  ]
+}

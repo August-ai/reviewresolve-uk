@@ -3,7 +3,8 @@
   "category": "Clinics and practices",
   "slug": "private-scan-clinic-companion-google-review",
   "title": "Can a Private Scan Clinic Challenge a Google Review Written by a Patient’s Companion?",
-  "description": "A UK diagnostic clinic guide to evaluating a companion’s firsthand experience, secondhand claims and potential policy concerns without confirming anyone’s care.",
+  "searchTitle": "When a patient's companion reviews a scan clinic on Google",
+  "description": "A patient’s companion left your scan clinic a Google review. Separate what they witnessed from second-hand claims while protecting the patient’s privacy.",
   "audience": "Diagnostic clinic managers",
   "brief": 14,
   "lead": "A person can have genuine experience with a scan clinic without receiving or paying for the scan. Before reporting their Google review, separate what they directly experienced from what they heard about someone else’s care. Any claim that relates to an identifiable person deserves private handling.",
@@ -111,6 +112,7 @@
     "text": "If a particular part appears to describe a different business or discloses private details, send the public listing and a short description of the concern. Omit names, appointment information and clinical records."
   },
   "related": [
+    "/google-review-removal-checker/",
     "/blog/private-gp-google-review-reply/",
     "/blog/physiotherapy-review-wrong-clinic/",
     "/guides/fake-google-reviews/"

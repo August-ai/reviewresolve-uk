@@ -1,0 +1,158 @@
+{
+  "slug": "google-ads-shop-rating-vs-maps-reviews",
+  "brief": 70,
+  "published": "2026-11-29",
+  "category": "UK business sectors",
+  "title": "Our Google Ad Shows Fewer Stars Than Our Shop on Maps. Which Reviews Can We Challenge?",
+  "searchTitle": "Why Google Ads and Maps show different star ratings",
+  "description": "Your Google ad and shop listing show different stars. Trace the rating to the UK domain, branch or review publisher before paying to challenge a review.",
+  "audience": "UK retailers with a physical shop and a website",
+  "lead": "Find out what the stars belong to before you commission any review work. A shop rating beside a text ad usually points to the retailer’s online shop domain in a particular country. A Google Maps score belongs to a place or Business Profile. The two can differ because they describe different accounts and customer experiences.",
+  "visual": {
+    "title": "Same retailer, different stars",
+    "subtitle": "Follow the ad to the domain and Maps to the branch.",
+    "alt": "A fictional Google text ad shows a 3.8 shop rating for the UK domain, while a Maps listing shows a 4.6 score for a single branch."
+  },
+  "sections": [
+    {
+      "title": "Identify the rating customers are seeing",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Three places a retailer can see ratings on Google",
+          "headers": ["What you see", "What it describes", "What to trace"],
+          "rows": [
+            ["Stars beside a retailer’s text ad", "A shop rating can describe the overall shopping experience for a domain and country.", "Save the ad, visible domain, country and date. Use the shop-rating lookup in Google’s Ads guidance."],
+            ["Stars beside a store name and street address in Maps", "The Google score for an individual place averages the ratings published on Google for that place.", "Save the full branch listing and the direct link to the particular review you want to check."],
+            ["Stars beside the name of an individual product in Shopping", "A product rating concerns the item itself.", "Record the exact product and rating surface. Use Google’s Product Ratings guidance to identify the relevant source."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Start from the screenshot the customer saw. Record whether it shows a domain, a street address or a particular item. Google can also display reviews from other publishers on a Business Profile. Where you can see a publisher label or source link, record it before drawing conclusions from the stars."
+        },
+        {
+          "type": "link",
+          "label": "Use Google’s shop-rating lookup instructions for your domain",
+          "href": "https://support.google.com/google-ads/answer/2375474/about-seller-ratings-ads-extensions?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Trace the disputed review to its publisher",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "For an ad, match the displayed domain and country to the result in Google’s lookup. If the same domain serves multiple countries, check the country shown before comparing its rating with a UK screenshot.",
+            "Read the source of the disputed review. Google says it combines inputs for shop ratings, including Google Customer Reviews, reviews associated with the domain and data from other sources. Follow the named publisher’s dispute process for a review that it hosts.",
+            "For a Maps review, open the exact branch and find the individual contribution. Identify the potential policy issue in that post and preserve the direct link. Check carefully if the branch also shows reviews attributed to another site."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If the ad appears to show another shop’s rating, compare the visible ad domain with the shop domain and name recorded by Merchant Center or your review partner. Google’s troubleshooting instructions explain where to ask for investigation if those identifiers already match. The star difference on its own does not tie the ad to a particular negative review."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s instructions for incorrect shop ratings",
+          "href": "https://support.google.com/merchants/answer/190657?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Worked example from a UK retailer",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional case · website orders and a high-street branch",
+          "text": "A retailer sees a 3.8 shop rating beside a UK text ad and a 4.60 score for its high-street branch. The online reviews it wants to dispute concern home deliveries and are hosted by a named review publisher. Separately, its Maps listing has a one-star review describing a service offered at another branch."
+        },
+        {
+          "type": "p",
+          "text": "For the branch, assume 50 published Google ratings totalling 230 stars. If the one-star rating comes out and everything else stays fixed, the branch averages 229 divided by 49, about 4.67. In the chart, the shop rating is held at 3.8 because the example isolates the branch change and keeps the shop-rating inputs fixed. Google uses a weighted approach to shop ratings, so the branch calculation cannot forecast the score on a real ad."
+        },
+        {
+          "type": "p",
+          "text": "The retailer can ask the named publisher about specific online delivery reviews and separately decide whether the wrong-branch Maps review warrants a report. It can check each result against the relevant source after any decision. A higher branch average alone cannot say what happened to the shop rating."
+        }
+      ]
+    },
+    {
+      "title": "Ask for a quote that names the right review and surface",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Handover note to adapt",
+          "text": "We saw this rating on [Google ad, product listing or Maps branch] on [date]. The country and domain, or the full branch address, are [details]. The individual review appears at [public link] and is published by [source if known]. The issue is [specific passage, wrong location or other checkable mismatch]. Please confirm which route applies and what work would be included."
+        },
+        {
+          "type": "p",
+          "text": "For a shop rating or product rating, begin with the publisher and Google’s instructions for that surface. For an individual Maps review on a UK shop listing, Google’s reporting process considers the specific policy issue. If you hire help, ask which individual reviews are included and how the provider will show the outcome for each one."
+        },
+        {
+          "type": "link",
+          "label": "See how to match an invoice to individual review outcomes",
+          "href": "/blog/google-review-removal-invoice-check/"
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "What changes when the branch loses one one-star rating?",
+    "method": "All values are fictional. The Maps baseline divides 230 rating points by 50 ratings. The model removes one 1-star rating and divides 229 by 49, rounding to two decimal places. The UK shop score of 3.8 is an assumed displayed value held fixed to isolate the branch change. Google’s actual shop-rating weights and ad display behaviour are outside the model.",
+    "unit": "Rating in stars · bars use a 0 to 5 scale",
+    "scaleMax": 5,
+    "series": [
+      { "label": "Maps branch · before", "value": 4.6 },
+      { "label": "Maps branch · after", "value": 4.67 },
+      { "label": "UK ad shop rating · before", "value": 3.8 },
+      { "label": "UK ad shop rating · after", "value": 3.8 }
+    ],
+    "tableCaption": "Fictional ratings for the same retailer on two surfaces",
+    "headers": ["Rating surface", "Scenario", "Branch ratings", "Branch star points", "Plotted stars", "Calculation or assumption"],
+    "rows": [
+      ["Google Maps branch", "Before", 50, 230, 4.6, "230 divided by 50"],
+      ["Google Maps branch", "After", 49, 229, 4.67, "229 divided by 49, rounded"],
+      ["UK Google ad shop rating", "Before", "", "", 3.8, "Assumed visible value"],
+      ["UK Google ad shop rating", "After", "", "", 3.8, "Held fixed for this scenario"]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Ads Help · About shop ratings",
+      "url": "https://support.google.com/google-ads/answer/2375474/about-seller-ratings-ads-extensions?hl=en-GB",
+      "note": "Describes rating inputs, weighting, eligibility and the lookup for a domain and country."
+    },
+    {
+      "title": "Google Merchant Center Help · Shop rating troubleshooting",
+      "url": "https://support.google.com/merchants/answer/190657?hl=en-GB",
+      "note": "Explains how to handle reviews held by another publisher and apparent shop or domain mismatches."
+    },
+    {
+      "title": "Google Business Profile Help · How local review scores work",
+      "url": "https://support.google.com/business/answer/4801187?hl=en-GB",
+      "note": "Explains the calculation for the published Google ratings of an individual place."
+    },
+    {
+      "title": "Google Merchant Center Help · About Product Ratings",
+      "url": "https://support.google.com/merchants/answer/6059553?hl=en-GB",
+      "note": "Describes the product-specific ratings shown in Shopping contexts."
+    },
+    {
+      "title": "Google Business Profile Help · Reporting a review",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Gives the free reporting route and eligibility for individual Business Profile reviews."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment of the Maps review",
+    "href": "/#assessment",
+    "text": "If you can identify a disputed Google review on your UK shop’s Maps listing, send its public link and the specific concern. We’ll assess that review and explain any proposed work before you approve it."
+  },
+  "related": [
+    "/blog/google-review-still-in-website-widget/",
+    "/blog/google-review-removal-invoice-check/",
+    "/blog/hotel-third-party-google-review/"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "slug": "wedding-guest-one-star-google-reviews",
+  "brief": 67,
+  "published": "2026-11-29",
+  "category": "UK business sectors",
+  "title": "Six One-Star Google Reviews After a Wedding. Which Can the Venue Challenge?",
+  "searchTitle": "One-star Google reviews after a wedding reception",
+  "description": "Six one-star Google reviews follow one wedding. Use the venue’s records and the wording of each post to decide which to investigate, clarify or report.",
+  "audience": "UK wedding venue owners and event managers",
+  "lead": "Check what each reviewer experienced and which business provided it. A guest can use the venue’s services without signing the wedding contract. Someone who says they stayed home and only reposts a friend's account raises a different question. Assess each review on its own evidence, even when they all arrive on the same day.",
+  "visual": {
+    "title": "Six reviews after one wedding",
+    "subtitle": "Check what each person experienced at the venue.",
+    "alt": "A fictional wedding venue's Google listing receives six one-star reviews. Three sample cards show direct experience, an explicit admission of no direct contact and an unclear account."
+  },
+  "sections": [
+    {
+      "title": "Start with the service each person describes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google’s genuine experience rule concerns the reviewer’s actual dealings with a place or business. At a reception, a guest might buy a drink, ask staff to open an accessible entrance or use the cloakroom. Those are direct experiences even when somebody else paid the venue hire. A cancelled guest may also have dealt directly with the venue by phone or email. Check what actually happened before relying on whether someone attended."
+        },
+        {
+          "type": "p",
+          "text": "Start with the reception date, the service the reviewer mentions and the businesses responsible for it. A caterer and a venue may both have dealt with a guest. For example, a food complaint may involve an outside caterer, while the same guest’s experience of venue staff could still belong on the venue’s listing. Identify the exact claim before deciding what to flag."
+        },
+        {
+          "type": "link",
+          "label": "Read Google Maps’ policy on genuine experiences and fake engagement",
+          "href": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Make one decision for each review",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the fictional reception below, all six reviewers post one-star ratings. Three describe direct dealings with the venue, one explicitly says they had none, and two need more context. That leaves the duty manager with a single well-defined reporting candidate on the question of direct experience. The six-row worksheet identifies what the team could actually check."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Log the direct review link, posting time if available and the exact claim. Record the branch and the reception separately from the public profile name.",
+            "Check event records such as which operator staffed the bar or which hall was booked. Avoid sharing guest lists, seating plans, payment records or accessibility needs in a public response.",
+            "Record whether the wording describes personal contact, explicitly says there was none or leaves it unclear. An unfamiliar display name or a blank review calls for care. It can be an attendee using a nickname or a person who dealt with staff away from the event.",
+            "If several posts have unusual wording or point to the same public request to leave reviews without visiting, preserve that reference. Timing and star ratings can prompt a closer look. The more useful evidence explains what connects the particular accounts or posts."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Make additional notes for separate concerns such as private information or threats. A complaint can describe a real interaction and still contain prohibited material. You can investigate the service issue while assessing the separate passage under Google’s policy."
+        }
+      ]
+    },
+    {
+      "title": "Put the strongest evidence into a short report",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Sample note for Review D in the worksheet",
+          "text": "The review at [direct review link] appears on [venue listing]. The writer says they stayed home, never dealt with the venue and are recounting what they heard from a guest. Please assess whether the review reflects the author's own experience with this venue."
+        },
+        {
+          "type": "p",
+          "text": "Keep the actual wording and public link in your working record. Use this note for a reporting or appeal stage that accepts an explanation. If the initial screen only asks for a reason, choose the closest option the facts support. Track each submission separately, since some reports may go through different stages."
+        },
+        {
+          "type": "link",
+          "label": "Find Google’s Business Profile reporting and appeal steps",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Respond to the guest who describes a real problem",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Public reply for a service complaint",
+          "text": "Thank you for raising this. We’d like to understand what happened and look at it with the duty manager. Please use the contact form on our website and mention the event date. We’ll follow up privately."
+        },
+        {
+          "type": "p",
+          "text": "Review any urgent access, safety or service issue through your own incident process. Keep it separate from the question of which reviews to flag. Avoid naming the couple or dismissing a guest because they did not make the booking. If you cannot tell whether the review is about your reception, a neutral request for the date or venue through a private channel may clarify it."
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "A six-review worksheet for one fictional wedding reception",
+    "method": "Read each fictional one-star review and assign one working label based on the review text and the check shown. Choose Direct experience described where the person describes their own dealings with the venue. Choose Explicitly second-hand only where they expressly say they had no direct contact. Use Needs context where the details leave direct contact or the correct venue unclear. Count the six rows by Working label to reproduce the chart. The counts summarise the fictional venue’s first decisions.",
+    "unit": "Number of fictional reviews by first-hand evidence",
+    "series": [
+      { "label": "Direct experience described", "value": 3 },
+      { "label": "Explicitly second-hand", "value": 1 },
+      { "label": "Needs context", "value": 2 }
+    ],
+    "headers": ["Review", "What the writer says", "Practical check for the venue", "Working label", "First action"],
+    "rows": [
+      ["A", "I ordered a drink from a member of venue staff and waited twenty minutes.", "Check who ran the bar and when queues built up.", "Direct experience described", "Look into the bar service."],
+      ["B", "I asked the venue team to open the step-free entrance and waited outside.", "Check the relevant event report and duty manager’s notes.", "Direct experience described", "Investigate the access concern privately."],
+      ["C", "I couldn't attend and phoned the venue to ask about access. The person I spoke to was abrupt.", "Check whether the venue handled enquiries about this event.", "Direct experience described", "Investigate the phone enquiry."],
+      ["D", "I stayed home and never spoke to the venue. A friend told me what happened, so I left this review.", "Preserve the explicit statement and the direct review link.", "Explicitly second-hand", "Consider reporting a review that describes no direct experience."],
+      ["E", "The upstairs terrace was freezing all night.", "This venue has no upstairs terrace. Check whether a similarly named venue hosted a separate event.", "Needs context", "Clarify the premises and preserve the factual mismatch."],
+      ["F", "One-star rating with no text.", "Use any relevant public pattern evidence. The rating itself gives no details of an interaction.", "Needs context", "Keep a record and reassess if there is more evidence."]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Maps content policy on genuine experience and fake engagement",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Explains the genuine-experience requirement, rating manipulation and separate content concerns."
+    },
+    {
+      "title": "Google Business Profile Help on reporting and appealing review decisions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains where to report a review, which reviews Google removes and how to track the result."
+    },
+    {
+      "title": "Google Business Profile Help on replying to a review and finding its link",
+      "url": "https://support.google.com/business/answer/3474050?hl=en-GB",
+      "note": "Explains how to obtain a direct review link and manage public replies."
+    },
+    {
+      "title": "ICO guidance on data minimisation",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+      "note": "Explains why a business should limit personal information to the amount needed for the task."
+    }
+  ],
+  "next": {
+    "label": "Check whether an individual review can be challenged",
+    "href": "/google-review-removal-checker/",
+    "text": "Try the checker for each post that raises a specific concern. For help assessing one on a UK venue’s listing, request a free assessment with the public link and a short description of the issue. Keep the guest list and the couple’s records private."
+  },
+  "related": [
+    "/blog/wedding-venue-supplier-google-review/",
+    "/blog/one-star-google-rating-no-text/",
+    "/guides/fake-google-reviews/"
+  ]
+}

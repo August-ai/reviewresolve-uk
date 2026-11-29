@@ -3,6 +3,7 @@
   "published": "2025-07-08",
   "updated": "2026-05-21",
   "title": "Which Google Reviews Are Worth Paying to Challenge When Several Branches Are Affected?",
+  "searchTitle": "Budgeting for Google review removal across branches",
   "description": "Triage disputed reviews by branch, evidence and Google status. Use an eight-case worked study to shortlist paid work and budget for mixed results.",
   "category": "Hiring and pricing",
   "audience": "Regional and multi-site managers",
@@ -253,6 +254,8 @@
     "text": "Send the branch names and locations, identify which reviews you want assessed and note their report status. We can discuss a shortlist and a written scope before you approve paid work."
   },
   "related": [
+    "/google-review-removal-cost/",
+    "/#how-it-works",
     "/blog/google-review-removal-quote/",
     "/guides/fake-google-reviews/",
     "/guides/google-review-removal-appeal/"

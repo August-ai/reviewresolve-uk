@@ -1,0 +1,164 @@
+{
+  "slug": "clone-firm-google-reviews",
+  "brief": 65,
+  "published": "2026-11-29",
+  "category": "UK business sectors",
+  "title": "A Clone Firm Took Deposits in Our Name. What Can We Do About Its Google Reviews?",
+  "searchTitle": "Clone firm Google reviews: how to report the mismatch",
+  "description": "A clone firm took deposits under your name. Use the FCA’s official channels and match each disputed Google review to the evidence before reporting it.",
+  "audience": "FCA-authorised firms handling reviews linked to impersonation",
+  "lead": "Give a person who may have paid a clone firm the bank and fraud reporting routes first. If their Google review is on your firm’s listing, check which website or contact handled the payment. An FCA warning and the genuine firm’s registered contact details can help Google see that someone’s real experience took place with a different operator.",
+  "visual": {
+    "title": "Same number, different firm",
+    "subtitle": "Match the contact used for the deposit to the FCA record.",
+    "alt": "A fictional one-star review about a lost deposit sits beside an FCA-listed contact and a different contact in a clone warning. Both display the same copied firm reference number."
+  },
+  "sections": [
+    {
+      "title": "Help the person secure their payment details first",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ask anyone who paid or gave personal information to a suspected scammer to contact their bank immediately using a number they can verify independently, such as one on their card or a statement. People in England, Wales and Northern Ireland can report fraud to Report Fraud. In Scotland, contact Police Scotland on 101. The FCA also accepts reports about scams involving financial services it regulates."
+        },
+        {
+          "type": "p",
+          "text": "If someone is using your authorised firm’s identity, pass the concern to your firm’s compliance or fraud team and contact the FCA through its firms channel. Give the FCA your firm reference number, the impersonation details you already have and when you first noticed them. Your compliance team can check whether your firm needs to make any other notifications. The review report can follow separately."
+        },
+        {
+          "type": "link",
+          "label": "Contact the FCA about a clone using your firm’s details",
+          "href": "https://www.fca.org.uk/contact"
+        },
+        {
+          "type": "link",
+          "label": "Open Report Fraud for England, Wales and Northern Ireland",
+          "href": "https://www.reportfraud.police.uk/"
+        },
+        {
+          "type": "link",
+          "label": "Read Police Scotland’s fraud reporting advice",
+          "href": "https://www.scotland.police.uk/advice/scams-and-frauds"
+        }
+      ]
+    },
+    {
+      "title": "Check the contact used for the deposit",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Start from the FCA’s own website. Use the Firm Checker to confirm the genuine firm’s contact details and permissions for the service in question. Use the Warning List to look for the contact details the reviewer gives. Compare the exact domain or contact recorded in the complaint. A clone can quote a real firm reference number, so the number alone cannot tell you who took the payment. The absence of an FCA warning cannot settle the question either."
+        },
+        {
+          "type": "link",
+          "label": "Verify a firm using the FCA Firm Checker",
+          "href": "https://www.fca.org.uk/consumers/fca-firm-checker"
+        },
+        {
+          "type": "link",
+          "label": "Check the FCA’s current Warning List",
+          "href": "https://www.fca.org.uk/consumers/warning-list-unauthorised-firms"
+        },
+        {
+          "type": "example",
+          "title": "Fictional example from a Bristol credit broker",
+          "text": "A one-star review says the writer paid a finance deposit through broker-offer.example after being given a real firm reference number. The same domain appears in the fictional FCA warning. The warning gives the genuine broker’s separate site as broker-office.example. The manager verifies the broker’s current contact details on the FCA’s own website and checks internally whether an appointed representative or partner used the first domain for the offer. The check confirms there was no connection. That gives the manager something specific to report while acknowledging the real loss the reviewer describes."
+        },
+        {
+          "type": "table",
+          "caption": "Decide which reviews the evidence supports",
+          "headers": ["What the review says", "What you can show", "Next action"],
+          "rows": [
+            ["A deposit went through a site named in the FCA warning.", "The exact site named in the review matches the warning, and the genuine firm can explain that contact was separate from its own service.", "Consider reporting the review as an experience attributed to the wrong business. Give the public references and the specific mismatch."],
+            ["A broker under your name took a deposit, with no contact channel identified.", "The warning establishes that impersonation has been reported. It does not connect this particular review to the clone.", "Offer a verified private contact and the bank route. Leave the payment channel open until evidence identifies it."],
+            ["Someone reached your published helpline after paying a clone.", "Their payment may concern the clone, while their contact with your own staff could be genuine.", "Investigate any complaint about your own handling. Identify any specific misattribution before considering a report."]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Respond to the loss without exposing the person’s details",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "A public reply to adapt",
+          "text": "We’re sorry to hear what happened. If you think you paid someone impersonating a firm, contact your bank straight away using the number on your card or statement. You can verify our contact details through the FCA’s Firm Checker. If you’d like us to check whether the contact you dealt with is connected to us, use those verified details and keep payment information out of this public thread."
+        },
+        {
+          "type": "p",
+          "text": "Base the reply on what the firm has verified. Avoid repeating a suspect phone number or linking to a suspicious page. Handle any private information through the firm’s verified channels. If the reviewer also raises a genuine service complaint about your firm, send it to the appropriate complaints team."
+        }
+      ]
+    },
+    {
+      "title": "Give Google evidence about the individual review",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google’s Maps policy looks at the experience with the business shown on the listing. A clone victim may honestly describe a loss and still post it on the wrong listing. Start with the affected listing, the individual review and the specific detail that connects the payment to another operator. For more than one review, assess and record each one independently."
+        },
+        {
+          "type": "example",
+          "title": "Evidence note for a report or eligible appeal",
+          "text": "This review on [public listing] identifies the contact used to arrange the payment. That contact matches the clone details in [public FCA warning]. The same warning identifies the genuine firm separately. Our FCA-listed contact is shown at [official record]. Please assess whether the experience described in [public review link] is attributed to the correct business."
+        },
+        {
+          "type": "p",
+          "text": "Use only the parts of the note you can support. Google’s initial reporting control may offer a choice of reasons without a place for evidence. Keep the note for any eligible appeal that accepts more detail. Give banks or official fraud investigators the transaction records they request through their verified channels. A Google report can usually be explained with public links and a short description of the mismatch."
+        },
+        {
+          "type": "link",
+          "label": "Use Google’s official steps to report the review and check the outcome",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "FCA guidance on clone firms and individuals",
+      "url": "https://www.fca.org.uk/consumers/clone-firms-individuals",
+      "note": "Explains how clone firms can copy genuine details and how to compare the contact used against the FCA’s own records."
+    },
+    {
+      "title": "FCA guidance for people reporting a financial scam",
+      "url": "https://www.fca.org.uk/consumers/report-scam",
+      "note": "Directs anyone who paid or gave personal information to a scammer to contact their bank immediately."
+    },
+    {
+      "title": "FCA contact routes for firms and consumers",
+      "url": "https://www.fca.org.uk/contact",
+      "note": "Lists the firms channel and sets out UK fraud reporting routes."
+    },
+    {
+      "title": "Report Fraud",
+      "url": "https://www.reportfraud.police.uk/",
+      "note": "The police reporting service for people affected by fraud in England, Wales and Northern Ireland."
+    },
+    {
+      "title": "Police Scotland guidance on scams and fraud",
+      "url": "https://www.scotland.police.uk/advice/scams-and-frauds",
+      "note": "Provides guidance and reporting information for Scotland."
+    },
+    {
+      "title": "Google Maps policy on prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Defines how Maps evaluates whether a review reflects an experience with the place or business shown."
+    },
+    {
+      "title": "Google Business Profile review reporting instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains reports, the Reviews Management Tool and eligible appeals."
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "For a specific Google review on your authorised firm’s UK listing, send the public review link and the FCA record or warning that supports the mismatch. Leave customer and payment records in your secure case file. We can assess the potential Maps policy issue and explain the proposed reporting work."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/guides/google-review-removal-appeal/",
+    "/blog/google-review-fraud-allegation-solicitor/"
+  ]
+}

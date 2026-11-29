@@ -4,6 +4,7 @@
   "updated": "2026-11-29",
   "updateNote": "Clarified how Google’s review rules apply to incentivised content and why UK disclosure is a separate question.",
   "title": "A customer’s Google review contains an affiliate link. When is it promotional?",
+  "searchTitle": "Can you report affiliate links in Google reviews?",
   "description": "Assess a product mention, referral code or sales link in a Google review and report the passage that raises a policy concern.",
   "category": "Policy and evidence",
   "audience": "UK retailers, showroom teams and service businesses",
@@ -124,6 +125,7 @@
     "text": "If a review appears to direct readers to a sale, use the guide to check the relevant rule and work out what evidence would support an assessment."
   },
   "related": [
+    "/google-review-removal-checker/",
     "/guides/fake-google-reviews/",
     "/blog/promotional-spam-google-reviews-across-businesses/",
     "/blog/google-review-quote-only/",

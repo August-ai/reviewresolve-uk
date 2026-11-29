@@ -4,6 +4,7 @@
   "updated": "2024-11-06",
   "brief": 9,
   "title": "Two Google accounts posted the same complaint. Which reviews should you report?",
+  "searchTitle": "How to report duplicate Google reviews from two accounts",
   "description": "Compare review wording, dates, listing and independent facts before reporting duplicate Google reviews. Includes a worked comparison and downloadable data.",
   "category": "Policy and evidence",
   "audience": "UK businesses with repeated complaints",
@@ -109,6 +110,7 @@
     "text": "Share both public links if available, the correct UK listing and the precise phrase or claim you want us to check. Tell us which reviews you have already reported."
   },
   "related": [
+    "/google-review-removal-checker/",
     "/guides/fake-google-reviews/",
     "/blog/google-review-appeals-evidence-per-review/",
     "/blog/google-review-screenshot-no-link/"

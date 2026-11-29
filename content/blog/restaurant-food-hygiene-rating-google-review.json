@@ -1,0 +1,153 @@
+{
+  "slug": "restaurant-food-hygiene-rating-google-review",
+  "brief": 64,
+  "published": "2026-11-29",
+  "category": "UK business sectors",
+  "title": "A Google Review Says Our Restaurant Failed Its Hygiene Inspection. Which Record Should We Check?",
+  "searchTitle": "Google review cites the wrong food hygiene rating",
+  "description": "A Google review quotes an old food hygiene rating. Check the premises, inspection date and published result before asking Google or your local council to act.",
+  "audience": "Restaurant, café and takeaway operators in England",
+  "lead": "Check the exact premises and the date the reviewer is talking about. If the review quotes the wrong branch or presents an older inspection result as current, keep the official record and flag the specific claim to Google. If the public hygiene record itself is wrong or out of date, contact the local authority that supplied it.",
+  "visual": {
+    "title": "Which inspection is the review quoting?",
+    "subtitle": "Match the premises, rating and dates before reporting.",
+    "alt": "A fictional one-star Google review claims a restaurant still has a hygiene rating of 2. Two records for the same premises show a June inspection rated 2 and an October inspection rated 5."
+  },
+  "sections": [
+    {
+      "title": "Check the number, premises and dates",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In England, the Food Hygiene Rating Scheme uses a scale from 0 to 5. A rating records the standards the local authority found at inspection. The official lookup shows the published rating, when the business was last inspected and which authority carried out the inspection. In a group with similar trading names, compare the full premises address before relying on a result."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Save the direct Google review link and the exact sentence in dispute. Record the visit date if the reviewer gives one and when you saw the review.",
+            "Open the public hygiene record for the exact restaurant. Note the address, the inspection date and the published rating. Keep the link and the date you checked it.",
+            "If the review refers to an older result, check your historical notice. Record its inspection date and when the result was published if you have dated evidence. Keep unknown dates marked as unknown."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The inspection date and the date a result first appears online can differ. The Food Standards Agency explains that the inspecting authority supplies the public data and that publication can lag while an appeal remains possible. Record when you actually saw the new result online. That date establishes when you observed it, even if the first publication date is unavailable."
+        },
+        {
+          "type": "link",
+          "label": "Find the official rating, inspection date and local authority",
+          "href": "https://www.gov.uk/food-hygiene-ratings/find-a-food-hygiene-rating"
+        }
+      ]
+    },
+    {
+      "title": "Worked example from one English restaurant",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · the same premises received two results",
+          "text": "A restaurant received a rating of 2 at a 4 June inspection. Its manager recorded the result online on 29 June. After a 9 October inspection it received a 5. The manager verified the new public record on 20 October. Three reviews illustrate how the timing and exact wording change what the manager can reasonably ask Google to check."
+        },
+        {
+          "type": "table",
+          "caption": "Three plausible statements about a fictional restaurant",
+          "headers": ["What the review says", "What the records show", "Next step"],
+          "rows": [
+            ["1 July · “When we ate here in June, the council had rated it 2.”", "A dated visit after the 4 June inspection and the older rating could both be accurate. The October rating does not change that history.", "Investigate any service complaint. If replying, give the current official result and its date without disputing the older record."],
+            ["24 October · “It still has a council hygiene rating of 2.”", "The published record showed 5 for these premises on 20 October. The review describes 2 as the current official rating.", "Save the exact claim, the public record and the two dates. Consider a report about the specific discrepancy."],
+            ["24 October · “It looked unhygienic when we visited.”", "The rating describes conditions at inspection. The customer’s description concerns a separate visit.", "Investigate the report through the business’s food safety or complaints process. Review any independent issue under Google’s policy on its own facts."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The word “failed” by itself is imprecise. Look for a specific rating, date, branch or claim about a council action that can be checked. If a reviewer is describing an alleged closure, a current rating alone cannot resolve what the authority did at a different time. Ask the authority to clarify its own records where needed."
+        }
+      ]
+    },
+    {
+      "title": "Choose who can fix the problem",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "What to do if the discrepancy is in the rating or the review",
+          "headers": ["Problem", "Who handles it", "What to prepare"],
+          "rows": [
+            ["The official site has the wrong premises or still shows an earlier result", "Contact the food safety team for the local authority that supplied the data. Check its publication schedule first if the inspection was recent.", "Official listing URL, premises address, inspection date and rating notice."],
+            ["You dispute the rating the inspector assigned", "Use the local authority’s rating safeguards. The FSA explains the appeal, right to reply and re-inspection options.", "The rating notice and the particular issue you want the authority to address."],
+            ["An individual Google review misstates an identifiable official result", "Consider reporting that review in the Business Profile or Reviews Management Tool. Google assesses it under Maps policy.", "Direct review link, exact words, correct premises, current public rating and dated record of the mismatch."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A right of reply under the food hygiene scheme appears with the official rating if the authority publishes it. A reply to a Google review appears on Google. Decide which audience needs the correction and check the relevant instructions for that route. The examples here use England’s scheme. Scotland uses the Food Hygiene Information Scheme, and the FSA sets out different procedures for Wales and Northern Ireland."
+        },
+        {
+          "type": "link",
+          "label": "Check how to correct or challenge an official hygiene rating",
+          "href": "https://www.gov.uk/government/publications/report-a-food-problem/report-a-problem-with-a-food-hygiene-rating-as-a-business"
+        }
+      ]
+    },
+    {
+      "title": "Put the discrepancy into a short report note",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Copyable note for a report or eligible appeal",
+          "text": "This review posted on 24 October says our current official hygiene rating is 2. The official record for the same premises shows 5 from the 9 October inspection, which we verified online on 20 October. Please assess that current-rating claim using the linked review and official record."
+        },
+        {
+          "type": "p",
+          "text": "Adjust the note to match the published wording and your evidence. If the initial reporting screen only asks for a reason, select the closest supported option and keep the note for a stage that accepts more information. If the older number was accurate for the visit, acknowledge that and point customers to the present record. Keep any live safety concern in the business’s food safety process."
+        },
+        {
+          "type": "link",
+          "label": "Use Google’s instructions for reporting an individual review",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK · Official food hygiene rating lookup",
+      "url": "https://www.gov.uk/food-hygiene-ratings/find-a-food-hygiene-rating",
+      "note": "Explains what the public record shows and where to ask about a missing rating."
+    },
+    {
+      "title": "Food Standards Agency · Food Hygiene Rating Scheme guidance for businesses",
+      "url": "https://www.gov.uk/government/publications/food-hygiene-rating-scheme-fhrs-guidance-for-businesses/food-hygiene-rating-scheme-fhrs-guidance-for-businesses",
+      "note": "Covers the rating scale, what an inspection measures, publication and the country-specific safeguards."
+    },
+    {
+      "title": "Food Standards Agency · report a problem with a rating",
+      "url": "https://www.gov.uk/government/publications/report-a-food-problem/report-a-problem-with-a-food-hygiene-rating-as-a-business",
+      "note": "Explains who corrects premises details or a discrepancy in the official rating record."
+    },
+    {
+      "title": "Food Standards Scotland · Food Hygiene Information Scheme",
+      "url": "https://www.foodstandards.gov.scot/business-guidance/running-a-food-business/hygiene-ratings-and-awards/food-hygiene-information-scheme-business-guidance",
+      "note": "Explains the distinct inspection scheme used in Scotland."
+    },
+    {
+      "title": "Google Maps content policy and review reporting",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Sets out Google’s rules on misrepresentation and the handling of genuine experiences."
+    },
+    {
+      "title": "Google Business Profile Help · report or appeal an individual review",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Covers the free route for reporting a review and checking its outcome."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment of the Google review",
+    "href": "/#assessment",
+    "text": "If the review makes a specific claim about the wrong premises or the wrong official result, send its public link, the hygiene record and the date you checked it. We can assess whether the evidence points to a Google policy issue."
+  },
+  "related": [
+    "/blog/restaurant-delivery-google-review/",
+    "/blog/google-review-fraud-allegation-solicitor/",
+    "/google-review-removal-checker/"
+  ]
+}

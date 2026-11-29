@@ -1,0 +1,152 @@
+{
+  "slug": "hotel-google-review-photo-wrong-property",
+  "brief": 66,
+  "published": "2026-11-29",
+  "category": "UK business sectors",
+  "title": "A Photo in a Google Review Looks Like Another Hotel. How Can We Check?",
+  "searchTitle": "Wrong hotel photo in a Google review: what to check",
+  "description": "A guest’s photo appears under the wrong hotel on Google Maps. Compare fixed room details, check the original listing and report the photo or review separately.",
+  "audience": "UK hotel, guesthouse and accommodation managers",
+  "lead": "Save the photo, the review and the exact hotel listing. Compare details built into the room, such as the window shape and position of a tiled recess, against pictures you can date. If the evidence points to another property, Google lets you report the photo. Assess the guest’s written account on its own facts.",
+  "visual": {
+    "title": "Does this photo show the right hotel?",
+    "subtitle": "Compare fixed room features before reporting.",
+    "alt": "A fictional hotel review photo shows a three-pane arched window and a tiled wall recess. Two hotel room references highlight whether the same features appear."
+  },
+  "sections": [
+    {
+      "title": "Identify the photo and where Google shows it",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the photo and check whether it appears alongside the review, in the property’s Photos tab or both. Save the review link, the specific photo link if available, the hotel’s Maps listing and the date you found it. A screenshot that includes the listing name and where the image appears can help someone locate the same item later. Keep a restricted copy if the image contains identifiable guests."
+        },
+        {
+          "type": "p",
+          "text": "For a chain or a group of hotels with similar trading names, record the whole address. The name on a booking or on imported promotional material can relate to a sister property. If Google identifies a travel site as the source of the review, check the publisher before you treat the text or its media as a Google contribution."
+        },
+        {
+          "type": "link",
+          "label": "Check what to do when a booking site published the hotel review",
+          "href": "/blog/hotel-third-party-google-review/"
+        }
+      ]
+    },
+    {
+      "title": "Compare fixtures you can place in the same room",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Start with fixed features. Compare the shape, position and relationship of a window, wall recess, stairs, radiators or sockets. A mirror or reversed image can make left and right misleading, so check the full arrangement.",
+            "Find the earliest dated material you can verify, such as an archived public room brochure, a dated property page or a floor plan with the room type labelled. Check the relevant refurbishment period and room category. One contemporary room photo cannot establish what every room looked like months earlier.",
+            "Mark which details match, conflict or are not visible. Generic lamps, bed linen and artwork often appear in multiple rooms. If an identical crop turns up in a stock library, record the public page and what the description says about the location. A stock listing without a named property leaves the room’s origin uncertain."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fictional York and Harrogate comparison",
+          "text": "A one-star review on a York hotel’s listing says the room was cold. Its photograph shows an arched window with three panes, a tiled recess beneath it and a twin socket just to the right of the recess. Dated room material for a Harrogate property shows the same three features arranged together. The relevant York room brochure and floor plan show a square window, a flat wall and different socket placement. Both hotels use a brass desk lamp, which also appears in a generic room photo on a stock site. The chart and downloadable table below record the four observations."
+        },
+        {
+          "type": "p",
+          "text": "The combination of the window, recess and socket is the better comparison because their arrangement is fixed in the room. The lamp match would be weak on its own. Ask whether your hotel ever had a room like the one pictured, whether a guest was transferred between properties and whether your reference material covers the relevant date. A plausible picture match elsewhere supports a question for Google to assess. It leaves the guest’s visit and the source of the image open."
+        }
+      ]
+    },
+    {
+      "title": "Decide whether the photo or the review needs a report",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Choose the route based on what you can explain",
+          "headers": ["What you found", "What to do next"],
+          "rows": [
+            ["The image appears to depict another hotel, while the writer describes their own stay", "Use the photo reporting control for the exact image. Investigate the account of the stay through your usual guest process."],
+            ["Both the photograph and the wording appear to describe another hotel", "Record why the written account appears to refer to a different place. Check the review itself for a Maps policy issue and keep the evidence for each report clear."],
+            ["The only match is a generic image used on a stock site", "Save the source and describe the image as potentially reused. Check for a reliable location reference before asserting that it depicts another hotel."],
+            ["The photo comes from an older room layout at your own hotel", "Keep the date difference in your records. A refurbishment alone leaves room for an accurate account of the guest’s visit at the time."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Google’s Maps media guidance favours pictures taken at the place they are posted to and advises against stock imagery. To flag a customer photo on your Business Profile in Google Search, open the photo and use its reporting control. Google lists a reason for photos that do not depict the place. On the Maps app, use the reporting control on the image itself. Scope the request to the individual item and avoid sending duplicate requests."
+        },
+        {
+          "type": "link",
+          "label": "Use Google’s official instructions to report a customer photo",
+          "href": "https://support.google.com/business/answer/6130451?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Record the evidence your team can stand behind",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Short note for a photo report or support follow-up",
+          "text": "This image appears under [hotel name and address]. The window, recess and socket arrangement match the room shown in [dated reference for the other property]. Our dated room material for the same category shows [specific differences]. Please assess whether this photo belongs on the listed property. The image and two references are linked."
+        },
+        {
+          "type": "p",
+          "text": "Use the note when the reporting route accepts supporting details. Keep the review text and any separate policy reason in a different section of your evidence log. If a guest’s complaint could still describe a real stay, let the relevant team look into it. In a public reply, offer a private contact route for the guest and keep room numbers, guest names and booking references private."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s separate route for reporting or appealing a review",
+          "href": "/guides/google-review-removal-appeal/"
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "Which room reference matches the review photo?",
+    "method": "This worked example uses fictional hotels and room references. Four visible details in the disputed photo are compared with each reference. Each visible match counts once. Conflicts and details that cannot be checked add zero to the total and are labelled separately in the table. The brass lamp counts wherever it appears to illustrate how a common match can inflate the comparison. These counts describe the example only and cannot establish the image’s origin, a guest’s visit or the chances of removal.",
+    "unit": "Visible feature matches out of four checked",
+    "series": [
+      { "label": "York hotel room reference", "value": 1 },
+      { "label": "Harrogate hotel room reference", "value": 4 },
+      { "label": "Stock-room image", "value": 1 }
+    ],
+    "tableCaption": "Fictional photo comparison for a review posted in October 2026",
+    "headers": ["Detail in reported image", "York room brochure and plan, May 2026", "Harrogate room brochure, September 2026", "Undated stock-room image"],
+    "rows": [
+      ["Three-pane arched window", "Conflict · square window", "Match · same arch and pane layout", "Unclear · no window in the crop"],
+      ["Tiled wall recess beneath window", "Conflict · flat wall", "Match · same position and tiled pattern", "Unclear · wall cropped out"],
+      ["Twin socket to right of recess", "Conflict · socket shown opposite window", "Match · same position beside recess", "Unclear · no socket visible"],
+      ["Brass desk lamp", "Match · common retail model", "Match · common retail model", "Match · common retail model"]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Business Profile Help · Report customer photos and videos",
+      "url": "https://support.google.com/business/answer/6130451?hl=en-GB",
+      "note": "Shows where a business can report a specific image from Google Search or the Maps app and lists a wrong-place reason in Search."
+    },
+    {
+      "title": "Google Maps Help · Tips for posting media",
+      "url": "https://support.google.com/contributionpolicy/answer/7411351",
+      "note": "Explains Google’s expectations for original, location-relevant photos, including guidance on stock imagery."
+    },
+    {
+      "title": "Google Maps contribution policy · Prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Covers genuine experiences, accurate location representation and relevant contributions."
+    },
+    {
+      "title": "Google Business Profile Help · Report inappropriate reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Gives the separate review reporting and eligible appeal process for businesses."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment of the Google review",
+    "href": "/#assessment",
+    "text": "If the review text also appears to describe another property, send the direct review link, the hotel listing and the specific detail you can check. Include any public reference that shows the mismatch. We can assess whether the written review raises a Maps policy issue."
+  },
+  "related": [
+    "/blog/hotel-third-party-google-review/",
+    "/blog/google-maps-review-summary-wrong-business/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

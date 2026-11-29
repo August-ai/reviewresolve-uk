@@ -1,0 +1,153 @@
+{
+  "slug": "remove-one-sentence-google-review",
+  "published": "2026-11-29",
+  "title": "Can You Remove Just One Sentence From a Google Review?",
+  "searchTitle": "Can You Remove One Sentence From a Google Review?",
+  "description": "A genuine Google review exposes someone’s private details. See who can edit it, how to report the specific sentence and what to include in a redacted case note.",
+  "category": "Policy and evidence",
+  "audience": "UK businesses dealing with a private disclosure in a genuine review",
+  "brief": 52,
+  "lead": "The reviewer can edit an individual sentence. Your business can report the review and point Google to the sentence, but Google’s Business Profile tool does not offer a line-by-line redaction request. If the review includes genuine criticism alongside a private disclosure, document the disclosure and deal with the service complaint separately.",
+  "visual": {
+    "title": "One sentence in a Google review",
+    "subtitle": "A real complaint can include a private disclosure.",
+    "alt": "An illustrated two-star Google review contains a complaint about a delayed repair and a separate sentence redacted to hide another customer’s home address."
+  },
+  "sections": [
+    {
+      "title": "Who can change the sentence?",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "What each person can do when a review contains a private detail",
+          "headers": ["Who", "What they can do", "What that means for this review"],
+          "rows": [
+            ["The person who wrote the review", "Edit their review in Google Maps.", "They can remove the private detail and keep their account of the appointment and star rating."],
+            ["The business", "Flag the review and select a reason that fits the disclosure. It can also reply on its verified Business Profile.", "Point Google to the location of the sentence where the form allows an explanation. A public reply is visible separately below the review."],
+            ["Google", "Assess the reported review against its policies.", "Google describes removal or leaving the review live as outcomes of its appeal process. The reporting tool does not let you request a specific rewrite."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If the writer wishes to make a voluntary edit, on desktop they can open Google Maps, go to Your contributions, find the review and select Edit review from its menu. A business should avoid conditioning a refund, discount or complaint resolution on changing a review. Google prohibits incentives for a review edit or removal."
+        },
+        {
+          "type": "link",
+          "label": "Google’s editing instructions for the person who wrote the review",
+          "href": "https://support.google.com/maps/answer/6230175?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "A two-sentence review with one private disclosure",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · a repair appointment ran late",
+          "text": "“My repair wasn’t ready when they said it would be. The next customer was [name removed] and lives at [home address removed].”"
+        },
+        {
+          "type": "p",
+          "text": "The first sentence describes the reviewer’s experience. Investigate the delay as a service issue. The second links another customer’s identity to a home address. If that information was shared without consent and could expose them to harm, it raises a possible issue under Google Maps’ personal information policy."
+        },
+        {
+          "type": "p",
+          "text": "Check what the review actually exposes before choosing a report reason. Google allows some public-facing professionals to be named in their professional capacity. A published showroom address likewise presents a different question from a named customer’s private address. Record why the detail in this case is personal and what you can establish privately about consent."
+        },
+        {
+          "type": "link",
+          "label": "Read the personal information rules in Google Maps’ content policy",
+          "href": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "How to report the sentence without sharing the information again",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Save the link to the individual review, the branch and the date you saw it. Identify the location of the disclosure, such as the final sentence in the first paragraph. If you keep a screenshot for the case, restrict access and use a redacted copy for any wider handover.",
+            "In your Business Profile, open Read reviews and use Report beside that review. Choose the available reason that best describes the issue. The same review can be located for reporting in Google’s Reviews Management Tool.",
+            "Use the following note in your internal case record. Adapt it for Google if the form you are using asks for an explanation, such as during an eligible appeal. The initial flag can ask only for a report reason."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A redacted two-sentence report you can adapt",
+          "text": "On [review link] for [branch], the last sentence of the first paragraph identifies another customer and gives their private home address. The person confirmed they did not consent to publication, and linking their name to the address exposes where they live."
+        },
+        {
+          "type": "p",
+          "text": "Use that wording about consent only after checking. Where the facts are incomplete, say what is visible and what remains unconfirmed. If the private information appears in a customer photo, locate the image separately and use Google’s photo reporting route for that item."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Report a photo or video on a Business Profile",
+          "href": "https://support.google.com/business/answer/6130451?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "If the author edits it or Google declines your report",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Reopen the live review before any follow-up. If the author has removed the passage and the remaining review describes their experience, close the privacy issue in your own case log and continue to handle the complaint. Google says an edited review can show its last edit date, so record when you first saw the original wording."
+        },
+        {
+          "type": "p",
+          "text": "If the disclosure is still visible and Google found no policy violation, check the Reviews Management Tool for a one-time appeal. For an eligible appeal, point to the current passage, the type of information and why disclosure poses a risk. A report that only explains why the customer’s criticism was unfair may miss the issue you want Google to assess."
+        },
+        {
+          "type": "link",
+          "label": "Check an eligible Google review appeal and prepare your evidence",
+          "href": "/guides/google-review-removal-appeal/"
+        },
+        {
+          "type": "p",
+          "text": "If you reply publicly about the service complaint, leave the other customer’s name, address and involvement out of it. A brief reply can acknowledge the delay and give the reviewer a normal business contact for follow-up."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps policy on prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "See personal information for the scope and exceptions, and fake engagement for incentives involving review edits or removal."
+    },
+    {
+      "title": "Google Business Profile reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Describes reporting an individual review, the initial reason selector, review statuses and the outcomes of eligible appeals."
+    },
+    {
+      "title": "Google Maps editing controls for reviewers",
+      "url": "https://support.google.com/maps/answer/6230175?hl=en-GB",
+      "note": "Shows how the person who posted a review can edit its text and how Google displays the date of the last edit."
+    },
+    {
+      "title": "Google Business Profile review links and replies",
+      "url": "https://support.google.com/business/answer/3474050?hl=en-GB",
+      "note": "Shows how to find the direct review link and explains that a business reply appears publicly below the review."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment of the passage",
+    "href": "/#assessment",
+    "text": "Send the review link and tell us where the disclosure appears, for example the final sentence of the first paragraph. Describe the type of detail without pasting the private information. Include any Google decision you have already received."
+  },
+  "related": [
+    "/blog/google-review-reveals-home-address/",
+    "/blog/google-review-staff-private-phone/",
+    "/blog/google-review-screenshot-no-link/",
+    "/google-review-removal-checker/",
+    "/google-review-removal-cost/"
+  ]
+}

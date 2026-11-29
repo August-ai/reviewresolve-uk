@@ -1,0 +1,156 @@
+{
+  "slug": "letting-agency-deposit-dispute-google-review",
+  "brief": 69,
+  "published": "2026-11-29",
+  "category": "UK business sectors",
+  "title": "A Deposit Adjudicator Agreed With Our Letting Agency. Will Google Remove the Tenant’s Review?",
+  "searchTitle": "Can a deposit decision help remove a Google review?",
+  "description": "A tenant’s Google review misstates a deposit award. See how a letting agent in England can compare the words with the decision and prepare a focused report.",
+  "audience": "Letting agency owners, branch managers and property managers in England",
+  "lead": "A deposit award can help you show that a tenant’s review misstates the scheme’s decision. Read the exact wording before you report it. The award settles how disputed deposit money is allocated. A tenant can still describe their experience of waiting for a reply or getting their deposit back. Google assesses the review against its own policies.",
+  "visual": {
+    "title": "The award settles the deduction",
+    "subtitle": "Compare the decision with the words in the review.",
+    "alt": "A fictional letting agency review says the scheme awarded the full £200 claimed. The decision summary shows a £100 cleaning award and a £0 damage award, with the complaint about slow replies marked separately."
+  },
+  "sections": [
+    {
+      "title": "Identify what the scheme decided",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For a protected deposit in England, a tenancy deposit protection scheme can resolve a dispute about how much of the deposit should be returned when the parties agree to use its service. It considers evidence and decides how to allocate the disputed amount. Start with the decision for this tenancy and identify the deductions it considered. Keep the amount claimed, the amount awarded and the payment that actually arrived as separate entries."
+        },
+        {
+          "type": "link",
+          "label": "Read GOV.UK’s guide to resolving tenancy deposit disputes",
+          "href": "https://www.gov.uk/tenancy-deposit-protection/disputes-and-problems"
+        },
+        {
+          "type": "p",
+          "text": "Check who made each decision. An agent may submit evidence for a landlord, the scheme may decide the allocation, and the tenant may receive updates from both. If a complaint is about who replied or when money arrived, check the relevant message or payment record. The award may give you the amount due while leaving those events to be established separately."
+        }
+      ]
+    },
+    {
+      "title": "Work through an £850 deposit",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example from a letting agency in England",
+          "text": "The landlord claims £140 for cleaning and £60 for damage. The £650 left outside the claim is undisputed. The scheme awards the landlord £100 for cleaning and £0 for damage. That leaves £100 of the disputed amount for the tenant, making the tenant’s total share £750. These figures describe the allocation. To check when it arrived, the agent needs a payment record."
+        },
+        {
+          "type": "p",
+          "text": "“The scheme awarded the landlord the full £200 claimed” conflicts with that outcome. “The agency took ten days to answer my email” concerns a different event. The manager can check the latter against the email thread and handle it through the branch’s complaints process."
+        },
+        {
+          "type": "p",
+          "text": "The chart below compares six possible review statements against this one example decision. Use its accompanying table to check what each statement actually says. A statement that conflicts with the decision is a reason to examine Google’s policy and the wider wording before you decide whether to report."
+        }
+      ]
+    },
+    {
+      "title": "Choose between a policy report and a service reply",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If the exact wording materially misstates a checkable decision, consider whether the passage raises a specific issue under Google’s Maps policy on misrepresentation. Check the actor, amount and date first. “The landlord claimed £200” is accurate in the example. “The scheme awarded £200” describes a different figure. The reviewer may also be referring to a proposed deduction, an earlier stage or a different payment."
+        },
+        {
+          "type": "link",
+          "label": "Read Google Maps’ policy on misleading content",
+          "href": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+        },
+        {
+          "type": "p",
+          "text": "Keep the public reply focused on giving people a way to contact the agency. Acknowledge the concern and offer a private route to review the timeline. Check the actual service complaint, even if the award supports your position on the deposit. A public reply can avoid confirming a tenancy, naming a property or stating how much an individual received."
+        },
+        {
+          "type": "example",
+          "title": "A public reply to adapt",
+          "text": "We’re sorry to hear you felt left waiting for an update. Our branch can review the correspondence and explain the next step in private. Please use the contact details on our website."
+        }
+      ]
+    },
+    {
+      "title": "Prepare a report that focuses on the passage",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Save the direct review link, branch listing, exact sentence and date observed. Keep any full decision or tenancy documents in the agency’s secure case system.",
+            "Note what the scheme actually awarded and whether its date matches the events in the review. Record anything still uncertain, such as when the payment was released or received.",
+            "If a policy concern remains, flag the individual review and choose the closest applicable reason Google offers. Keep the note for an eligible appeal or any reporting step that asks for detail."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Copyable evidence note for the fictional case",
+          "text": "The review says the deposit scheme awarded the landlord the full amount claimed. The dated decision awarded part of that claim. We’re asking Google to assess that specific statement under its Maps policy. The reviewer’s comments about the agency’s communication concern a separate issue."
+        },
+        {
+          "type": "p",
+          "text": "Use your own wording and include only the detail needed to explain the issue. If Google asks for evidence, check what you can share and redact unrelated personal information. Leave private deposit references, bank details, tenancy paperwork and correspondence out of a public reply or initial enquiry."
+        },
+        {
+          "type": "link",
+          "label": "Use Google’s official reporting and appeal instructions",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "What one deposit award can establish",
+    "method": "This worked comparison uses one fictional case and six possible review statements. Score each statement once against the decision alone. Use ‘Matches the award’ when the decision confirms the claim, ‘Conflicts with the award’ when it directly contradicts the claim about the award, and ‘Outside the award’ when a claim needs other evidence or expresses an opinion. Count the labels in the downloadable table to reproduce the chart. The bars describe the scope of this example decision.",
+    "unit": "Number of example statements out of six",
+    "series": [
+      { "label": "Matches the award", "value": 2 },
+      { "label": "Conflicts with the award", "value": 1 },
+      { "label": "Outside the award", "value": 3 }
+    ],
+    "tableCaption": "Six fictional statements checked against a £200 disputed claim and a £100 award",
+    "headers": ["Example statement", "Decision comparison", "What to verify"],
+    "rows": [
+      ["The scheme awarded £100 for cleaning.", "Matches the award", "The award gives £100 for cleaning."],
+      ["The scheme rejected the £60 damage deduction.", "Matches the award", "The award gives £0 for damage."],
+      ["The scheme awarded the landlord the full £200 claimed.", "Conflicts with the award", "The decision awards the landlord £100 in total."],
+      ["The agency took ten days to answer my email.", "Outside the award", "Check the send and reply times in the agency’s records."],
+      ["The money reached me two weeks after the decision.", "Outside the award", "Check when the money was released and what is known about when it arrived."],
+      ["The end-of-tenancy service was poor.", "Outside the award", "Ask which part of the service disappointed the tenant and handle any complaint privately."]
+    ]
+  },
+  "sources": [
+    {
+      "title": "GOV.UK · Tenancy deposit disputes and problems",
+      "url": "https://www.gov.uk/tenancy-deposit-protection/disputes-and-problems",
+      "note": "Explains when the scheme’s dispute resolution service is available and what it decides."
+    },
+    {
+      "title": "Deposit Protection Service · What is the dispute resolution process?",
+      "url": "https://www.depositprotection.com/learning-centre/tenant-resources/what-is-the-dispute-resolution-process",
+      "note": "Explains the operator’s evidence-based review of a disputed deposit claim."
+    },
+    {
+      "title": "Google Maps · Prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Covers genuine experiences, misrepresentation and personal information."
+    },
+    {
+      "title": "Google Business Profile · Reporting reviews and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains how Google assesses reports, which reviews qualify for removal and how to appeal an eligible decision."
+    }
+  ],
+  "next": {
+    "label": "Check a specific review against Google’s policy",
+    "href": "/google-review-removal-checker/",
+    "text": "Use the checker to identify a possible reporting route. If you want a free assessment, share the public review link and a short explanation of the exact passage you want checked. Keep the tenancy file and unredacted award private."
+  },
+  "related": [
+    "/blog/letting-agency-landlord-repairs-review/",
+    "/blog/google-review-fraud-allegation-solicitor/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

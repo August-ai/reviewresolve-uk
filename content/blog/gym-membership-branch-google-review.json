@@ -5,6 +5,7 @@
   "category": "UK business sectors",
   "audience": "Gym group operators and branch managers",
   "title": "A member moved gyms and reviewed a different branch. What should the operator check?",
+  "searchTitle": "When a Google review appears on the wrong gym branch",
   "description": "Distinguish a gym’s home-club change, a visit and a central support request before acting on a disputed Google review. Includes six worked scenarios.",
   "lead": "Start with the branch and date the review actually describes. A membership transfer may change the home club without changing where a visit happened or who handled a cancellation request. Check those records separately before deciding what belongs on the reviewed listing.",
   "visual": {
@@ -182,6 +183,7 @@
     "text": "If the review describes another location or a distinct policy concern, use the evidence guide to decide what to include in a free assessment."
   },
   "related": [
+    "/google-review-removal-checker/",
     "/blog/multi-location-google-review-removal/",
     "/blog/franchise-google-review-removal/",
     "/guides/fake-google-reviews/"

@@ -1,0 +1,150 @@
+{
+  "slug": "google-review-fake-clinic-payment-link",
+  "brief": 63,
+  "published": "2026-11-29",
+  "category": "Clinics and practices",
+  "title": "A Google Review Links Patients to a Fake Payment Page. What Should Our Clinic Report First?",
+  "searchTitle": "How to report a fake payment link in a Google review",
+  "description": "A Google review directs patients to a suspicious deposit page. Help them reach the right payment channel and report the review and website through UK routes.",
+  "audience": "UK clinic and practice managers dealing with suspicious payment links",
+  "lead": "If someone has paid or entered card details, ask them to contact their bank or card provider immediately through a trusted number. Report the post to Google and the suspected payment website to the National Cyber Security Centre in parallel. Send patients to the clinic’s established booking contact while staff confirm which payment instructions are genuine.",
+  "visual": {
+    "title": "A review links to a fake payment page",
+    "subtitle": "Flag the review. Report the destination separately.",
+    "alt": "A fictional clinic review shows a redacted deposit link beside the clinic’s direct booking contact. Separate callouts identify the Google review report and the NCSC scam website report."
+  },
+  "sections": [
+    {
+      "title": "Verify payment instructions through the clinic",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Have the booking or finance lead check how that branch actually takes deposits. Start from the clinic’s owned booking page, approved booking instructions and established provider contacts. Some clinics legitimately use an external payment service. An unfamiliar domain is a reason to check the provider and process with your own team."
+        },
+        {
+          "type": "p",
+          "text": "Keep the suspicious page closed. Staff can collect enough evidence from the public Google review and the clinic’s records. Ask reception to use the known booking contact when patients call about a deposit, and keep the suspicious URL out of staff-wide messages and public replies."
+        },
+        {
+          "type": "example",
+          "title": "A short message for reception to adapt",
+          "text": "We’re checking a payment link that appeared in a Google review. Please use the booking contact on our official website to confirm any payment request. If you used the link to pay or enter card details, contact your bank or card provider promptly."
+        }
+      ]
+    },
+    {
+      "title": "Report the Google review and the suspected website",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Which reference goes to which reporting route",
+          "headers": ["What to report", "Where to report it", "What to prepare"],
+          "rows": [
+            ["The public Google review inviting patients to pay", "In Business Profile, open the reviews and use the report option for that post. You can also use Google’s Reviews Management Tool.", "The direct Maps review link, clinic location and a note identifying the claimed payment instruction. Choose the closest available reason. Google Maps policy covers content used for phishing or deception."],
+            ["The suspected scam website", "Use the NCSC’s scam website report from its official site.", "Submit the destination URL through the official route if it is already visible or recorded. Ask your incident lead to handle it if you cannot obtain it without opening the page."],
+            ["A payment or disclosure of card details", "The affected person can contact their bank or card provider using a known number. For fraud reporting, use Report Fraud for England, Wales and Northern Ireland, or Police Scotland on 101 for Scotland.", "Keep the available transaction references and records for the bank or police. Clinic staff can direct people to those channels without collecting payment data."]
+          ]
+        },
+        {
+          "type": "link",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB",
+          "label": "Open Google’s tool to report or check an individual review"
+        },
+        {
+          "type": "link",
+          "href": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-website",
+          "label": "Open the NCSC’s official scam website reporting instructions"
+        },
+        {
+          "type": "p",
+          "text": "The platform report addresses the link people see on your listing. The website report concerns the destination, which may also be shared elsewhere. Record both submissions independently in the clinic’s incident log. If you have only the Maps review link, use it in the Google report while your incident lead handles any further evidence."
+        }
+      ]
+    },
+    {
+      "title": "Worked example for a Cardiff clinic",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional case with the destination omitted",
+          "text": "A one-star review on a private clinic’s Cardiff listing says appointments will be released unless patients pay a deposit through a link in the post. Reception checks the branch’s approved payment instructions with its finance lead. The clinic sends deposit requests only after a booking is confirmed. The finance lead also checks that the displayed domain is outside the approved set. Nobody on the team needs to open the page to record those differences."
+        },
+        {
+          "type": "table",
+          "caption": "A short incident log for the two reports",
+          "headers": ["Record", "What the manager logs"],
+          "rows": [
+            ["Review and branch", "The direct review link, Cardiff listing, date and time first seen, and a redacted capture locating the payment instruction."],
+            ["Clinic verification", "Who confirmed the process and when, the public booking contact, and the difference between a confirmed booking and the demand in the review."],
+            ["Separate submissions", "Google review report date and status. NCSC submission date and any acknowledgement, kept with the restricted record of the destination."]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A note for Google when it asks for details",
+          "text": "This review on our Cardiff clinic listing directs people to a website to pay a deposit and says they may lose their appointment. Our finance lead has confirmed that the destination shown is outside our approved payment channels. Please assess the payment instruction under the Maps policy on misleading or phishing content. The clinic’s public booking contact and the review are linked."
+        },
+        {
+          "type": "p",
+          "text": "Adapt the note to the facts the practice has verified. The first flag may ask you to choose a reason. Keep the note for a follow-up or eligible appeal that accepts supporting information. Share a redacted screenshot where it shows the relevant claim. Keep any patient names, payment information or appointment records within the clinic’s authorised response."
+        }
+      ]
+    },
+    {
+      "title": "Follow up with Google and the clinic team",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Check the Google report from the account that manages the affected listing. If it is declined, check whether Google offers an appeal and give the exact wording and your evidence about the payment channel. Keep the clinic’s verified booking contact visible while the incident is open. If staff believe clinic accounts or patient records may be affected, escalate that evidence to the clinic’s incident and data protection leads."
+        },
+        {
+          "type": "link",
+          "href": "https://www.reportfraud.police.uk/reporting-a-fraud/",
+          "label": "See the official fraud reporting options by UK location"
+        },
+        {
+          "type": "link",
+          "href": "/guides/google-review-removal-appeal/",
+          "label": "Check what to include in an eligible Google review appeal"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Cyber Security Centre guidance on scam websites",
+      "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-website",
+      "note": "Gives the official website reporting route and advice on handling a suspicious destination."
+    },
+    {
+      "title": "Google Maps policy on prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Describes misrepresentation, the use of content to scam others and phishing."
+    },
+    {
+      "title": "Google Business Profile instructions for reporting reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains how to flag a review, check the status and find eligible appeals."
+    },
+    {
+      "title": "Report Fraud’s official reporting routes",
+      "url": "https://www.reportfraud.police.uk/reporting-a-fraud/",
+      "note": "Covers England, Wales and Northern Ireland and directs people in Scotland to Police Scotland."
+    },
+    {
+      "title": "UK government guidance on reporting fraud",
+      "url": "https://stopthinkfraud.campaign.gov.uk/reporting-fraud/",
+      "note": "Explains when to contact a bank or payment service provider through a trusted channel."
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "If the review remains on your UK clinic’s listing, send its public Google Maps link and a short description of the payment instruction. We can assess the Maps policy concern and help prepare the review report. Use the official routes above for the website or a payment incident."
+  },
+  "related": [
+    "/blog/google-review-impersonates-clinic-consultant/",
+    "/blog/google-review-affiliate-link/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

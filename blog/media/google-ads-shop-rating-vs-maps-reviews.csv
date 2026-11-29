@@ -1,0 +1,5 @@
+"Rating surface","Scenario","Branch ratings","Branch star points","Plotted stars","Calculation or assumption"
+"Google Maps branch","Before","50","230","4.6","230 divided by 50"
+"Google Maps branch","After","49","229","4.67","229 divided by 49, rounded"
+"UK Google ad shop rating","Before","","","3.8","Assumed visible value"
+"UK Google ad shop rating","After","","","3.8","Held fixed for this scenario"

@@ -49,6 +49,11 @@ for (const file of [...files].filter(name => name.endsWith('.html'))) {
     const canonical = tags.filter(tag => attr(tag, 'rel') === 'canonical');
     assert.equal(canonical.length, 1, file + ' must declare one canonical');
     assert.equal(attr(canonical[0], 'href'), base);
+    const preview = property => attr(tags.find(tag => attr(tag, 'property') === property) || '', 'content');
+    assert.equal(preview('og:url'), base, file + ' has a mismatched sharing URL');
+    assert.equal(preview('og:locale'), 'en_GB', file + ' has a mismatched sharing locale');
+    assert.ok(preview('og:image:alt')?.trim(), file + ' needs a sharing image description');
+    assert.match(attr(robots || '', 'content') || '', /\bmax-image-preview:large\b/i, file + ' needs the large image preview setting');
     const title = html.match(/<title>([^<]+)<\/title>/i)?.[1];
     const description = attr(tags.find(tag => attr(tag, 'name') === 'description') || '', 'content');
     assert.ok(title && !titles.has(title), file + ' needs a unique title');
@@ -58,6 +63,11 @@ for (const file of [...files].filter(name => name.endsWith('.html'))) {
     const graphs = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)]
       .map(match => JSON.parse(match[1]));
     assert.ok(graphs.length, file + ' is missing structured data');
+    const article = graphs.flatMap(graph => graph['@graph'] || [graph]).find(node => node['@type'] === 'BlogPosting');
+    if (article) {
+      assert.equal(article.mainEntityOfPage, base, file + ' has a mismatched article URL');
+      assert.equal(article.image, preview('og:image'), file + ' has a mismatched article preview');
+    }
     if (pathname !== '/') {
       assert.match(JSON.stringify(graphs), /"BreadcrumbList"/, file + ' needs breadcrumbs');
     }

@@ -1,0 +1,7 @@
+"Item","Public surface","Redacted observation","First action","How to verify follow-up"
+"A","First customer review","Last line gives the proprietor’s private address.","Report review","Check the report tied to the exact review link."
+"B","Second customer review","A different post repeats the address with a reference to the proprietor.","Report review","Track the second link separately."
+"C","Customer photo","The image contains readable details that identify the residence.","Report photo","Verify whether the exact photo remains visible."
+"D","Business reply under A","An existing reply confirms the address is the owner’s home.","Edit own reply","Verify the revised public reply or its removal."
+"E","Public address field","The public profile omits the street address.","Check the profile","Record that the business-address visibility setting is off."
+"F","Service-area display","The public profile lists the places the locksmith serves.","Check the profile","Verify the area names are accurate."

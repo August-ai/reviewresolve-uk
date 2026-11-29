@@ -3,7 +3,8 @@
   "published": "2022-10-14",
   "updated": "2026-02-19",
   "title": "Can a Business Challenge a One-Star Google Rating With No Written Review?",
-  "description": "A blank one-star Google rating can affect your average. See when independent evidence supports reporting it and how the impact varies by listing size.",
+  "searchTitle": "Can you remove a one-star Google rating with no text?",
+  "description": "Can you report a one-star Google review with no comment? Check what other evidence could support a report and how one rating changes your displayed average.",
   "category": "Policy and evidence",
   "audience": "UK business owners managing a rating with no text",
   "brief": 5,
@@ -96,6 +97,7 @@
     "text": "Use the evidence guide to identify a specific policy concern. If the rating is linked to a concrete fact you can share, the guide leads to a free assessment."
   },
   "related": [
+    "/google-review-removal-checker/",
     "/blog/google-review-extortion-evidence/",
     "/guides/fake-google-reviews/",
     "/guides/google-review-removal-appeal/"

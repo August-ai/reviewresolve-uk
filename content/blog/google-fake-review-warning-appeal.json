@@ -1,0 +1,198 @@
+{
+  "slug": "google-fake-review-warning-appeal",
+  "published": "2026-11-29",
+  "title": "Google Put a Fake-Review Warning on Our Business Profile. How Do We Appeal?",
+  "searchTitle": "How to appeal a Google Business Profile fake-review warning",
+  "description": "A fake-review warning on your UK Google listing? Find Google’s restriction appeal, locate your Business Profile ID and see what to put in the evidence note.",
+  "category": "Policy and evidence",
+  "audience": "UK businesses with a Google Business Profile review restriction",
+  "brief": 53,
+  "lead": "Use Google’s dedicated Business Profile restriction form if you believe Google applied a fake-review warning in error. You’ll need the ID of the affected profile, the email address you use to manage it and a short explanation supported by evidence. To challenge an individual review that’s still visible, use Google’s separate review reporting process.",
+  "visual": {
+    "title": "A fake-review warning on your profile",
+    "subtitle": "Match the warning to the right Google appeal.",
+    "alt": "Illustration of a Maps listing with a fake-review warning above the star rating, a notice sent to the business and a separate one-star review."
+  },
+  "sections": [
+    {
+      "title": "Check what Google restricted",
+      "blocks": [
+        {
+          "type": "link",
+          "label": "Open Google’s fake-engagement restriction appeal form",
+          "href": "https://support.google.com/business/contact/submit_your_business_profile_for_review"
+        },
+        {
+          "type": "p",
+          "text": "Google lists several possible restrictions under its Fake Engagement policy. It can temporarily stop a profile from receiving new reviews, temporarily hide existing reviews or ratings, or show a warning that fake reviews were removed. Google says it emails business owners when it plans to apply a restriction. One missing review or a falling review count can have other explanations."
+        },
+        {
+          "type": "table",
+          "caption": "What to check on the listing and in the account",
+          "headers": ["What you see", "What it tells you", "Where to act"],
+          "rows": [
+            [
+              "Public fake-review warning",
+              "Customers can see a notice on the profile. Record its wording, the location and when you saw it.",
+              "Match it to Google’s email or use Business Profile support to confirm the action."
+            ],
+            [
+              "Google email about a fake-engagement restriction",
+              "This is the notice to match to the affected listing. Save any date, reason and reference it gives.",
+              "Use the dedicated restriction appeal form if you believe the decision was wrong."
+            ],
+            [
+              "An individual one-star review",
+              "This is a separate item with its own content and review link.",
+              "Report through the Reviews Management Tool when you can identify a policy concern in that review."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "For a business with several shops, check the affected profile before acting. Two branches can trade under the same name and have different profile IDs. If the owner cannot find the email or the notice concerns a suspension, rejected edit or restricted photo, use Google’s Business Profile help page to identify the appropriate route."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s routes for other Business Profile restrictions",
+          "href": "https://support.google.com/business/answer/13597551?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Prepare the restriction appeal",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Use the correct profile ID. Open the affected profile’s Business Profile settings and choose Advanced settings. The form asks for this ID, the business name, your name and the email address you use to manage the profile.",
+            "Record what the business and its suppliers actually asked of customers. Check the live invitation, versions used around the notice date, the audience rules and any offer tied to leaving, revising or removing a review. A generic sample tells Google less than the wording and settings used for that branch.",
+            "Explain why you believe the decision was wrong. Start with the profile and the restriction. Give dates, then name the document that supports each relevant fact. State gaps plainly. Keep attachments narrow and follow Google’s instruction to avoid sensitive business documents.",
+            "Save a copy of the version you submitted and keep any response or case reference. Google says it will email once the re-review is complete. The warning’s disappearance or a change in the visible review count cannot confirm the outcome of your specific request."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Find the Business Profile ID in Google’s settings guide",
+          "href": "https://support.google.com/business/answer/10737668?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Worked example for a retailer with two branches",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A fictional outdoor retailer has shops in York and Harrogate. The York profile shows a public warning and the owner finds an email about its review activity. York also has a one-star review about a long wait at the till. Its manager first checks the York profile ID and separates the restriction from the customer’s wait-time complaint."
+        },
+        {
+          "type": "example",
+          "title": "An example note to Google, with private details omitted",
+          "text": "Please review the restriction on our York profile [ID] described in your notice of [date]. We believe the review invitation may have been misread. Attachment A shows the email template the York shop used during the relevant period. It invited honest feedback without offering a reward. Attachment B shows the sending rule that applied to completed York purchases. Attachment C shows that the separate offer printed on all receipts applied regardless of whether a customer posted a review. We can confirm the settings for the dates shown in those records."
+        },
+        {
+          "type": "p",
+          "text": "Each attachment has a job. The template shows what customers were asked. The sending rule shows who could receive the message. The offer terms show whether a discount depended on a review. If the retailer only has the latest campaign settings, it should state which earlier dates it cannot verify. The review about waiting remains a customer-service matter unless its own content raises a policy concern."
+        },
+        {
+          "type": "p",
+          "text": "If you discover that a supplier promised an incentive or invited only happy customers, pause the campaign and record what ran. Google permits a neutral request for genuine feedback without an incentive. It also prohibits offering something in return for changing or deleting a negative review. If Google asks about the campaign, explain the facts and any changes you made."
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s rules on soliciting reviews",
+          "href": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Why this warning can appear on a UK listing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On 24 January 2025, the UK Competition and Markets Authority announced undertakings from Google concerning fake online reviews. The commitments included visible warnings for UK businesses found to be boosting their ratings with fake reviews and sanctions affecting their review functions. The CMA record explains the commitments. Google’s notice and its appeal form are the sources for the decision on your own profile. We checked Google’s published restriction guidance and the public appeal form on 29 November 2026."
+        },
+        {
+          "type": "link",
+          "label": "Read the CMA’s announcement about Google’s undertakings",
+          "href": "https://www.gov.uk/government/news/cma-secures-important-changes-from-google-to-tackle-fake-reviews"
+        }
+      ]
+    },
+    {
+      "title": "What to verify before appealing in 2027",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Reopen Google’s restrictions guidance and follow its current appeal link. Check which restriction Google describes, which details the form requires and whether it still accepts evidence attachments. The notice for your listing gives you the specific action and any dates Google has provided. If citing the UK undertakings, check the CMA case record for later announcements."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s current restrictions guidance",
+          "href": "https://support.google.com/business/answer/14114287?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "When to pursue an individual review separately",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If another review remains visible and you can identify a separate concern, such as a private contact detail or clear evidence of a conflict of interest, save its public link and document that concern on its own. Keep this record separate from the profile restriction. Use Google’s review reporting route first. The status of an individual report tells you whether Google offers an appeal for that review."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Reviews Management Tool for an individual review",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Read our guide to reporting and appealing an individual review",
+          "href": "/guides/google-review-removal-appeal/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile restrictions for policy violations",
+      "url": "https://support.google.com/business/answer/14114287?hl=en-GB",
+      "note": "Lists possible restrictions, owner notification and the route for challenging a fake-engagement decision."
+    },
+    {
+      "title": "Google’s dedicated profile review form",
+      "url": "https://support.google.com/business/contact/submit_your_business_profile_for_review",
+      "note": "Shows the details Google requests and where to provide evidence. The public form was checked without submitting a request."
+    },
+    {
+      "title": "Google’s Business Profile appeals guide",
+      "url": "https://support.google.com/business/answer/13597551?hl=en-GB",
+      "note": "Distinguishes restricted edits, media, profile suspensions and individual review decisions for UK and EEA businesses."
+    },
+    {
+      "title": "Google Maps content policy and rating manipulation rules",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Explains genuine experiences, incentives and selective solicitation."
+    },
+    {
+      "title": "Google’s individual review reporting instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains reporting, status checks and the one-time appeal for an eligible individual review."
+    },
+    {
+      "title": "CMA online reviews case record",
+      "url": "https://www.gov.uk/cma-cases/online-reviews",
+      "note": "Records the announcement of Google’s undertakings on 24 January 2025 and links to the signed document."
+    }
+  ],
+  "next": {
+    "label": "Get a free assessment of an individual review",
+    "href": "/#assessment",
+    "text": "If a separate review on your UK listing may break Google’s rules, send the public link and identify the issue you want checked. For the fake-review warning itself, use Google’s restriction appeal form above."
+  },
+  "related": [
+    "/guides/google-review-removal-appeal/",
+    "/blog/duplicate-google-reviews-two-accounts/",
+    "/blog/multi-location-google-review-removal/"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "google-review-impersonates-clinic-consultant",
+  "brief": 54,
+  "published": "2026-11-29",
+  "category": "Clinics and practices",
+  "title": "Someone Is Posting Google Reviews in Our Consultant’s Name. What Can Our Clinic Report?",
+  "searchTitle": "How to report Google review impersonation at a clinic",
+  "description": "A Google reviewer is using your consultant’s name or photo. See what supports an impersonation report and when to flag an individual review on your clinic’s listing.",
+  "audience": "UK clinic managers and medical directors",
+  "lead": "Report the Google Maps contributor profile if the public name, photo or other details appear designed to pass the account off as your consultant. Review any post on your clinic’s listing separately. When the post itself raises a policy concern, save its direct link and report that review too. A shared name alone gives Google little to work with.",
+  "visual": {
+    "title": "Who is behind this review?",
+    "subtitle": "Match public facts to the profile and the post.",
+    "alt": "A fictional clinic staff page and Google Maps contributor card display the same consultant portrait. A one-star review card prompts the reader to save the review link separately."
+  },
+  "sections": [
+    {
+      "title": "Start with what the public can see",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google Maps allows people to use pseudonyms. Its user profile policy addresses names and photos used to impersonate another person without authorisation. A name shared with a clinician, or a review that happens to mention them, is a weak signal. Look for a combination that would make an ordinary reader think the account belongs to the consultant."
+        },
+        {
+          "type": "table",
+          "caption": "How much does each public clue tell you?",
+          "headers": ["What you see", "What it establishes", "What to do"],
+          "rows": [
+            ["The same display name and a generic avatar", "Two accounts or people could use the same name.", "Record the observation. Check for further evidence before reporting impersonation."],
+            ["The same cropped portrait as the clinic’s staff page", "The image appears to match a publicly identifiable portrait.", "Save both public references and confirm internally whether the account is authorised."],
+            ["The same portrait, specialist title and a review claiming to speak for the consultant", "Several public details point to the same claimed identity.", "Identify the account and the exact wording. Consider reports for the profile and the relevant review."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Check with the consultant through an established internal channel. Record who confirmed the position and when in the clinic’s own restricted log. For a report to Google, use public evidence whenever possible. A staff page can show how the consultant is presented publicly. Patient lists, appointment screenshots and an internal staff directory add unnecessary personal information."
+        }
+      ]
+    },
+    {
+      "title": "Pick the report that matches the problem",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "The contributor account and the review call for separate decisions",
+          "headers": ["Item", "When to report it", "Where to start"],
+          "rows": [
+            ["Maps contributor profile", "The public name, photo or description appears to impersonate the consultant.", "In the Maps app, open the contributor’s name from a post, then use the menu on that profile to report it."],
+            ["Individual review on your clinic listing", "The review itself contains misleading claims about the author’s authority or another specific Maps policy concern.", "Find the post in your Business Profile reviews or the Reviews Management Tool and use the report control for that item."],
+            ["Genuine feedback mentioning a consultant", "The mention alone does not establish impersonation. Check for a separate concern before reporting.", "Handle the underlying complaint privately through the clinic’s feedback process where appropriate."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The profile report asks Google to assess the contributor’s public identity. A review report asks Google to assess a particular post. Preserve each reference independently so the clinic can still find the relevant item if the account’s display name or photo changes. Google assesses the reports and determines the outcome."
+        },
+        {
+          "type": "link",
+          "href": "https://support.google.com/contributionpolicy/answer/9968060?hl=en-GB",
+          "label": "Open Google’s Android and iPhone profile reporting steps"
+        }
+      ]
+    },
+    {
+      "title": "Worked example for a clinic with three public links",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional scenario",
+          "text": "A review on a private clinic’s listing claims to be a statement from its respiratory consultant. The contributor uses the same portrait and specialty shown on the clinic’s public staff page. The consultant confirms through the clinic’s internal channel that the account is unauthorised. A different review simply names the consultant while describing a long wait. The manager records the first account and post for reporting and handles the waiting-time complaint separately."
+        },
+        {
+          "type": "table",
+          "caption": "Three links to preserve before the profile changes",
+          "headers": ["Public reference", "Evidence note"],
+          "rows": [
+            ["Contributor profile or public contribution showing how to reach it", "Record the display name and photo match, together with the date observed."],
+            ["Direct link to the review on the clinic’s listing", "Point to where the reviewer claims to speak as the consultant. Record the listing and review date."],
+            ["Clinic staff page", "Point to the matching image and published specialty. The evidence is the comparison with the contributor profile."]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A short report note to adapt when Google asks for details",
+          "text": "The contributor linked from this review uses the name, portrait and specialty shown on our public consultant page. The consultant has confirmed that the account is unauthorised. The opening line of the review presents the post as the consultant’s statement. Please assess the contributor profile and this review using the linked public references."
+        },
+        {
+          "type": "p",
+          "text": "Tailor the note to the destination. For a profile report, lead with the account’s name, photo or description. For a review report, lead with the exact review and its claim of authority. Use only details the clinic has established. If the available screen offers only report reasons, choose the closest supported reason and retain the note for any follow-up that accepts supporting material."
+        }
+      ]
+    },
+    {
+      "title": "Protect confidentiality while the report is open",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avoid publicly arguing about who attended the clinic, when they saw a specialist or what care they received. The General Medical Council’s guidance on public criticism covers social media and cautions against disclosures by inference. Even correcting one detail can appear to confirm the rest. If there is an actual complaint alongside the alleged impersonation, pass it to the clinic’s private complaints contact."
+        },
+        {
+          "type": "p",
+          "text": "Keep the two submissions in separate rows of your case log. Record the date, platform, route and any decision. Use Google’s Reviews Management Tool to check the status of an individual review report. If it is declined and an appeal is available, explain how the public references support the particular policy concern. A pending profile report has its own route and does not establish the status of the review."
+        },
+        {
+          "type": "link",
+          "href": "/guides/google-review-removal-appeal/",
+          "label": "Check whether an individual review report can be appealed"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps guidance on reporting contributor profiles",
+      "url": "https://support.google.com/contributionpolicy/answer/9968060?hl=en-GB",
+      "note": "Covers profile names, photos, impersonation and the separate reporting controls in Android and iOS."
+    },
+    {
+      "title": "Google Maps policy on prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Explains impersonation, genuine experience and other policy concerns that can apply to a contribution."
+    },
+    {
+      "title": "Google Business Profile instructions for reporting reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Covers individual review reports, checking review report status and eligible appeals."
+    },
+    {
+      "title": "General Medical Council guidance on responding to public criticism",
+      "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---responding-to-criticism-in-the-media",
+      "note": "Explains how medical professionals should protect confidential information when responding in public."
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "If the disputed review appears on your UK clinic’s listing, send its public link and a short explanation of the public evidence. Keep patient or personnel records within the clinic. We can assess whether the review itself raises a policy issue and describe any paid work before you approve it."
+  },
+  "related": [
+    "/blog/google-review-fake-clinic-payment-link/",
+    "/blog/private-gp-google-review-reply/",
+    "/blog/google-reviewer-changed-display-name/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

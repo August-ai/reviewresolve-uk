@@ -4,6 +4,7 @@
   "updated": "2026-11-29",
   "updateNote": "Explained why an escalated status may remain visible after Google sends a final decision.",
   "title": "Our one-time Google review appeal is finished. What should we check before paying anyone else?",
+  "searchTitle": "Should you pay for help after a Google review appeal?",
   "description": "Confirm the appeal outcome, check what has changed and use a written scope to evaluate paid Google review help after a completed appeal.",
   "category": "Hiring and pricing",
   "audience": "UK owners with a completed Google review appeal",
@@ -181,6 +182,7 @@
     "text": "Check what the quoted amount covers and whether the offer depends on another action by Google. Use the free assessment link there if you have a new review or a specific evidence question."
   },
   "related": [
+    "/#how-it-works",
     "/blog/google-review-removal-quote/",
     "/blog/google-review-disappeared-came-back/",
     "/guides/google-review-removal-appeal/"

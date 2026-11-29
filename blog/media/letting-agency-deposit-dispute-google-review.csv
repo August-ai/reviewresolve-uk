@@ -1,0 +1,7 @@
+"Example statement","Decision comparison","What to verify"
+"The scheme awarded £100 for cleaning.","Matches the award","The award gives £100 for cleaning."
+"The scheme rejected the £60 damage deduction.","Matches the award","The award gives £0 for damage."
+"The scheme awarded the landlord the full £200 claimed.","Conflicts with the award","The decision awards the landlord £100 in total."
+"The agency took ten days to answer my email.","Outside the award","Check the send and reply times in the agency’s records."
+"The money reached me two weeks after the decision.","Outside the award","Check when the money was released and what is known about when it arrived."
+"The end-of-tenancy service was poor.","Outside the award","Ask which part of the service disappointed the tenant and handle any complaint privately."

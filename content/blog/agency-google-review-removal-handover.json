@@ -2,6 +2,7 @@
   "slug": "agency-google-review-removal-handover",
   "published": "2024-11-20",
   "title": "What should an agency hand over before its client pays for Google review help?",
+  "searchTitle": "A Google review removal handover checklist for agencies",
   "description": "A four-field handover for UK agencies that need to pass a disputed Google review to a client or specialist without losing its report status.",
   "category": "Hiring and pricing",
   "audience": "UK agency account leads and client teams",
@@ -163,6 +164,8 @@
     "text": "Send the review or listing link, the concern, the most recent confirmed Google status and who will handle the next step. Keep customer records with the client."
   },
   "related": [
+    "/google-review-removal-cost/",
+    "/#how-it-works",
     "/blog/franchise-google-review-removal/",
     "/blog/google-review-screenshot-no-link/",
     "/guides/google-review-removal-appeal/"

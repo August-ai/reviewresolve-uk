@@ -4,6 +4,7 @@
   "updated": "2025-06-17",
   "brief": 26,
   "title": "A Google review blames your garage for an MOT elsewhere. What can you verify?",
+  "searchTitle": "When a Google review names the wrong MOT test centre",
   "description": "Compare the garage, MOT centre and services actually supplied. Find evidence for a wrong-location Google review without sharing vehicle or customer records.",
   "category": "UK business sectors",
   "audience": "Independent garage and service centre owners",
@@ -125,6 +126,7 @@
     "text": "Send the public review and testing location links and explain which part of the review identifies another site. We can assess the policy concern using those details."
   },
   "related": [
+    "/google-review-removal-checker/",
     "/guides/fake-google-reviews/",
     "/blog/google-review-quote-only/",
     "/blog/multi-location-google-review-removal/"

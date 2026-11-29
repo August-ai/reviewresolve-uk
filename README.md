@@ -23,13 +23,13 @@ Open the [local homepage](http://127.0.0.1:4187/) or the [review help directory]
 
 ## Enquiry delivery
 
-The assessment form sends enquiries to a dedicated Google Apps Script web app. The web app records each enquiry on the `Leads` tab of the bound spreadsheet. Columns A to H are Received time (Toronto), Service + number of reviews, Name, Business name, Email, Business link, Review link, and Additional context. The Business link column can contain a link or plain-text business details. A retry of the same submission keeps the same request reference and writes one row.
+The assessment form sends enquiries to a dedicated Google Apps Script web app. The minimum is a name, a business name and a reply email. The review count defaults to one. The web app records each enquiry on the `Leads` tab of the bound spreadsheet. Columns A to H are Received time (Toronto), Service + number of reviews, Name, Business name, Email, Business link, Review link, and Additional context. The Business link column can contain a link or plain-text business details. A retry of the same submission keeps the same request reference and writes one row.
 
 1. Open [ReviewResolve UK Leads](https://docs.google.com/spreadsheets/d/1EuCL171-xTixbFXiMRtgl4LXT1NNa_-xOrc-k5wnJi4/edit) and choose **Extensions → Apps Script**.
 2. Paste `apps-script/Code.gs` into `Code.gs`. In **Project Settings**, enable **Show "appsscript.json" manifest file in editor**, then replace its contents with `apps-script/appsscript.json`.
 3. Save, select `setupReviewResolve`, and click **Run**. Authorise the spreadsheet access so the script can write to the bound `Leads` tab.
 4. Choose **Deploy → New deployment → Web app**. Select **Me** under **Execute as** and **Anyone** under **Who has access** so visitors can submit without a Google login. For an existing deployment, use **Deploy → Manage deployments → Edit → New version** to retain the same URL. Keep the spreadsheet sharing private. Copy the web app URL ending in `/exec`. [Google Apps Script web app deployment](https://developers.google.com/apps-script/guides/web)
-5. Set `enquiryEndpoint` in `config.js` to that `/exec` URL and rebuild using `npm run build`. Test the form on the preview with a synthetic enquiry, verify that one row appears in `Leads`, then publish the configured site and repeat the check on the public origin.
+5. Open the deployed `/exec` URL with `?health=1` appended. The response identifies the active revision and returns `ready: true` when it can read the expected lead headers. Set `enquiryEndpoint` in `config.js` to the `/exec` URL and rebuild using `npm run build`. Test the form on the preview with a synthetic enquiry, verify that one row appears in `Leads`, then publish the configured site and repeat the check on the public origin.
 
 An empty `enquiryEndpoint` keeps the preview in download mode. The privacy notice uses `support@reviewresolve.co.uk` for enquiries about personal information. Verify that the address receives mail before enabling public submissions. Keep spreadsheet credentials in Google and use only the public web app URL in `config.js`.
 

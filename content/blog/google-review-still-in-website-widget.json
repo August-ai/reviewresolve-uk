@@ -1,0 +1,134 @@
+{
+  "slug": "google-review-still-in-website-widget",
+  "brief": 62,
+  "published": "2026-11-29",
+  "category": "UK business sectors",
+  "title": "A Disputed Google Review Still Appears in Our Website Widget. How Do We Fix It?",
+  "searchTitle": "Google review still showing in your website widget?",
+  "description": "Trace a disputed Google review through Maps, your website widget and the displayed rating. Includes a UK shop example and a support request template.",
+  "audience": "UK website owners and marketing managers publishing Google reviews",
+  "lead": "Check the original review on the correct Google Maps listing, then compare it with the copy and rating on your website. If Google no longer displays the review, ask whoever runs the website or widget to check the feed and the published page. Report to Google only if you can identify a live review that may breach its policy.",
+  "visual": {
+    "title": "One review, two displays",
+    "subtitle": "Check the Maps listing, website widget and star rating.",
+    "alt": "A fictional shop’s Google Maps listing shows 4.3 stars from 49 ratings with the disputed post absent. Its website widget still shows the post and 4.2 stars from 50 ratings."
+  },
+  "sections": [
+    {
+      "title": "Trace the review from Maps to the webpage",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Find the source. Open the original review link and check the listing name, address and branch. Record when you checked and whether the review is visible. If a link opens the listing without the review, search the reviews for the wording before recording the result.",
+            "Find the public copy. Record the webpage URL and check the published page in a private browser window. Save the visible review title or opening words, star rating, count, branch label and any update timestamp. Repeat on other pages that reuse the same widget.",
+            "Find the owner of the feed. Ask your web team which provider and widget ID the page uses, which listing supplies the feed and when it last fetched reviews. Check whether the text is a manual quote and whether the rating beside it comes from a separate field.",
+            "Compare the widget preview with the public page. If both are stale, ask the provider to check the feed, cached data and branch match. If only the public page is stale, ask the web team to verify that the latest widget was published and that the public page has refreshed."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A private browser window helps distinguish what you see in your usual browser from what a visitor can access. It cannot clear an upstream provider’s stored copy. Elfsight’s Google Reviews documentation, for example, describes a 72-hour cache when explaining delays for new reviews. That example does not specify when an edited or deleted review will stop appearing. Check your provider’s own instructions for the exact issue."
+        }
+      ]
+    },
+    {
+      "title": "Check the card and the star rating separately",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example from a two-branch retailer",
+          "text": "A shop manager in York sees a disputed one-star review disappear from the branch’s live Maps listing on Thursday. The branch webpage still shows the card from Wednesday’s feed. The web team confirms the York branch is connected and finds a separate rating badge using the older count. The York manager records both displays and asks the website owner to correct both."
+        },
+        {
+          "type": "table",
+          "caption": "Fictional ratings used to illustrate the difference",
+          "headers": ["Display checked", "Review card", "Displayed rating"],
+          "rows": [
+            ["Google Maps · Thursday", "The review no longer appears in this check.", "4.3 from 49 ratings"],
+            ["Branch webpage · older feed", "The review still appears.", "4.2 from 50 ratings"]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The example assumes 210 stars across 50 ratings before one one-star rating disappears. That gives 4.2 before and 209 divided by 49 afterwards, about 4.3 to one decimal place. Real counts can also change as other reviews arrive or are edited. A changed count or score alone cannot tell you which review disappeared or why."
+        },
+        {
+          "type": "example",
+          "title": "Message to send to the website team or widget provider",
+          "text": "Our public page [URL] shows [review opening words] in widget [name or ID]. I checked the original review on [Maps link] on [date and time] and could no longer find it on the branch listing. The webpage also shows [rating and count]. Can you confirm the feed source and retrieval date for the card and the rating, and tell us which copy needs updating?"
+        }
+      ]
+    },
+    {
+      "title": "What a UK business should check before republishing reviews",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Competition and Markets Authority’s guidance covers traders that publish reviews or review information from another source. It explains the need for reasonable and proportionate steps to prevent and remove banned content, including fake and concealed incentivised reviews and misleading review information. A provider can help run those checks. The business still has responsibilities for what it publishes."
+        },
+        {
+          "type": "p",
+          "text": "Give one person responsibility for checking both the review text and the accompanying score after a verified correction. Record what the badge covers, particularly if it combines locations or uses a different source from the cards. If reviews are selected or ordered, check how that is explained to visitors. The CMA’s detailed guidance warns that suppressing genuine criticism or presenting a selective picture can mislead consumers."
+        },
+        {
+          "type": "link",
+          "label": "Read the CMA’s short guide for review publishers",
+          "href": "https://www.gov.uk/government/publications/fake-reviews/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law"
+        }
+      ]
+    },
+    {
+      "title": "Decide who can fix each remaining issue",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Who should handle the next action?",
+          "headers": ["What still appears", "Who can check it", "What to send"],
+          "rows": [
+            ["A live Maps review that may violate policy", "Google, through its review reporting route", "The direct review and business listing links, and the specific reason for reporting."],
+            ["An old review card or out-of-date badge on your website", "The website owner or widget provider", "The public webpage, source listing, widget identifier, observation dates and rating values."],
+            ["Genuine criticism that remains visible", "The shop’s customer service team", "The concern that can be followed up privately and, where helpful, a calm public response."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The Google, CMA and example provider sources were checked on 29 November 2026. In 2027, reopen the CMA publisher guidance and check the latest provider documentation for corrections, deletions and refresh controls. After any fix, verify both the public card and rating again on every affected branch page."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "CMA short guide for publishers of consumer reviews",
+      "url": "https://www.gov.uk/government/publications/fake-reviews/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law",
+      "note": "Covers reviews collected by others, review aggregates and the responsibilities of UK publishers."
+    },
+    {
+      "title": "CMA208 full guidance on fake reviews",
+      "url": "https://assets.publishing.service.gov.uk/media/67eeb64fe9c76fa33048c790/CMA208_-_Fake_reviews_guidance.pdf",
+      "note": "Sections 4 and 5 address misleading selection and inaccurate aggregate review information."
+    },
+    {
+      "title": "Elfsight Help Centre on Google Reviews widget updates",
+      "url": "https://help.elfsight.com/article/168-why-my-reviews-are-not-being-updated",
+      "note": "An example of provider-specific retrieval delays documented for newly posted reviews."
+    },
+    {
+      "title": "Google’s instructions for reporting inappropriate reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains how to flag a current Business Profile review that may breach content policy."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment for a live Google review",
+    "href": "/#assessment",
+    "text": "If the disputed review is still on your UK Google listing and may break Google’s rules, share its public link and the policy concern. Your website team or widget provider can investigate a copy that only appears on your site."
+  },
+  "related": [
+    "/blog/google-ads-shop-rating-vs-maps-reviews/",
+    "/blog/google-maps-review-summary-wrong-business/",
+    "/blog/google-maps-review-report-cancelled/",
+    "/guides/fake-google-reviews/"
+  ]
+}

@@ -4,7 +4,8 @@
   "updated": "2024-09-10",
   "brief": 8,
   "title": "Can you challenge a Google review from someone who only asked for a quote?",
-  "description": "A quote enquiry can be a real customer interaction. See how UK trades and service businesses can separate genuine feedback from a possible policy breach.",
+  "searchTitle": "Can someone leave a Google review after only a quote?",
+  "description": "Can you challenge a Google review from someone who asked for a quote but never booked? See when an enquiry counts as a real experience and what you can report.",
   "category": "Policy and evidence",
   "audience": "Trades and service businesses",
   "lead": "Start with what the reviewer says happened. If they describe unanswered calls, a site visit or the way you handled a quotation, a purchase or invoice is beside the point. If they describe completed work your business never undertook, look for a specific mismatch worth reporting.",
@@ -100,6 +101,7 @@
     "text": "Send the public review link and a few lines on the quotation and the disputed claim. We can explain if there is a plausible case to prepare."
   },
   "related": [
+    "/google-review-removal-checker/",
     "/guides/fake-google-reviews/",
     "/guides/google-review-removal-appeal/",
     "/blog/former-employee-google-review/"

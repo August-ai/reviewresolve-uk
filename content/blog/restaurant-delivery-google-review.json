@@ -5,7 +5,8 @@
   "updateNote": "Added the current Google rules on incentivised reviews and the CMA’s September 2026 case update.",
   "brief": 22,
   "title": "Can a restaurant challenge a Google review about a delivery that never arrived?",
-  "description": "Check who accepted, prepared and delivered the order before responding. Use six worked scenarios to find evidence for a disputed UK restaurant review.",
+  "searchTitle": "Can a restaurant dispute a Google review about delivery?",
+  "description": "Can your restaurant challenge a Google review about a missing delivery? Six worked examples show how to check who accepted the order and who handled delivery.",
   "category": "UK business sectors",
   "audience": "Restaurant and takeaway operators",
   "lead": "Ordering through a delivery app can involve the kitchen, a courier and the platform’s support team. Draw a line through the recorded steps before you decide whether to reply, investigate or report. An authentic order can support a genuine review even when a third party handled the delivery.",
@@ -177,6 +178,8 @@
     "text": "If a public review points to a different business or a separate policy concern, compare the evidence with Google’s rules. You can then send the public link and a short account of the concern for assessment."
   },
   "related": [
+    "/blog/restaurant-food-hygiene-rating-google-review/",
+    "/google-review-removal-checker/",
     "/guides/fake-google-reviews/",
     "/blog/google-review-quote-only/",
     "/blog/hotel-third-party-google-review/"

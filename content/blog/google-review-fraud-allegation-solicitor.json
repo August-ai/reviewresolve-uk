@@ -1,0 +1,152 @@
+{
+  "slug": "google-review-fraud-allegation-solicitor",
+  "brief": 56,
+  "published": "2026-11-29",
+  "category": "Hiring and pricing",
+  "title": "A Google Review Calls Our Business a Fraud. Do We Need a Removal Service or a Solicitor?",
+  "searchTitle": "Google Review Accuses You of Fraud: Who Can Help?",
+  "description": "A Google review accuses your UK business of fraud. See when to use Google’s policy report, when to speak to a solicitor and what evidence to prepare for either.",
+  "audience": "UK business owners and directors dealing with a public accusation",
+  "lead": "Read the whole review before paying for help. If it makes an unsupported accusation of criminal wrongdoing, Google’s Maps policy gives you a reason to consider reporting it. If you need to know whether the publication is unlawful or what legal remedies are available, ask a solicitor who handles defamation in the relevant UK jurisdiction.",
+  "visual": {
+    "title": "A Google review alleges fraud",
+    "subtitle": "Start with the exact passage and the outcome you need.",
+    "alt": "A fictional one-star review makes a fraud allegation. Two separate routes show Google’s policy report and advice from a solicitor."
+  },
+  "sections": [
+    {
+      "title": "Identify what the reviewer actually alleges",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google’s offensive content rules cover unsupported allegations of unethical conduct or criminal wrongdoing. Google also allows people to describe bad experiences respectfully. The word “fraud” is a cue to read the rest of the review. Look for a concrete claim, the people or business it refers to and any facts the writer gives in support."
+        },
+        {
+          "type": "table",
+          "caption": "Three fictional excerpts and the first question to ask",
+          "headers": ["Review excerpt", "What to check", "First action"],
+          "rows": [
+            ["“A total rip-off. The call-out cost £90 and I still had to book someone else.”", "The reviewer describes a price and says it felt like poor value. Check what the customer was told and what the visit covered.", "Investigate the service complaint. Consider a report if there is a separate policy issue."],
+            ["“They took my £400 deposit on 12 October and never sent anyone.”", "That describes a particular payment and missed visit. Check booking records, any trading name or subcontractor involved and whether the reviewer may be describing a genuine unresolved complaint.", "Investigate the payment first. If a serious factual disagreement remains, record the evidence and take legal advice if you need a view on liability."],
+            ["“This firm routinely forges customer signatures. It’s fraud.”", "Read the full post for anything that supports the accusation. The words assert a pattern of wrongdoing beyond a complaint about one appointment.", "Consider a Google policy report identifying the specific passage. If you need advice about legal rights or remedies, take the same passage to a solicitor."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "These examples illustrate the decision about where to start. A customer can use harsh language about a genuine experience, and a sentence that sounds like an opinion can still imply facts in context. A missing booking match is a reason to check your records and the location. It leaves open possibilities such as an enquiry, a different payer or a visit under another name."
+        }
+      ]
+    },
+    {
+      "title": "Use the route that can give you the result you need",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For a Google policy assessment, find the individual review through your Business Profile or the Reviews Management Tool. Choose the available report reason that best fits the issue. If an eligible appeal asks you to explain the concern, identify the exact claim and which Maps policy it appears to breach. You can make this report yourself for free. Google decides what action it takes."
+        },
+        {
+          "type": "link",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB",
+          "label": "Follow Google’s individual-review reporting and appeal steps"
+        },
+        {
+          "type": "p",
+          "text": "For a legal assessment, speak to a solicitor who deals with defamation and online publication. Ask about the relevant jurisdiction, any time limits, the realistic options and likely costs. Google provides a separate Legal Help route where you choose the affected Google product and the legal ground. If the review appears in more than one Google product, identify each place it appears. Google asks for separate reports for each affected product."
+        },
+        {
+          "type": "link",
+          "href": "https://support.google.com/legal/troubleshooter/1114905?hl=en-GB",
+          "label": "Open Google’s legal reporting options for Maps and other products"
+        },
+        {
+          "type": "p",
+          "text": "The legal framework differs across the UK. The Defamation Act 2013 governs the main statutory framework in England and Wales. Scotland has the Defamation and Malicious Publication (Scotland) Act 2021, and Northern Ireland has the Defamation Act (Northern Ireland) 2022. Ask the solicitor which jurisdiction applies, particularly if the business and the publication have connections across borders."
+        }
+      ]
+    },
+    {
+      "title": "Prepare one evidence record for either conversation",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Handover sheet with a fictional worked example",
+          "headers": ["Keep a record of", "What a business could write"],
+          "rows": [
+            ["Listing and exact review", "Paste the direct public review link and the affected branch’s Maps link. Record where else you saw the words, such as a review preview in Google Search."],
+            ["Wording and context", "The second sentence says, “This firm routinely forges customer signatures.” The first sentence describes a missed visit. Save the whole review privately with the star rating and surrounding text."],
+            ["Dates and changes", "First seen 14 October. Captured that day. Reviewed again 17 October. Record whether the wording changed and whether you already filed a report."],
+            ["Facts and open questions", "The missed visit is under investigation. The review gives no example of a forged signature. We’ve preserved the relevant booking materials privately."],
+            ["Observed effects and next step", "A prospective customer asked us about the wording. We do not know whether it affected their decision. We want Google to assess the second sentence under its Maps policy and a solicitor’s advice on the options if the accusation remains."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Preserve original records privately. Distinguish what someone said or did from your inference about the effect of the review. If a customer mentions the allegation when cancelling, record their actual words and date. Share a limited version for a platform assessment and ask your solicitor how to send any confidential records they need."
+        },
+        {
+          "type": "example",
+          "title": "Short note for a Google report or eligible appeal",
+          "text": "The second sentence of this review alleges that the business routinely forges signatures. The rest of the review describes a missed visit and supplies no example of a forged document. Please assess the specific allegation against the Maps offensive content policy. The review and affected listing are linked."
+        }
+      ]
+    },
+    {
+      "title": "Decide what you would pay someone to do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For help with Google’s reporting process, ask the provider to name the exact review, the rule they would cite and the follow-up included in writing. Request both prices: what you pay if the review stays up and what you pay if it comes down. If your main question concerns legal rights, deadlines or remedies, ask a solicitor for the scope and price of an initial assessment."
+        },
+        {
+          "type": "link",
+          "href": "/blog/google-review-removal-quote/",
+          "label": "Check what a review removal quote should include"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps policy on offensive content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Lists unsupported allegations of unethical behaviour or criminal wrongdoing and discusses respectful descriptions of negative experiences."
+    },
+    {
+      "title": "Google Business Profile review reporting and appeal instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains the free route for flagging an individual review, checking its status and pursuing an eligible appeal."
+    },
+    {
+      "title": "Google Legal Help content reporting form",
+      "url": "https://support.google.com/legal/troubleshooter/1114905?hl=en-GB",
+      "note": "Separates legal grounds from product policy and asks for a report for each affected Google product."
+    },
+    {
+      "title": "Defamation Act 2013, section 17 on territorial extent",
+      "url": "https://www.legislation.gov.uk/ukpga/2013/26/section/17",
+      "note": "Sets out the extent of the Act and identifies the England and Wales framework."
+    },
+    {
+      "title": "Defamation and Malicious Publication (Scotland) Act 2021",
+      "url": "https://www.legislation.gov.uk/asp/2021/10",
+      "note": "Sets out the Scottish statutory framework."
+    },
+    {
+      "title": "Defamation Act (Northern Ireland) 2022",
+      "url": "https://www.legislation.gov.uk/nia/2022/30/introduction?timeline=false",
+      "note": "Identifies Northern Ireland’s separate legislation."
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "For a possible Google policy issue, send the public review link and identify the sentence you want checked. ReviewResolve can assess the review against Maps policy and set out any proposed reporting work before you approve it. Direct questions about legal remedies to a qualified solicitor."
+  },
+  "related": [
+    "/blog/clone-firm-google-reviews/",
+    "/google-review-removal-cost/",
+    "/guides/google-review-removal-appeal/",
+    "/blog/remove-one-sentence-google-review/",
+    "/blog/google-review-removal-quote/"
+  ]
+}

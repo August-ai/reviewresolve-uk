@@ -159,24 +159,28 @@ const post = (fields, type = 'application/x-www-form-urlencoded;charset=UTF-8') 
   JSON.parse(context.doPost({ postData: { length: 600, type }, parameter: fields }));
 
 assert.deepEqual(JSON.parse(context.doGet()), { result: 'error', code: 'post_required' });
+const health = () => JSON.parse(context.doGet({ parameter: { health: '1' } }));
+assert.deepEqual(health(), { result: 'success', version: '2026-11-29-form-v2', ready: false });
 assert.deepEqual(post(payload), { result: 'error', code: 'unavailable' });
 context.setupReviewResolve();
 context.setupReviewResolve();
 assert.equal(properties.get('REVIEWRESOLVE_SPREADSHEET_ID'), 'mock-spreadsheet');
 assert.deepEqual(rows[0], headers);
 assert.equal(rows.length, 1);
+assert.deepEqual(health(), { result: 'success', version: '2026-11-29-form-v2', ready: true });
 assert.equal(sheetTimeZone, 'America/Toronto');
 assert.equal(JSON.parse(readFileSync(path.join(__dirname, 'appsscript.json'), 'utf8')).timeZone, sheetTimeZone);
 const torontoTime = new Intl.DateTimeFormat('en-GB', { timeZone: sheetTimeZone, timeStyle: 'medium', hourCycle: 'h23' });
 assert.equal(torontoTime.format(new Date('2026-01-15T12:00:00Z')), '07:00:00');
 assert.equal(torontoTime.format(new Date('2026-07-15T12:00:00Z')), '08:00:00');
 
-for (const invalid of [
-  { request_id: 'not-a-uuid' }, { full_name: ' ' }, { business_name: ' ' },
-  { email_address: 'not-an-address' }, { review_count: '51' }, { review_count: '1.5' },
-  { review_count: '0' }, { website: 'spam' }, { reason: 'a'.repeat(5001) },
-  { review_url: 'a'.repeat(2001) }, { review_url: 'First line\nSecond line' }, { concern_category: 'Unknown category' }
-]) assert.deepEqual(post({ ...payload, ...invalid }), { result: 'error', code: 'invalid_input' });
+for (const [field, value] of [
+  ['full_name', ' '], ['business_name', ' '], ['email_address', 'not-an-address'],
+  ['review_count', '51'], ['review_count', '1.5'], ['review_count', '0']
+]) assert.deepEqual(post({ ...payload, [field]: value }), { result: 'error', code: 'invalid_input', field });
+for (const invalid of [{ request_id: 'not-a-uuid' }, { website: 'spam' }, { assessment_website: 'spam' }]) {
+  assert.deepEqual(post({ ...payload, ...invalid }), { result: 'error', code: 'invalid_input' });
+}
 assert.deepEqual(post(payload, 'application/json'), { result: 'error', code: 'invalid_input' });
 assert.equal(rows.length, 1);
 
@@ -225,6 +229,31 @@ rows[0][0] = 'Different schema';
 assert.throws(() => context.setupReviewResolve(), /header/i);
 assert.equal(rows[0][0], 'Different schema');
 assert.deepEqual(post(other), { result: 'error', code: 'unavailable' });
+assert.equal(health().ready, false);
+rows[0][0] = headers[0];
+
+const minimum = {
+  request_id: '1e286afe-8ec3-44a4-9228-149fefd145d1',
+  full_name: '  Jo Example ',
+  business_name: ' A & B Café ',
+  email_address: ' jo+reviews@example.invalid '
+};
+assert.deepEqual(post(minimum), { result: 'success', reference: minimum.request_id });
+assert.deepEqual(rows.at(-1).slice(1), ['Google review removal · 1 review', 'Jo Example', 'A & B Café', 'jo+reviews@example.invalid', '', '', '']);
+const optional = {
+  ...minimum,
+  request_id: '1e286afe-8ec3-44a4-9228-149fefd145d2',
+  review_count: ' ',
+  review_url: 'Brighton\tBN1\nA & B Café',
+  review_links: 'Example review 1\r\nExample review 2',
+  reason: 'a'.repeat(4999) + '🙂',
+  concern_category: 'Unrecognised category from an old client'
+};
+assert.deepEqual(post(optional), { result: 'success', reference: optional.request_id });
+assert.equal(rows.at(-1)[1], 'Google review removal · 1 review');
+assert.equal(rows.at(-1)[5], 'Brighton BN1 A & B Café');
+assert.equal(rows.at(-1)[6], 'Example review 1\nExample review 2');
+assert.equal(rows.at(-1)[7], 'a'.repeat(4999));
 console.log('Passed: setup, lead validation, fixed sheet, literal text, duplicate retries, rate limits and write failures.');
 
 async function checkFormRetry() {
@@ -234,7 +263,8 @@ async function checkFormRetry() {
   const selector = id => elements.get(id);
   const elements = new Map([
     '#assessment-form', '#form-message', '#submit-request', '#request-result',
-    '#preview-notice', '#result-title', '#result-copy', '#download-request', '#edit-request'
+    '#preview-notice', '#result-title', '#result-copy', '#download-request', '#edit-request', '#delivery-help',
+    '#download-failed-request'
   ].map(id => [id, { addEventListener() {}, hidden: false, textContent: '' }]));
   const form = selector('#assessment-form');
   const result = selector('#request-result');
@@ -246,20 +276,24 @@ async function checkFormRetry() {
   const formFields = { ...payload, email_address: 'retry@example.invalid' };
   delete formFields.request_id;
   const requests = [];
+  let saveCount = 0;
   vm.runInNewContext(readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8'), {
     document: { querySelector: selector, querySelectorAll: () => [], addEventListener() {} },
     window: { REVIEWRESOLVE_CONFIG: { enquiryEndpoint: 'https://script.google.com/macros/s/mock-deployment/exec' } },
     FormData: class { constructor() { return new Map(Object.entries(formFields)); } },
-    crypto: webcrypto, URLSearchParams, AbortController, setTimeout, clearTimeout,
+    crypto: webcrypto, URL, Blob, URLSearchParams, AbortController, setTimeout, clearTimeout,
     async fetch(url, options) {
       assert.equal(url, 'https://script.google.com/macros/s/mock-deployment/exec');
       assert.equal(options.method, 'POST');
       assert.equal(options.credentials, 'omit');
       const parameters = Object.fromEntries(options.body);
-      requests.push(parameters.request_id);
+      requests.push(parameters);
+      if (parameters.review_url && !/^https?:\/\/\S+$/i.test(parameters.review_url)) {
+        return { ok: true, json: async () => ({ result: 'error', code: 'invalid_input' }) };
+      }
       const response = post(parameters);
       assert.equal(response.result, 'success');
-      if (requests.length === 1) throw new TypeError('Simulated lost connection after save');
+      if (++saveCount === 1) throw new TypeError('Simulated lost connection after save');
       return { ok: true, json: async () => response };
     }
   });
@@ -267,18 +301,29 @@ async function checkFormRetry() {
   await submit(event);
   assert.equal(rows.length, startingRows + 1);
   assert.match(selector('#form-message').textContent, /try again/);
+  assert.equal(selector('#delivery-help').hidden, false);
+  const errorCopy = await (await fetch(selector('#download-failed-request').href)).text();
+  assert.ok(errorCopy.includes(payload.review_url), 'The fallback copy keeps the original business details');
+  assert.ok(errorCopy.includes(payload.reason), 'The fallback copy keeps the original context');
+  assert.match(errorCopy, /could not confirm receipt/);
   assert.equal(form.hidden, false);
   assert.equal(result.hidden, true);
   await submit(event);
-  assert.equal(requests.length, 2);
-  assert.equal(requests[0], requests[1]);
+  assert.equal(requests.length, 3);
+  assert.equal(requests[0].review_url, payload.review_url);
+  assert.equal(requests[1].review_url, '');
+  assert.equal(requests[1].request_id, requests[0].request_id);
+  assert.deepEqual(requests[2], requests[1]);
   assert.equal(rows.length, startingRows + 1);
-  assert.equal(rows[startingRows][7], [payload.reason, 'Review concern: ' + payload.concern_category, 'Phone: ' + payload.phone_number].join('\n'));
+  assert.equal(rows[startingRows][7], [
+    payload.reason, 'Review concern: ' + payload.concern_category,
+    'Phone: ' + payload.phone_number, 'Business details: ' + payload.review_url
+  ].join('\n'));
   assert.equal(form.hidden, true);
   assert.equal(result.hidden, false);
   assert.equal(result.focused, true);
   assert.match(selector('#result-title').textContent, /has been received/);
-  console.log('Passed: form submission, lost-response recovery and one saved row after retry.');
+  console.log('Passed: legacy plain-text rejection, lost-response recovery and one saved row after retry.');
 }
 
 checkFormRetry().catch(error => {

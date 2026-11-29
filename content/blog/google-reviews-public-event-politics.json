@@ -4,7 +4,8 @@
   "slug": "google-reviews-public-event-politics",
   "brief": 48,
   "title": "Political Google reviews appeared after a public event. Which posts can you report?",
-  "description": "Decide which reviews describe a visit and which raise an off-topic concern after a public event. Use a seven-post fictional example, chart and CSV.",
+  "searchTitle": "Reporting off-topic political Google reviews after an event",
+  "description": "Seven fictional Google reviews show how to distinguish feedback about a public event from off-topic political posts. Compare each example before you report.",
   "category": "Policy and evidence",
   "audience": "UK venues and shops receiving reviews after a public event",
   "lead": "Read what each review says about the place. A post about access, queues or treatment at the venue can describe a genuine experience even when it mentions politics. Where a review consists of general political or social commentary with no clear link to an experience at the listing, consider Google’s off-topic policy.",
@@ -105,6 +106,7 @@
     "text": "Share specific review links if available, the venue listing, and the passages you believe are detached from a location experience. Keep unrelated attendee and staff information out of the enquiry."
   },
   "related": [
+    "/google-review-removal-checker/",
     "/blog/vet-practice-viral-google-reviews/",
     "/blog/one-star-google-rating-no-text/",
     "/guides/fake-google-reviews/"

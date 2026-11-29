@@ -12,6 +12,8 @@ The fourth collection implements briefs **19, 20, 27–30, 33, 35, 36 and 40**. 
 
 The fifth collection implements briefs **37–39 and 43–49**. It completes all 50 articles across four subject groups. Use UK search and qualified enquiry data to decide which articles to update after publication.
 
+The [next 20 commissioning briefs](#next-20-commissioning-briefs) cover new buying questions, sector-specific incidents and five proposed 2027 guides.
+
 ## How to use the 50 titles
 
 The suggested commissioning order reflects how close the reader appears to a buying decision. Start by validating the first ten ideas against UK search terms and recurring questions from qualified enquiries. Pick the strongest two briefs with evidence. Hold the rest until they earn their place. A free assessment leads to written approval before paid work. The fee is £29 upfront per approved review plus £99 per successful removal, with applicable tax and the total confirmed before approval.
@@ -92,6 +94,166 @@ The destination in each row is the next useful step for that reader. **Fees** me
 | 48 | A Public Event Triggered Google Reviews About Our Business’s Politics. Which Posts Can We Report? | Venue or retailer facing off-topic commentary | Sort commentary about the event from reviews describing direct service. Next step **Assessment** for clearly identified reviews. |
 | 49 | A Google Reviewer Changed Their Display Name After We Reported Them. Can We Still Identify the Review? | Owner preparing follow-up evidence | A reference sheet using the review link, reported date and status while avoiding unsupported identity claims. Next step **Appeal**. |
 | 50 | We Have a Screenshot of a Google Review but No Link. Is It Enough to Request an Assessment? | Owner ready to enquire with incomplete information | Explain how a business name, location and short description can help locate the review. Include a separate path if the review disappeared. Next step **Assessment**. |
+
+## Next 20 commissioning briefs
+
+Prepared 29 November 2026. All 20 briefs, numbered 51–70, are implemented in the site source. The guides planned for 2027 use evergreen titles and record the November 2026 source check. Briefs 66–70 each include a chart, a description of how the example was constructed and downloadable data. Search volume and paid conversions for these topics are unmeasured.
+
+**Next editorial review.** Recheck briefs 51, 53, 58, 61 and 62 when preparing the first 2027 editions. Compare UK Search Console queries and attributable qualified enquiries to decide which published guides warrant further examples or updates.
+
+**Writing the 2027 editions.** Five briefs carry the year because a platform control, reporting route or publisher obligation needs a current check. Publish or refresh those editions in 2027 after reopening the named sources and checking their UK applicability. For each, record the check date, the official wording or control examined and the practical consequence. Where the procedure is unchanged, say when it was checked. Attribute a change to 2027 only when the source gives an effective date in 2027. Use the actual publication date and add a later update date when the article receives a substantive revision. Keep the year out of its URL so future editions can update the same page.
+
+**Reader destinations.** Use the [free assessment](https://reviewresolve.co.uk/#assessment) for an identifiable Google review, the [eligibility checker](https://reviewresolve.co.uk/google-review-removal-checker/) for an uncertain concern, and the [fees page](https://reviewresolve.co.uk/google-review-removal-cost/) for a buying decision. Link people facing a profile restriction, suspected fraud or a legal issue directly to the appropriate official route. Check current written terms before quoting ReviewResolve’s prices.
+
+### 51. A Google Review Removal Company Wants Owner Access. A UK Buyer’s Guide for 2027
+
+A business owner has been offered guaranteed deletion and asked to transfer primary ownership of the listing. Build a one-page check the buyer can use during the sales call. Who is making the promise? What task requires access? Which controls would the supplier gain? Who decides whether the review comes down? Recheck Google’s current role permissions and third-party complaint route. The existing written-quote article covers fees and scope.
+
+**Lead image and next step.** Put a fictional access invitation beside the disputed review, with the requested role highlighted. Link to ReviewResolve’s service scope and free assessment so the buyer can evaluate the review before granting access. [Google’s third-party guidance][rr70-third-party] · [Business Profile roles][rr70-roles]
+
+### 52. Can Google Remove One Sentence From an Otherwise Genuine Review?
+
+A genuine customer describes a late appointment, then includes another person’s private details. Annotate a fictional review sentence by sentence. Explain what the business can flag, what the author can edit and what outcome Google controls. Give the owner a two-sentence report that identifies the location of the disclosure without repeating it. This answers a scope question that spans several sectors.
+
+**Lead image and next step.** Show a review with one passage visibly redacted. Link to a free assessment when the owner can identify a specific passage. [Google’s review reporting instructions][rr70-report] · [Google Maps author editing controls][rr70-author]
+
+### 53. Google Has Put a Fake-Review Warning on Our Listing. What Can We Appeal in 2027?
+
+A UK operations director sees a warning on the profile and is considering paying to challenge a negative review. Put the public warning, Google’s notice to the business and the individual review side by side. Explain what each concerns, who can act and which decision each route addresses. Recheck the current restrictions, appeal form and UK context. Attribute any earlier CMA action to its original date.
+
+**Lead image and next step.** Annotate a fictional warning above the star rating. Lead with Google’s free restriction appeal. Link to the assessment only for a separately identifiable review. [Business Profile restrictions][rr70-restrictions] · [CMA case record on online reviews][rr70-cma-case]
+
+### 54. Someone Is Posting Google Reviews in Our Consultant’s Name. What Can Our Clinic Report?
+
+A private clinic recognises a consultant’s professional name and portrait on an account posting reviews. Build a two-row evidence card for the public contributor profile and each relevant review. Show how to point to an authorised public staff page, acknowledge uncertainty about identity and avoid circulating patient or personnel records. Contrast this with the existing guide about a reviewer simply changing a display name.
+
+**Lead image and next step.** Use a fictional profile and staff-page illustration with the public references marked. Link to Google’s profile report first and offer an assessment for a disputed review on the clinic’s own listing. [Report inappropriate user profiles][rr70-profile] · [Google Maps content policy][rr70-policy]
+
+### 55. Will Deleting Our Google Business Profile Get Rid of Bad Reviews?
+
+An owner is about to remove an active listing from their account. Walk through what happens to access, owner-created content and customer contributions. Give separate answers for an operating shop, a genuinely closed business and a duplicate listing. The reader should be able to make the decision without pressing a destructive button. Link the existing merger article for the duplicate case.
+
+**Lead image and next step.** Put the account-removal control beside a public review that the owner did not write. Direct an operating business with one disputed review to the eligibility checker. [Google’s explanation of removing a profile from an account][rr70-remove-profile] · [Google’s representation guidelines][rr70-representation]
+
+### 56. A Google Review Calls Our Business a Fraud. Do We Need a Removal Service or a Solicitor?
+
+A director has a public accusation and wants to know whom to contact first. Work through three short passages from fictional reviews. Distinguish an unhappy customer’s opinion, a specific checkable allegation and a possible platform-policy issue. Give the director a handover sheet with the exact wording, URL, relevant dates and the outcome sought. Verify jurisdiction before discussing legal options and leave individual legal conclusions to a qualified solicitor.
+
+**Lead image and next step.** Mark the factual claim in a review card and show the separate destinations for a policy report and a legal request. Offer the free assessment for policy concerns. [Google’s legal removal routes][rr70-legal] · [Google’s policy reporting route][rr70-report]
+
+### 57. Someone Is Offering Cash for One-Star Reviews of Our Business. How Do We Document It?
+
+A regional manager has seen a public recruitment post offering payment to people who leave low ratings. Build a timeline connecting the public offer to the correct listing, review links, dates and any matching instructions. Include an ambiguous review that cannot confidently be linked. The existing extortion article handles a demand for money from the business. This one concerns an offer to third parties.
+
+**Lead image and next step.** Put a fictional recruitment post alongside three review cards, including the ambiguous one. Show Google’s reporting route and offer an assessment of the documented reviews. [Google Maps fake-engagement policy][rr70-policy] · [CMA guidance for businesses and agencies][rr70-cma-agencies]
+
+### 58. Can AI Detection Prove a Google Review Is Fake? A 2027 Evidence Guide for UK Businesses
+
+A practice manager is ready to pay because a detector labelled a review AI-written. Compare two fictional reviews with equally polished wording. Give one an independently checkable service mismatch and give the other an ordinary customer interaction. Show what a manager can establish in each case. Recheck Google’s treatment of human- and AI-generated content in 2027. A detector score on its own cannot establish whether someone visited.
+
+**Lead image and next step.** Show the two review cards with their corroborating facts. Link to the checker, then to assessment where the evidence supports a specific concern. [Google’s policy coverage for AI-generated content][rr70-ai] · [Google Maps genuine-experience rules][rr70-policy]
+
+### 59. Google Maps Says “Report Cancelled”. Should We Report the Review Again?
+
+A manager finds a cancellation in Maps contribution history. Show the decision for three observable situations. The review has changed, the place has changed, or the content is gone. Identify which screen produced the message and check the current item before recommending another report. The existing appeals guide already owns declined and pending reports in the business reporting tool.
+
+**Lead image and next step.** Pair a fictional cancellation notice with a dated record of the current review. Send the reader to the official status guidance and offer assessment only for content still visible. [Google Maps report history][rr70-history] · [Business reporting and appeal statuses][rr70-report]
+
+### 60. We’ve Been Invoiced for a Successful Review Removal. What Can We Verify?
+
+A finance manager has approved work on several reviews and received an invoice for two removals. Provide a reconciliation sheet with the approved review reference, dated observation, available decision record and invoice line. Work a three-review example with one clear match, one review still visible and one uncertain outcome. Explain why a change in the aggregate star score alone cannot identify which review disappeared. Use the actual written agreement for payment terms.
+
+**Lead image and next step.** Match a fictional invoice to three review records. Link to ReviewResolve’s fee examples and terms for buyers comparing providers. [How Google calculates review scores][rr70-scores] · [ReviewResolve service terms](https://reviewresolve.co.uk/terms.html)
+
+### 61. A Damaging Phrase Appears Under Our Business Name on Google Maps. A 2027 Guide to Review Summaries
+
+A hotel or restaurant manager cannot find the phrase as a standalone review. Trace an example through a customer snippet, a Place Topic and an editorial summary. Show how to identify the item, when Google accepts a summary report and when to go back to a source review. Recheck the UK Maps interface, device, examples and accepted grounds in 2027. The existing hotel guide handles reviews published by booking sites.
+
+**Lead image and next step.** Annotate the phrase exactly where it appears in an illustrated listing. Send the reader to Google’s summary process first. Offer assessment for a traceable Google review that raises its own policy concern. [Google Maps business summaries and reporting criteria][rr70-summaries]
+
+### 62. Our Website Still Displays a Disputed Google Review. A UK Publisher’s Guide for 2027
+
+A retail group republishes Google reviews on its own branch pages. Trace a single review and its contribution to the displayed score from Maps through the widget to the public webpage. Give the marketing lead a checklist for the source URL, feed refresh, cached text, displayed aggregate and the person able to correct each copy. Recheck the CMA’s publisher guidance and the example widget’s documented behaviour in 2027.
+
+**Lead image and next step.** Show the same fictional review on Maps and in a shop’s widget with different retrieval dates. Route website corrections to the publisher or widget provider and a disputed live Maps review to assessment. [CMA guidance for publishers of consumer reviews][rr70-cma-publishers] · [Google’s reporting instructions][rr70-report]
+
+### 63. A Google Review Links Patients to a Fake Payment Page. What Should Our Clinic Report First?
+
+A practice manager discovers that a review invites patients to pay a deposit through an unfamiliar website. Give the manager two parallel reporting tasks for the suspected scam website and the review on Maps. Show how to record the public review reference and verify the practice’s real payment channel without visiting the suspicious page or collecting patient payment details. Keep the example URL fictional and inactive.
+
+**Lead image and next step.** Mark the link in a fictional review beside the clinic’s genuine booking information. Put the official reports first and offer help preparing the Maps review report. [NCSC scam website reporting][rr70-ncsc] · [Google Maps content policy][rr70-policy]
+
+### 64. A Google Review Says Our Restaurant Failed Its Hygiene Inspection. Which Record Should We Check?
+
+A restaurateur in England sees a review quoting an old rating as though it were current. Compare the visit date, inspection date, publication date and exact premises on the official record. Include an example where the older rating was accurate at the time. Give separate routes for correcting a published hygiene rating and explaining a checkable mismatch in a Google review. Scope the worked example to England and identify the relevant scheme before adapting it elsewhere.
+
+**Lead image and next step.** Place a dated fictional review next to two inspection records for the premises. Link to the official rating lookup, then offer assessment of the specific Maps passage where appropriate. [Official food hygiene rating lookup][rr70-food] · [How businesses challenge a hygiene rating][rr70-food-correction]
+
+### 65. A Clone Firm Took Deposits in Our Name. What Can We Do About Its Google Reviews?
+
+An FCA-authorised firm receives reviews from people who lost money to an impersonator. Use a worked example to compare the domains, published contact details and relevant FCA warning. A copied firm reference number can appear on a scam site. Explain how to acknowledge a real victim’s experience while documenting which firm the reviewer contacted.
+
+**Lead image and next step.** Put the review beside an illustrated firm record with the contact channels highlighted. Give the FCA route prominence. Offer an assessment of the misattributed review on the genuine firm’s Google listing. [FCA guidance on clone firms][rr70-fca] · [How to check an authorised firm][rr70-fca-check]
+
+### 66. A Guest’s Photo in a Google Review Looks Like Another Hotel. How Can We Check Its Origin?
+
+A hotel manager recognises a distinctive room layout in a damaging photo. Show how to compare a dated public brochure, room features, the media item and the accompanying review. Include a common stock-image match that leaves the original location uncertain. Give separate decisions for the photo and the written account. A manager can still investigate the guest’s complaint while checking where the image came from.
+
+**Lead image and next step.** Annotate the same distinctive fixture in two fictional room images. Link to Google’s photo-reporting route and offer assessment for disputed review text. [Report Business Profile photos or videos][rr70-photo] · [Report an individual Google review][rr70-report]
+
+### 67. Six Wedding Guests Left One-Star Reviews After the Same Reception. Which Can the Venue Challenge?
+
+A venue manager wants all six removed because one family made the booking. Compare a guest who attended, a guest who dealt directly with venue staff and an online supporter who explicitly says they stayed home. Build a six-row first-hand-experience worksheet. Shared dates and a single paying customer do not settle which accounts belong on Maps. The existing wedding article covers a supplier’s commercial dispute.
+
+**Lead image and next step.** Show three representative reviews with the first-hand details marked. Send the manager to the checker for individual reviews and offer assessment where a specific concern remains. [Google Maps genuine-experience and fake-engagement rules][rr70-policy]
+
+### 68. A Google Review Reveals Our Home Address Even Though Our Business Profile Hides It. What Now?
+
+A mobile electrician or locksmith runs the business from home. Identify the separate places an address could appear, including a customer review, an attached photo and the owner-controlled address field. Give the tradesperson a redacted evidence log and the reporting or settings route for each location. Recheck the current Google policy on personal information and service-area addresses. Avoid reproducing a real residential address.
+
+**Lead image and next step.** Pair a service-area map with a redacted review card. Offer assessment for the disclosure in the review and direct profile-setting changes to Google. [Google’s business representation rules][rr70-representation] · [Google Maps personal-information policy][rr70-policy]
+
+### 69. A Deposit Adjudicator Agreed With Our Letting Agency. Will Google Remove the Tenant’s Review?
+
+An agent in England has a deposit decision and a review criticising how a tenancy ended. Separate the narrow issue decided by the scheme from the tenant’s account of communication, timing or service. Give a worked example where an award resolves a deduction but leaves the customer’s complaint untouched. Show how to describe the discrepancy without forwarding confidential case papers.
+
+**Lead image and next step.** Match one fictional adjudication finding to the exact sentence it addresses. Use the eligibility checker, with assessment for a separate policy concern. [Government guidance on deposit disputes][rr70-deposits] · [Google’s criteria for removing reviews][rr70-report]
+
+### 70. Our Google Ad Shows Fewer Stars Than Our Shop on Maps. Which Reviews Can We Challenge?
+
+An omnichannel retailer wants to hire someone to fix the stars beside a paid search ad. Compare an ad’s shop rating, the retail location’s Maps rating and a review written about the shop itself. Show how to trace the country, domain, branch and source before commissioning work. Include an example where correcting a Maps review would leave the ad’s source untouched.
+
+**Lead image and next step.** Put a fictional text ad and Maps listing side by side, with the rating source marked on each. Direct shop-rating questions to Google Ads or its named review source. Offer assessment for identifiable reviews on the UK branch listing. [Google Ads shop ratings][rr70-shop] · [How Google Maps review scores work][rr70-scores]
+
+### Handover for the writer
+
+Use the corresponding number as the new article’s `brief` field. Check the live archive again before drafting. Give each piece a short search title, a description specific to the incident and the lead illustration described above. Use fictional examples labelled as such or documented cases with permission. Link to the closest existing guide for the general procedure. Add the article to its reader task in `content/guide-directory.json` when publishing. The [measurement guide](MEASUREMENT.md) explains how to compare attributable UK enquiries and first payments once data is available.
+
+[rr70-third-party]: https://support.google.com/business/answer/7163406?hl=en-GB
+[rr70-roles]: https://support.google.com/business/answer/3403100?hl=en-GB
+[rr70-report]: https://support.google.com/business/answer/4596773?hl=en-GB
+[rr70-author]: https://support.google.com/maps/answer/6230175?hl=en-GB
+[rr70-restrictions]: https://support.google.com/business/answer/14114287?hl=en-GB
+[rr70-cma-case]: https://www.gov.uk/cma-cases/online-reviews
+[rr70-profile]: https://support.google.com/contributionpolicy/answer/9968060?hl=en-GB
+[rr70-policy]: https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB
+[rr70-remove-profile]: https://support.google.com/business/answer/4669092?hl=en-GB
+[rr70-representation]: https://support.google.com/business/answer/3038177?hl=en-GB
+[rr70-legal]: https://support.google.com/legal/troubleshooter/1114905?hl=en-GB
+[rr70-cma-agencies]: https://www.gov.uk/government/publications/reviews-and-social-media-endorsements-guidance-for-businesses-and-brands/reviews-guidance-for-businesses-and-agencies
+[rr70-ai]: https://support.google.com/contributionpolicy/answer/7400113?hl=en-GB
+[rr70-history]: https://support.google.com/contributionpolicy/answer/7445749?hl=en-GB
+[rr70-scores]: https://support.google.com/business/answer/4801187?hl=en-GB
+[rr70-summaries]: https://support.google.com/business/answer/6088158?hl=en-GB
+[rr70-cma-publishers]: https://www.gov.uk/government/publications/fake-reviews/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law
+[rr70-ncsc]: https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-website
+[rr70-food]: https://www.gov.uk/food-hygiene-ratings/find-a-food-hygiene-rating
+[rr70-food-correction]: https://www.gov.uk/government/publications/report-a-food-problem/report-a-problem-with-a-food-hygiene-rating-as-a-business
+[rr70-fca]: https://www.fca.org.uk/consumers/clone-firms-individuals
+[rr70-fca-check]: https://www.fca.org.uk/consumers/how-check-firm-individual-authorised
+[rr70-photo]: https://support.google.com/business/answer/6130451?hl=en-GB
+[rr70-deposits]: https://www.gov.uk/tenancy-deposit-protection/disputes-and-problems
+[rr70-shop]: https://support.google.com/google-ads/answer/2375474/about-seller-ratings-ads-extensions?hl=en-GB
 
 ## Which titles deserve their own URL?
 

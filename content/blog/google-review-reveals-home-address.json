@@ -1,0 +1,167 @@
+{
+  "slug": "google-review-reveals-home-address",
+  "brief": 68,
+  "published": "2026-11-29",
+  "category": "Policy and evidence",
+  "title": "A Google Review Reveals Our Home Address Even Though Our Business Profile Hides It. What Now?",
+  "searchTitle": "Report a Google review that exposes your home address",
+  "description": "A Google review exposes your home address. Locate the disclosure, report the review or photo and check your Business Profile’s service-area settings.",
+  "audience": "UK mobile tradespeople and owners of home-based service businesses",
+  "lead": "If the address appears in a customer review, report that review. If it is visible in a customer photo, flag the photo itself. Check your Business Profile’s address setting separately. Hiding the business address changes what the listing displays, while customer contributions have their own reporting routes.",
+  "visual": {
+    "title": "An address in a Google review",
+    "subtitle": "Find the exact item and report it privately.",
+    "alt": "An illustrative service-area listing, a Google review with the private address redacted and a separate customer photo with its identifying details obscured."
+  },
+  "sections": [
+    {
+      "title": "Identify where the address appears",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the exact business listing and find the review or photo. Record whether the address appears in the review text, a customer image, your own reply or the main address field. The report or edit applies to that item. A street address in a review can remain visible even when the main listing displays only the area you serve."
+        },
+        {
+          "type": "p",
+          "text": "Google’s Maps policy restricts personal information shared without consent when publishing it could put the identifiable person at risk of harm. It also restricts harassment through doxxing and specific threats. A residential address linked to the proprietor of a mobile business raises a different question from an address advertised for a staffed shop. Explain what makes the disclosed information private and why it could put someone at risk."
+        },
+        {
+          "type": "p",
+          "text": "If someone is in immediate danger or a crime is in progress, call 999. GOV.UK lists 101 and online routes for non-emergency police reports. A Maps report addresses what is published on the platform."
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s personal information and harassment rules",
+          "href": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Use the report or setting that controls that item",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Customer review text. In your Business Profile, open Read reviews and use the report control next to the exact review. Keep its link and check the status in Google’s Reviews Management Tool.",
+            "Customer photo. Open the precise image and report it through Google’s photo route. If the text also contains the address, record and report that separately.",
+            "Your reply. Edit or delete your own reply if it contains or confirms the location. Check the original review separately afterwards.",
+            "Public address field. If customers do not come to your home for service, Google’s service-area guidance says to hide the address. In Business Profile, use Edit profile, Location and the edit control for the business location. Turn off Show business address to customers and save. Then verify what the public profile shows."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "See Google’s service-area business address settings",
+          "href": "https://support.google.com/business/answer/2853879?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Report a specific customer photo or video",
+          "href": "https://support.google.com/business/answer/6130451?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Report a review through Google Business Profile",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Keep a redacted log and an exact link",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Case note for a fictional mobile locksmith",
+          "text": "Item [Review A] · Direct public link [store privately] · Seen [UK date and time] · Disclosure [private address in the last line] · Screenshot [restricted original, redacted working copy] · Action [review reported] · Status [check the Reviews Management Tool]."
+        },
+        {
+          "type": "p",
+          "text": "Record how the text or photo links the residence to a person. For a shared handover, describe the position of the disclosure and cover identifying details in the screenshot. If you need to keep an original, restrict access and share only what the official route requests. Keep the private address out of public replies and email subjects."
+        },
+        {
+          "type": "example",
+          "title": "Sample wording for the report or an eligible appeal",
+          "text": "The last line of the linked review publishes my private home address and associates it with me as the proprietor. I did not consent to publication. The address is not a customer-facing location. Please assess that disclosure under the Maps personal information policy."
+        },
+        {
+          "type": "p",
+          "text": "Only include claims you can verify. The first reporting screen may offer a list of reasons without requesting a written statement. Choose the best supported reason and keep your note for a stage that accepts evidence. Record any threats separately so you can explain the nature of the risk without spelling out the address."
+        }
+      ]
+    },
+    {
+      "title": "Check the public view after any change",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use the same public links to verify what still appears. Keep dated status notes for the review and image separately. If Google declines the review report, the Reviews Management Tool shows whether an appeal is available. If you have corrected your own listing or reply, check those changes from the public profile as well."
+        },
+        {
+          "type": "p",
+          "text": "In the worked log below, a single home address leads to three customer content reports and one edit to the business’s own reply. Two checks show that the profile itself displays the service area as intended. Counting the items makes it easier to see which action is still open."
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "A redacted evidence log for a fictional mobile locksmith",
+    "method": "The six rows represent fictional observations across one listing. Assign each row a first action based on where you see the information. Use Report review for customer text that identifies the address, Report photo for a customer image containing it, Edit own reply for text the business posted, and Check the profile for the address field and service-area display. Count the rows by First action to reproduce the chart. The counts apply to the items in this fictional log.",
+    "unit": "Fictional public observations by first action",
+    "series": [
+      { "label": "Report review", "value": 2 },
+      { "label": "Report photo", "value": 1 },
+      { "label": "Edit own reply", "value": 1 },
+      { "label": "Check the profile", "value": 2 }
+    ],
+    "headers": ["Item", "Public surface", "Redacted observation", "First action", "How to verify follow-up"],
+    "rows": [
+      ["A", "First customer review", "Last line gives the proprietor’s private address.", "Report review", "Check the report tied to the exact review link."],
+      ["B", "Second customer review", "A different post repeats the address with a reference to the proprietor.", "Report review", "Track the second link separately."],
+      ["C", "Customer photo", "The image contains readable details that identify the residence.", "Report photo", "Verify whether the exact photo remains visible."],
+      ["D", "Business reply under A", "An existing reply confirms the address is the owner’s home.", "Edit own reply", "Verify the revised public reply or its removal."],
+      ["E", "Public address field", "The public profile omits the street address.", "Check the profile", "Record that the business-address visibility setting is off."],
+      ["F", "Service-area display", "The public profile lists the places the locksmith serves.", "Check the profile", "Verify the area names are accurate."]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Maps content policy on personal information and harassment",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Explains what Google considers when assessing publication of personal information and harassment."
+    },
+    {
+      "title": "Google Business Profile Help on managing your business address",
+      "url": "https://support.google.com/business/answer/2853879?hl=en-GB",
+      "note": "Shows where eligible service-area businesses adjust the public address setting."
+    },
+    {
+      "title": "Google Business Profile Help on reporting customer photos and videos",
+      "url": "https://support.google.com/business/answer/6130451?hl=en-GB",
+      "note": "Explains how to flag the precise media item through Search or Maps."
+    },
+    {
+      "title": "Google Business Profile Help on reporting and appealing reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains review reporting, where to check status and which cases can be appealed."
+    },
+    {
+      "title": "Google Business Profile Help on editing or deleting an owner reply",
+      "url": "https://support.google.com/business/answer/3474050?hl=en-GB",
+      "note": "Helps the profile manager correct their own reply separately from the review."
+    },
+    {
+      "title": "GOV.UK guidance on contacting the police",
+      "url": "https://www.gov.uk/contact-police",
+      "note": "Identifies the numbers for UK emergency and non-emergency calls."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment of the review",
+    "href": "/#assessment",
+    "text": "For a review on your UK business listing, share the direct review link and tell us where the private information appears. Keep the home address and unredacted images out of the form. Use Google’s profile settings for the address field and its own photo report for a customer image."
+  },
+  "related": [
+    "/blog/google-review-staff-private-phone/",
+    "/blog/remove-one-sentence-google-review/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

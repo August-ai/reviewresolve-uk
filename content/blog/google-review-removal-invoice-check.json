@@ -1,0 +1,152 @@
+{
+  "slug": "google-review-removal-invoice-check",
+  "brief": 60,
+  "published": "2026-11-29",
+  "title": "We’ve Been Invoiced for a Successful Google Review Removal. What Can We Verify?",
+  "searchTitle": "How to Verify a Google Review Removal Invoice",
+  "description": "Check a Google review removal invoice against the reviews you approved, the evidence for each result and the agreed fee. Includes a worked UK invoice and CSV.",
+  "category": "Hiring and pricing",
+  "audience": "UK business owners and finance managers checking a success fee",
+  "lead": "Ask the provider to match each success fee to the exact Google review you approved and explain how it verified the outcome. Start with the written terms, the original review link and the dated result available for that item. The review-level record lets you check which charge the evidence supports.",
+  "visual": {
+    "title": "Match the invoice to the reviews",
+    "subtitle": "Check the approved link, outcome and fee for each line.",
+    "alt": "An illustrative invoice has two £99 success fees alongside three review records: a matched Google decision, a review still visible and an unconfirmed outcome."
+  },
+  "sections": [
+    {
+      "title": "Start with what you approved",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the written scope or approval email before you look at the invoice. Find the branch, the list of accepted reviews, the upfront fee and the exact wording that triggers a success fee. Check when the agreement says the payment is due. If you commissioned preparation and reporting for three reviews, the preparation fee and any later success fees may appear on different invoices."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Identify each review with its direct Maps link and the branch listing. If the original link is missing, ask for the original capture, the review’s opening words and when it was recorded.",
+            "Match the invoice line to one approved review. Check the price in the written quote, including any applicable tax, and use the invoice reference to tell the provider which charge you mean.",
+            "Record the result and its date. When there is a review-level case record, check that it refers to that specific review and location. Use Google’s Reviews Management Tool for prior reports visible to the account that manages the affected Business Profile."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If your team or a previous supplier had already flagged the same review, include the earlier submission in the timeline. Ask the current provider what it did and which record connects that work to the outcome. Google makes the removal decision even when someone else prepares the report."
+        }
+      ]
+    },
+    {
+      "title": "What the review record can actually show",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "How to interpret the evidence attached to a success fee",
+          "headers": ["Evidence you have", "What to check next"],
+          "rows": [
+            ["A Google decision confirming removal and identifying the review", "Match the reference and branch to the scope. Check whether the dated reporting record is for the work you commissioned and apply the agreed fee terms."],
+            ["A pending report or an appeal marked Escalated", "Look for a final decision linked to that item. Google uses the escalated label in its review workflow, and the label alone does not establish a successful result."],
+            ["The original review link no longer opens the post", "Check the branch listing and saved reference. The author can delete their own review and Google lists several reasons for reviews to be missing or delayed. Ask what evidence the provider has for the cause."],
+            ["The same review still appears on the correct listing", "Record the link and date. Ask the provider to check whether the charge refers to an earlier version, a different review or a separate result."],
+            ["A higher average rating or a smaller review count", "Check the specific review. A one-star review can disappear while another one-star review arrives, leaving the count and average unchanged. Ratings can also move when a customer edits their score."]
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s review report and appeal statuses",
+          "href": "/guides/google-review-removal-appeal/"
+        },
+        {
+          "type": "p",
+          "text": "Google says that it emails the outcome of an assessed appeal. Ask for the relevant decision or status and the review reference where it is available. A confirmation that someone submitted a form shows a report was made. A dated check showing the review is absent documents what you saw. A result that identifies the same review gives you stronger evidence of what Google decided."
+        }
+      ]
+    },
+    {
+      "title": "A worked invoice for a UK retailer",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · three reviews approved, two success fees billed",
+          "text": "A retailer approved three reviews across two locations at £29 each for preparation, with £99 for each review Google removes under the agreed scope. It has already paid £87 for preparation. The next invoice claims two removals, A and C, totalling £198 before any applicable tax. The manager can match review A to a Google removal decision on the handled case. Review B is still visible and carries no success charge. Review C cannot be located, but the invoice has no case result or other explanation that connects the disappearance to the agreed work."
+        },
+        {
+          "type": "p",
+          "text": "The records support £99 of the £198 success invoice. Including the £87 already paid for preparation, the supported total is £186. The second £99 requires clarification. If the supplier provides evidence that C meets the agreed fee condition, the combined total becomes £285. Use the downloadable example below to see how the manager recorded each result."
+        }
+      ]
+    },
+    {
+      "title": "Ask for the missing evidence in one email",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Copyable message for the provider",
+          "text": "Could you match the two success-fee lines on invoice [reference] to the original review links and the branch locations in our approved scope? We can match the charge for review A. For review C, we can’t locate the post today. Please share the dated result or other evidence available for that review, explain what it shows and identify the agreed fee condition you applied."
+        },
+        {
+          "type": "p",
+          "text": "Keep the response, invoice and approved scope together, and check the due date while you clarify the charge. For the next job, ask how the provider identifies reviews on invoices, what it records when a review simply disappears and who can check the result from the business’s own Google account."
+        },
+        {
+          "type": "link",
+          "label": "See ReviewResolve’s terms for preparation and success fees",
+          "href": "/terms.html"
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "Download the sample invoice reconciliation",
+    "method": "The table uses fictional review and invoice records with ReviewResolve’s published £29 preparation fee and £99 success fee. It groups the two billed success fees by whether the example evidence supports the agreed outcome. All amounts are before any applicable tax.",
+    "unit": "Success fees on the fictional invoice, GBP",
+    "series": [
+      { "label": "Matched to a decision", "value": 99 },
+      { "label": "Needs clarification", "value": 99 }
+    ],
+    "tableCaption": "Fictional review records on the invoice check date of 12 November 2026",
+    "headers": ["Approved review and branch", "Dated public check", "Report or decision record", "Success-fee line", "Reconciliation"],
+    "rows": [
+      ["A · Bristol store", "12 Nov · original review absent from the listing", "10 Nov · Google’s decision confirms removal and matches the reported review", "A · £99", "Matched"],
+      ["B · Bristol store", "12 Nov · original review still visible", "9 Nov · report reviewed and Google found no policy violation", "None · £0", "Preparation only"],
+      ["C · Bath store", "12 Nov · could not locate original review from saved link or listing", "12 Nov · invoice contains no result for C", "C · £99", "Ask for evidence for this review"]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Business Profile Help · report and appeal individual reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains report statuses, appeal results and Google’s automated spam detection."
+    },
+    {
+      "title": "Google Business Profile Help · how review scores are calculated",
+      "url": "https://support.google.com/business/answer/4801187?hl=en-GB",
+      "note": "Defines the displayed score as the average of published Google ratings for the place."
+    },
+    {
+      "title": "Google Business Profile Help · missing or delayed reviews",
+      "url": "https://support.google.com/business/answer/10313341?hl=en-GB",
+      "note": "Describes several reasons reviews can be absent or delayed, including a recent profile merge."
+    },
+    {
+      "title": "Google Maps Help · editing or deleting your own reviews",
+      "url": "https://support.google.com/maps/answer/6230175?hl=en-GB",
+      "note": "Shows how a review author can edit the rating or delete the review themselves."
+    },
+    {
+      "title": "ReviewResolve service terms and fees",
+      "url": "/terms.html",
+      "note": "Sets out the preparation fee, per-review success fee and written approval process."
+    }
+  ],
+  "next": {
+    "label": "Compare fees for one or several Google reviews",
+    "href": "/google-review-removal-cost/",
+    "text": "If you’re commissioning help with a UK listing, compare what you would pay when some, all or none of the approved reviews come down. You can then request a free assessment for the specific reviews you want checked."
+  },
+  "related": [
+    "/blog/google-review-still-in-website-widget/",
+    "/blog/google-review-removal-quote/",
+    "/blog/google-review-disappeared-came-back/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

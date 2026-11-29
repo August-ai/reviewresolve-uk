@@ -2,6 +2,7 @@
   "slug": "vet-practice-viral-google-reviews",
   "published": "2026-11-19",
   "title": "A viral post is sending one-star reviews to our vet practice. What should we record?",
+  "searchTitle": "A wave of one-star Google reviews at your vet practice",
   "description": "Build a timeline for a sudden burst of Google reviews at a UK vet practice. Separate first-hand feedback, explicit non-client posts and uncertain ratings.",
   "category": "Clinics and practices",
   "audience": "Veterinary practice directors and managers",
@@ -162,6 +163,7 @@
     "text": "Send the practice’s public listing, links to the reviews of concern and a brief summary of the public sequence. Keep client and animal treatment information within the practice."
   },
   "related": [
+    "/google-review-removal-checker/",
     "/blog/one-star-google-rating-no-text/",
     "/blog/google-review-extortion-evidence/",
     "/guides/fake-google-reviews/"

@@ -1,0 +1,127 @@
+{
+  "slug": "google-maps-review-summary-wrong-business",
+  "brief": 61,
+  "published": "2026-11-29",
+  "category": "Policy and evidence",
+  "title": "An Inaccurate Review Summary Appears on Google Maps. How Do We Report It?",
+  "searchTitle": "How to report an incorrect Google Maps review summary",
+  "description": "See when to report a Google Maps summary, when to flag a review and what to save if a snippet describes the wrong business or an unavailable service.",
+  "audience": "UK business owners and branch managers checking an inaccurate phrase on Google Maps",
+  "lead": "Find the phrase on the correct Google Maps listing and check where it comes from. Google accepts summary reports for keywords or review snippets attached to an unrelated place, and for editorial summaries that describe services the business does not offer. If the phrase comes from an identifiable customer review, assess that review separately against Google’s content policy.",
+  "visual": {
+    "title": "Find where the phrase came from",
+    "subtitle": "The same phrase can appear in different parts of a Maps listing.",
+    "alt": "A fictional Leeds hotel listing highlights the phrase 24-hour room service and shows how to distinguish an editorial summary from an individual review."
+  },
+  "sections": [
+    {
+      "title": "Identify what Google is showing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the public Maps listing and save its name, address and link. Find the phrase and note whether it appears beside the business name, among review themes or inside a reviewer’s card. Record which device and language you used. Google says snippets can vary across devices, platforms, languages and locations."
+        },
+        {
+          "type": "table",
+          "caption": "Where the wording appears and who can act on it",
+          "headers": ["Where you see the wording", "What to check", "First action"],
+          "rows": [
+            ["Your business description", "Compare it with the description in your Business Profile editor.", "Edit the description in the profile if the business supplied it."],
+            ["Editorial summary on the listing", "Check whether it describes a service you do not offer.", "Use Google’s summary report if the description meets its criteria."],
+            ["Review snippet or Place Topic", "Where a phrase or topic can be selected, open it and see whether related reviews appear. Compare the references with your branch.", "Report an unrelated-place snippet as a summary issue. Flag any source review that independently raises a policy issue."],
+            ["Summary labelled as AI-generated", "Check the source or feedback controls on the summary. Google describes these as summaries drawn from reviews, which can cover multiple posts.", "Report the issue using the summary’s own control where available. Assess a traceable individual review through the separate review tool."],
+            ["Named travel site or review provider", "Open the named provider’s original rating or review and verify the property.", "Start with the provider’s correction or reporting route for its own content."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A Place Topic is a theme based on reviews. A review snippet can quote wording from a reviewer. Google also describes AI summaries that combine recent feedback. If you cannot match a summary to a specific review, keep the listing and the exact displayed wording as the evidence for the summary itself."
+        }
+      ]
+    },
+    {
+      "title": "Two routes for a fictional Leeds hotel",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "The editorial summary says the hotel offers 24-hour room service",
+          "text": "The listing’s short editorial description promises 24-hour room service. The hotel's current guest services page shows the restaurant hours and confirms that it offers no room service. The manager saves the listing, a dated screenshot of the phrase and the guest services link. Google’s summary report is the route for an editorial summary describing a service the hotel does not offer."
+        },
+        {
+          "type": "example",
+          "title": "The same words appear inside a customer’s review",
+          "text": "A reviewer says they waited two hours for 24-hour room service and names another hotel’s street. The manager saves the direct review link, checks both addresses and looks for anything that could explain the mix-up. If the evidence supports a wrong-property report, the manager flags the individual review. If a snippet from an unrelated property is separately shown on the Leeds listing, the manager records that display as a separate summary issue."
+        },
+        {
+          "type": "p",
+          "text": "The manager also finds a review about a late dinner in the hotel’s restaurant. The restaurant exists and the review describes a plausible visit. They pass that complaint to the duty manager. The phrase being unflattering gives no independent reason to report the review."
+        }
+      ]
+    },
+    {
+      "title": "Send enough detail for Google to find the phrase",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Find the summary in the Google Maps app. Open the menu beside it and use Report summary when that option is available. Choose the reason that matches what you observed and submit. Keep a record of the listing link, where the phrase appeared, its wording and the date you saw it."
+        },
+        {
+          "type": "example",
+          "title": "A short note to keep with your report",
+          "text": "The editorial summary for [public Maps listing] says this hotel provides 24-hour room service. The hotel does not offer that service. Our current guest services page is [public link]. I saw the phrase in the listing overview in the Maps app on [date]."
+        },
+        {
+          "type": "p",
+          "text": "If you cannot find a report control, check Google’s current help and try to identify the component again from its wording and any source label. If the concern is a separate review, use the help for individual reports. Google decides whether to correct a summary or remove a review, and a decision about one item does not establish what will happen to the other."
+        },
+        {
+          "type": "link",
+          "label": "Follow Google’s business summary reporting instructions",
+          "href": "https://support.google.com/business/answer/6088158?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "What to verify before following these steps in 2027",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The linked Google guidance was checked on 29 November 2026. Before filing in 2027, reopen the summary instructions and recheck the accepted reasons, the menu shown in the current UK Maps app and the source attribution. Add a fresh screenshot to your record if the phrase or display has changed. Use the review’s own link if the current issue is an individual review."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile Help on business summaries",
+      "url": "https://support.google.com/business/answer/6088158?hl=en-GB",
+      "note": "Distinguishes descriptions, editorial summaries, Place Topics and review snippets, and sets out summary reporting criteria."
+    },
+    {
+      "title": "Google’s explanation of local listing information and AI summaries",
+      "url": "https://support.google.com/local-listings/answer/9851099?hl=en-GB",
+      "note": "Explains where local listing information comes from and how Google describes AI-generated review summaries."
+    },
+    {
+      "title": "Google’s guidance on reviews attributed to another website",
+      "url": "https://support.google.com/business/answer/10286840?hl=en-GB",
+      "note": "Explains attribution and reporting paths for third-party reviews, including those visible on hotel listings."
+    },
+    {
+      "title": "Google’s rules and instructions for individual review reports",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Sets out the pathway for reviews posted to a Business Profile."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment of a source review",
+    "href": "/#assessment",
+    "text": "If you found a review on your UK listing that may breach Google’s rules, share its public link and the words you want us to assess. For an inaccurate summary, start with Google’s summary reporting steps above."
+  },
+  "related": [
+    "/blog/hotel-google-review-photo-wrong-property/",
+    "/blog/hotel-third-party-google-review/",
+    "/guides/fake-google-reviews/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

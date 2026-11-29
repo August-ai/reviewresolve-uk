@@ -1,0 +1,154 @@
+{
+  "slug": "delete-google-business-profile-remove-reviews",
+  "published": "2026-11-29",
+  "brief": 55,
+  "title": "Will Deleting Our Google Business Profile Get Rid of Bad Reviews?",
+  "searchTitle": "Does Deleting a Google Business Profile Remove Reviews?",
+  "description": "Removing a Google Business Profile from your account leaves customer reviews in place. See which route to use for bad reviews, duplicates and real closures.",
+  "category": "Policy and evidence",
+  "audience": "UK business owners considering deleting or replacing an active listing",
+  "lead": "Removing a Google Business Profile from your Google Account leaves customer reviews in place. The business can still appear on Search and Maps, while the removal permanently deletes owner and manager content such as replies and posts. If your shop is still open and one review is the problem, keep the profile and assess that review separately.",
+  "visual": {
+    "title": "The review can stay visible",
+    "subtitle": "What account removal does to a listing, a reply and a review.",
+    "alt": "A Business Profile removal card shows the potential loss of owner access and replies beside a one-star customer review that can remain visible on Maps."
+  },
+  "sections": [
+    {
+      "title": "Check what the remove button applies to",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google has separate actions for an account, a place on Maps and an individual customer review. In Business Profile settings, the option that removes profile content and managers affects every owner and manager. Google says customer contributions remain. You would need to verify the profile again to manage it, and the removed owner and manager content cannot be recovered."
+        },
+        {
+          "type": "table",
+          "caption": "What happens when the primary owner removes profile content and managers",
+          "headers": ["What you want to check", "What Google says happens"],
+          "rows": [
+            ["Customer reviews and other user contributions", "These remain."],
+            ["Posts, photos, videos and review replies by owners and managers", "Google permanently removes this content."],
+            ["The business’s public appearance on Search and Maps", "It can still appear. Removing it from your account does not guarantee that the public place disappears."],
+            ["Access to manage the profile", "The removal affects all owners and managers. You would need to verify the profile again to manage it."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If you only need to stop managing the profile personally, use Google’s access controls. Google says removing your own access leaves the profile’s content intact. A primary owner who wants to step away should first transfer primary ownership to the appropriate person."
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s explanation of what account removal changes",
+          "href": "https://support.google.com/business/answer/4669092?hl=en"
+        }
+      ]
+    },
+    {
+      "title": "Choose the route that matches the business",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "What to do before changing or replacing a listing",
+          "headers": ["What is happening?", "First action", "What to check"],
+          "rows": [
+            ["You still run the shop and a review seems to break Google’s rules", "Keep the profile and check the review.", "Save the exact Maps listing, review link and concerning passage or behaviour. Google's review process looks at the individual review."],
+            ["The same business moved", "Update the address on the existing profile.", "Confirm that the Maps link is for the continuing business. Google's duplicate-profile guidance says to update the existing profile when a business moves."],
+            ["The premises really closed for good", "Update the public status to Permanently closed.", "Google says a closed profile can still appear to people searching for it. Treat the closure label as customer information."],
+            ["There are two profiles for the same shop", "Identify the genuine managed profile and follow Google’s duplicate procedure.", "Save both links before doing anything. Google says an approved merge combines reviews and can lose replies. If you created a duplicate by mistake, check you have selected the duplicate and retain the verified profile."],
+            ["The public place never existed or is ineligible", "Use Google’s public Maps removal request.", "Identify the specific listing and the reason it is inaccurate or ineligible. Google reviews the request."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Setting up another listing to leave the existing reviews behind creates a different problem. Google generally allows one profile per business. If the only reason for the replacement listing is a disputed review, check that review against the policy and use the existing verified profile to report it."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s procedures for duplicate profiles and moves",
+          "href": "https://support.google.com/business/answer/12756178?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "How an independent shop could handle a wrong-location review",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example from a York bike shop",
+          "text": "A shop owner wants to delete the listing after a one-star review names a different street and says a workshop refused to repair a hired bike. The shop has live opening hours and published replies that still help customers. The owner saves the two public listings, the review link and the sentence naming the other premises. They check whether their own team could have handled the booking before deciding whether to report a location mismatch."
+        },
+        {
+          "type": "p",
+          "text": "If the address and service details support the mismatch, the owner can report that review using Google’s free process. A separate one-star comment about an actual repair at the York shop is a customer service issue unless there is an independent policy concern. Both reviews can have the same rating and call for very different actions."
+        },
+        {
+          "type": "example",
+          "title": "A one-line record to adapt",
+          "text": "Review link ___ · Listing reviewed ___ · Other location named ___ · Public information showing the difference ___ · Existing report status ___"
+        }
+      ]
+    },
+    {
+      "title": "If you removed access and the reviews are still there",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the existing public listing and check its name and address. Use Google’s claim or ownership process to regain access. If another party still controls the profile, request ownership of the existing listing. If Google prompts you to re-verify, use the methods offered for that profile. Start by getting back into the correct listing, then deal with the specific disputed review."
+        },
+        {
+          "type": "link",
+          "label": "Follow Google’s Business Profile ownership instructions",
+          "href": "https://support.google.com/business/answer/4566671?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Check which reviews Google accepts for reporting",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile Help · removing a profile from your account",
+      "url": "https://support.google.com/business/answer/4669092?hl=en",
+      "note": "Explains the different outcomes for customer contributions, owner and manager content and access."
+    },
+    {
+      "title": "Google Business Profile Help · requesting public removal from Search and Maps",
+      "url": "https://support.google.com/business/answer/16043467?hl=en-GB",
+      "note": "Explains the route for a place that never existed or is ineligible."
+    },
+    {
+      "title": "Google Business Profile Help · marking a business as closed",
+      "url": "https://support.google.com/business/answer/15300196?hl=en-GB",
+      "note": "Explains why a place marked permanently closed may still appear on Search and Maps."
+    },
+    {
+      "title": "Google Business Profile Help · duplicate profiles, merges and moves",
+      "url": "https://support.google.com/business/answer/12756178?hl=en-GB",
+      "note": "Distinguishes a duplicate you made from two public profiles that may need merging."
+    },
+    {
+      "title": "Google Business Profile Help · requesting ownership",
+      "url": "https://support.google.com/business/answer/4566671?hl=en-GB",
+      "note": "Gives the process to follow when someone else controls the profile."
+    },
+    {
+      "title": "Google Business Profile Help · report inappropriate reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Google considers individual reviews against its policies."
+    }
+  ],
+  "next": {
+    "label": "Check if a review may qualify for removal",
+    "href": "/google-review-removal-checker/",
+    "text": "If your UK listing is accurate and a specific review is the problem, use the checker to identify the possible policy issue and see what to save. You can request a free assessment of the individual review once you have its public link or know which listing it is on."
+  },
+  "related": [
+    "/blog/google-review-removal-agency-owner-access/",
+    "/blog/google-business-profile-merge-unfamiliar-reviews/",
+    "/blog/google-reviews-after-business-takeover/",
+    "/guides/fake-google-reviews/"
+  ]
+}

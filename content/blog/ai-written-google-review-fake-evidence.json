@@ -1,0 +1,142 @@
+{
+  "slug": "ai-written-google-review-fake-evidence",
+  "published": "2026-11-29",
+  "brief": 58,
+  "category": "Policy and evidence",
+  "title": "Can an AI Detector Prove a Google Review Is Fake?",
+  "searchTitle": "Can an AI detector prove a Google review is fake?",
+  "description": "A detector flagged a Google review as AI-written. Compare two fictional reviews and see what evidence supports a fake-engagement report for a UK business.",
+  "audience": "UK business owners and practice managers assessing a disputed review",
+  "lead": "An AI detector cannot tell whether the person had the experience described in a Google review. Google applies its Maps policies to both human-written and AI-generated content. Before reporting or paying for help, isolate a claim about the branch, service or event and check it against available evidence.",
+  "visual": {
+    "title": "Check the claim behind the review",
+    "subtitle": "Two polished reviews. Two different sets of facts.",
+    "alt": "Two fictional Google reviews use similar polished language. One describes an MRI at a clinic offering only ultrasound and the other describes a plausible appointment delay."
+  },
+  "sections": [
+    {
+      "title": "Separate how the review was written from what happened",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A real visitor might use software to translate or polish a complaint. Someone who never used the business can write a false account unaided. A detector can at most give an indication about the wording. Even confirming that software helped write it would leave the question of the visit open. OpenAI’s provenance guidance gives short, edited and translated passages as examples where text detection can be unreliable. That guidance concerns its own technology and does not validate any commercial detector for Google reviews."
+        },
+        {
+          "type": "p",
+          "text": "For a Google report, look at the actual Maps rule. Google treats reviews that do not reflect a genuine experience, or do not accurately represent the location or product, as examples of fake engagement. A detector’s percentage or a list of phrases has a different purpose. A specific mismatch with dated business information can help explain why a particular review deserves examination."
+        },
+        {
+          "type": "link",
+          "label": "Check Google Maps’ policy for human-written and AI-generated content",
+          "href": "https://support.google.com/contributionpolicy/answer/7400113?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Compare two reviews with the same tone and different evidence",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Consider a fictional independent ultrasound clinic in Reading. Two one-star reviews use similarly formal language. A screening tool flags both. The manager compares the claims with the right location and public material available for the period. These scenarios illustrate a decision. They contain no detector test results."
+        },
+        {
+          "type": "table",
+          "caption": "Fictional comparison of what a practice manager can verify",
+          "headers": ["Google review", "Independent check", "Decision"],
+          "rows": [
+            ["A · ‘The MRI scan in your Reading clinic started forty minutes late. The delay was poorly communicated.’", "The dated branch page lists ultrasound only. The provider checks that it did not offer MRI at that site or arrange it there through another provider.", "Consider reporting a specific location or service mismatch. Send the public listing, dated service description and exact claim."],
+            ["B · ‘The ultrasound appointment started forty minutes late. The delay was poorly communicated.’", "The branch offers that appointment. The display name does not match a booking in a quick search, but someone else might have made the booking or attended with the patient.", "Follow the clinic’s complaints process. Keep the identity question open and look for separate evidence before reporting."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A branch’s current website alone may leave gaps about services offered in the past. Check the date the review claims, the listed location and any booking partner before drawing a conclusion. Conversely, a service that appears on the website does not establish that the reviewer used it. It only makes that part of the claim plausible."
+        }
+      ]
+    },
+    {
+      "title": "Prepare a report that stands without the detector",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Save the review’s public link, the intended branch and the date you saw it.",
+            "Identify the checkable claim in one sentence. Try a named service, place, transaction or event that you can independently confirm.",
+            "Add one source that fits the time and branch. Note any alternate explanation you checked and what remains unresolved.",
+            "Report only if you can point to a specific policy concern. Use the closest available reason in Google’s tool and keep the evidence for a stage where Google accepts supporting details."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A note a practice could adapt",
+          "text": "The review on [branch link] describes an MRI performed on site. The dated service page at [public link] shows that this branch offered ultrasound only in the period described. We have checked that we did not provide or arrange MRI at this location. Please assess whether the post accurately represents an experience at this branch."
+        },
+        {
+          "type": "p",
+          "text": "Use public service information wherever it answers the question. Keep appointment records and patient details with the practice. Avoid pasting identifiable or confidential material into an external detector or a public reply. The clinician or practice complaints lead can handle the underlying concern privately."
+        },
+        {
+          "type": "link",
+          "label": "Check the eligibility of a suspected fake Google review",
+          "href": "/google-review-removal-checker/"
+        }
+      ]
+    },
+    {
+      "title": "What to verify before relying on this guide in 2027",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The cited guidance was checked on 29 November 2026. Reopen Google’s Maps policy and confirm how it treats generated content and genuine experiences. Then check the current reporting instructions for the options on the affected Business Profile. If a vendor offers a new detector or provenance check, read which products and languages it covers, what text lengths it has tested and whether it can identify edits. Keep the source, version and check date with any technical claim."
+        },
+        {
+          "type": "p",
+          "text": "Before buying a service on the strength of a detector result, ask which individual review would be reported and what evidence could support it. A provider can still help organise and present a concrete case when the wording alone leaves the position uncertain."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps explanation of its policy coverage",
+      "url": "https://support.google.com/contributionpolicy/answer/7400113?hl=en-GB",
+      "note": "Says its policies apply to both human-generated and AI-generated Maps content, including reviews and ratings."
+    },
+    {
+      "title": "Google Maps genuine-experience and fake-engagement rules",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Explains what counts as fake engagement, including content that does not reflect an actual experience or accurately represent the location."
+    },
+    {
+      "title": "Google’s guide to reporting inappropriate Business Profile reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Gives reporting steps, report status guidance and the conditions for an eligible appeal."
+    },
+    {
+      "title": "OpenAI’s explanation of text provenance limits",
+      "url": "https://openai.com/index/eu-text-provenance/",
+      "note": "Describes limits for its own text watermarking approach, including short, edited and translated text."
+    },
+    {
+      "title": "Information Commissioner’s Office guidance on data minimisation",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+      "note": "Explains why organisations should use only the personal data they need for their purpose."
+    },
+    {
+      "title": "General Medical Council guidance on responding to public criticism",
+      "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---responding-to-criticism-in-the-media",
+      "note": "Covers the confidentiality responsibilities of medical professionals answering public criticism."
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "If you have found a specific mismatch or other policy issue, share the public review link and the fact you want checked. Leave patient details and booking records with the practice."
+  },
+  "related": [
+    "/blog/paid-one-star-google-reviews/",
+    "/blog/duplicate-google-reviews-two-accounts/",
+    "/blog/private-gp-google-review-reply/",
+    "/guides/fake-google-reviews/"
+  ]
+}

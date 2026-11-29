@@ -18,7 +18,9 @@ const coreLinks = {
   '/guides/': 'Google review help directory',
   '/guides/fake-google-reviews/': 'Assess a suspected fake review',
   '/guides/google-review-removal-appeal/': 'Check an appeal and prepare your evidence',
-  '/google-review-removal-cost/': 'Compare UK removal costs',
+  '/google-review-removal-checker/': 'Check if this Google review may qualify for removal',
+  '/google-review-removal-cost/': 'Compare UK Google review removal fees',
+  '/#how-it-works': 'What our UK Google review removal service covers',
   '/#assessment': 'Request a free assessment'
 };
 
@@ -72,9 +74,10 @@ const posts = fs.readdirSync(contentDir).filter(name => name.endsWith('.json')).
   for (const text of [post.title, post.description, post.audience, post.lead, post.visual.alt]) {
     assert.ok(typeof text === 'string' && text.trim(), post.slug + ' needs complete editorial metadata');
   }
+  if (post.searchTitle !== undefined) assert.ok(typeof post.searchTitle === 'string' && post.searchTitle.trim(), post.slug + ' has an empty search title');
   assert.ok(post.sections.length >= 2 && post.sources.length, post.slug + ' needs sections and sources');
   return post;
-}).sort((a, b) => b.published.localeCompare(a.published) || a.brief - b.brief);
+}).sort((a, b) => b.published.localeCompare(a.published) || b.brief - a.brief);
 assert.ok(posts.length, 'The blog needs at least one article.');
 
 const catalog = JSON.parse(fs.readFileSync(path.join(root, 'content', 'guide-directory.json'), 'utf8'));
@@ -108,7 +111,7 @@ function breadcrumbData(crumbs) {
   };
 }
 
-function layout({ title, description, href, image, crumbs, data, body, article = false }) {
+function layout({ title, description, href, image = '/assets/high-street.webp', imageAlt = 'Illustration of a British high street', crumbs, data, body, article = false }) {
   const canonical = origin + href;
   const directory = href === directoryPath;
   const schema = JSON.stringify({
@@ -119,8 +122,9 @@ function layout({ title, description, href, image, crumbs, data, body, article =
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>${escape(title)} | ReviewResolve</title>
+  <title>${escape(title)}${article ? '' : ' | ReviewResolve'}</title>
   <meta name="description" content="${escape(description)}">
+  <meta name="robots" content="max-image-preview:large">
   <link rel="canonical" href="${canonical}">
   <meta property="og:type" content="${article ? 'article' : 'website'}">
   <meta property="og:locale" content="en_GB">
@@ -129,6 +133,8 @@ function layout({ title, description, href, image, crumbs, data, body, article =
   <meta property="og:description" content="${escape(description)}">
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${origin + image}">
+  <meta property="og:image:alt" content="${escape(imageAlt)}">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="alternate" type="application/atom+xml" href="/blog/feed.xml" title="ReviewResolve blog">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
@@ -191,7 +197,9 @@ function renderStudy(post) {
   const { study } = post;
   if (!study) return '';
   assert.ok(study.series.length >= 2 && study.series.every(({ value }) => Number.isFinite(value) && value >= 0));
-  const max = Math.max(...study.series.map(({ value }) => value)) || 1;
+  const highest = Math.max(...study.series.map(({ value }) => value));
+  const max = study.scaleMax ?? (highest || 1);
+  assert.ok(Number.isFinite(max) && max > 0 && max >= highest, post.slug + ' has an invalid chart scale');
   const csvCell = value => '"' + String(value).replace(/"/g, '""') + '"';
   write(dataFor(post).slice(1), [study.headers, ...study.rows].map(row => row.map(csvCell).join(',')).join('\n'));
   return `<section id="study" class="blog-study">
@@ -248,7 +256,7 @@ for (const post of posts) {
       </div>
     </article>`;
   write(href.slice(1) + 'index.html', layout({
-    title: post.title, description: post.description, href, image: imageFor(post), crumbs, body, article: true,
+    title: post.searchTitle ?? post.title, description: post.description, href, image: imageFor(post), imageAlt: post.visual.alt, crumbs, body, article: true,
     data: {
       '@type': 'BlogPosting', '@id': origin + href + '#article', headline: post.title,
       description: post.description, image: origin + imageFor(post), inLanguage: 'en-GB',
@@ -259,7 +267,6 @@ for (const post of posts) {
   }));
 }
 
-const image = imageFor(posts[0]);
 const articleGroups = catalog.tasks.map(task => ({
   ...task,
   posts: posts.filter(post => catalog.articles[post.slug].task === task.id)
@@ -318,8 +325,8 @@ const directoryGroupsHtml = directoryGroups.map(group => `<section id="task-${gr
 </section>`).join('\n');
 const directoryCrumbs = [['/', 'Home'], [directoryPath, 'Review help directory']];
 write('guides/index.html', layout({
-  title: 'Google Review Help Directory for UK Businesses', href: directoryPath, image: '/assets/high-street.webp', crumbs: directoryCrumbs,
-  description: 'Find UK guides and official Google tools for disputed reviews. Search by issue, reporting stage or business type, and find the next step for your case.',
+  title: 'Google Review Removal Help Directory for UK Businesses', href: directoryPath, crumbs: directoryCrumbs,
+  description: 'Find the right route for a disputed Google review on a UK business listing. Browse free removal tools, reporting and appeal guides, or compare professional fees.',
   data: {
     '@type': 'CollectionPage', '@id': origin + directoryPath + '#directory', url: origin + directoryPath,
     name: 'Google review help directory', inLanguage: 'en-GB', publisher: poster, isPartOf: { '@id': origin + '/#website' },
@@ -329,7 +336,7 @@ write('guides/index.html', layout({
   },
   body: `    <header class="directory-heading" id="find-guides"><div class="container">
       ${breadcrumbs(directoryCrumbs)}
-      <h1>Google review help directory</h1>
+      <h1>Google review removal help directory</h1>
       <p>Find the next step for a Google review on your UK business listing. Browse ReviewResolve’s independent guides or go directly to <a href="#google-tools">Google’s official tools</a>.</p>
       <form class="directory-filter" id="directory-filter-form" data-guide-filter aria-label="Find guides" action="/guides/" hidden>
         <div class="directory-input directory-query"><label for="guide-query">What happened?</label><input type="search" id="guide-query" name="q" placeholder="Try “Google rejected my report”" maxlength="160" autocomplete="off"></div>
@@ -393,7 +400,7 @@ const archiveSections = articleGroups.map(task => `<section class="blog-category
     <div><p class="blog-card-meta">${escape(post.audience)}</p>
     <h3>${link(urlFor(post), post.title)}</h3><p>${escape(post.description)}</p></div>
   </li>`).join('')}</ul></section>`).join('\n');
-const featured = [5, 29, 34].map(brief => posts.find(post => post.brief === brief)).filter(Boolean);
+const featured = posts.filter(post => post.study).slice(0, 3);
 const research = featured.map(post => `<article class="blog-card">
     <a href="${urlFor(post)}#study" class="blog-card-image" tabindex="-1" aria-hidden="true"><img src="${imageFor(post)}" width="1200" height="630" loading="lazy" alt=""></a>
     <div><h3>${link(urlFor(post) + '#study', post.study.title)}</h3></div>
@@ -436,10 +443,10 @@ const yearGroups = [...postsByYear].map(([year, articles]) => `<details class="b
       </details>`).join('\n      ');
 
 write('blog/index.html', layout({
-  title: 'Google Review Articles and Research for UK Businesses', href: '/blog/', image, crumbs: blogCrumbs,
-  description: 'Browse ReviewResolve articles by task, with worked cases and original datasets on Google review evidence, reporting, replies and appeals.',
-  data: { '@type': 'Blog', name: 'ReviewResolve blog', url: origin + '/blog/', publisher: poster, blogPost: posts.map(post => ({ '@id': origin + urlFor(post) + '#article' })) },
-  body: `    <div class="blog-index-head"><h1>Google review articles and research</h1>
+  title: 'Google Review Disputes and Removal Cases for UK Businesses', href: '/blog/', crumbs: blogCrumbs,
+  description: 'Explore UK business examples of disputed Google reviews, from a patient named in a dental review to a one-star rating with no text. See what evidence helps in each case.',
+  data: { '@type': 'Blog', name: 'ReviewResolve blog', url: origin + '/blog/', inLanguage: 'en-GB', isPartOf: { '@id': origin + '/#website' }, publisher: poster, blogPost: posts.map(post => ({ '@id': origin + urlFor(post) + '#article' })) },
+  body: `    <div class="blog-index-head"><h1>Google review disputes and removal cases</h1>
       <p>Explore ${posts.length} articles for UK businesses, with worked examples and sources for each case. Use the help directory to search by issue or business type.</p>
       <div class="blog-index-actions">
         <a class="button" href="/guides/#find-guides">Search the help directory</a>
@@ -447,7 +454,16 @@ write('blog/index.html', layout({
         <a class="blog-history-jump" href="#review-history">Review policy timeline <span aria-hidden="true">↓</span></a>
       </div>
       ${taskNav('Browse articles by task')}
-    </div>${recentSection}
+    </div>
+    <section class="blog-category-section" id="latest-articles" aria-labelledby="latest-articles-title">
+      <div class="blog-section-heading"><h2 id="latest-articles-title">Latest articles</h2></div>
+      <ul class="blog-archive-grid">
+        ${posts.slice(0, 5).map(post => `<li class="blog-card"><div>
+          <p class="blog-card-meta">${time(post.published)}</p>
+          <h3>${link(urlFor(post), post.searchTitle ?? post.title)}</h3><p>${escape(post.description)}</p>
+        </div></li>`).join('\n        ')}
+      </ul>
+    </section>${recentSection}
     <section class="blog-category-section blog-research" aria-labelledby="research">
       <div class="blog-section-heading"><h2 id="research">Studies and downloadable data</h2><p>Each model explains its assumptions and provides the data behind the chart.</p></div>
       <div class="blog-grid">${research}</div>
@@ -489,7 +505,7 @@ const contributorSection = contributorArticles.size ? `
         </div>`).join('')}
       </section>` : '';
 write('blog/editorial/index.html', layout({
-  title: 'About the ReviewResolve Editorial Team', href: editorial, image,
+  title: 'About Our Editorial Team', href: editorial,
   description: 'Who writes the ReviewResolve blog and how we verify sources, date updates and label our worked studies.',
   crumbs: [...blogCrumbs, [editorial, 'Editorial standards']],
   data: { '@type': 'AboutPage', url: origin + editorial, name: 'ReviewResolve editorial standards', publisher: poster },

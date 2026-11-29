@@ -1,0 +1,131 @@
+{
+  "slug": "paid-one-star-google-reviews",
+  "published": "2026-11-29",
+  "brief": 57,
+  "category": "Policy and evidence",
+  "title": "Someone Is Offering Cash for One-Star Google Reviews of Our Business. What Can We Report?",
+  "searchTitle": "How to report paid one-star Google reviews",
+  "description": "Found a public offer to pay for one-star Google reviews of your business? Use a worked incident log to link the offer to specific posts and report the matches.",
+  "audience": "UK business owners and regional managers facing paid review activity",
+  "lead": "Save the public cash offer, the exact Google listing it targets and the links to any reviews that match it. Google prohibits paid reviews and ratings. A public offer can give you a reason to investigate, while the evidence for each review determines what you can tell Google.",
+  "visual": {
+    "title": "Cash offered for one-star reviews",
+    "subtitle": "Match the offer to each review before you report.",
+    "alt": "A fictional public cash offer points to one workshop listing. Three one-star Google review cards show a public acknowledgement, a phrase match and timing alone."
+  },
+  "sections": [
+    {
+      "title": "Save the offer and identify the branch",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Record the offer’s public link, where you found it and the date and time you saw it. Capture the promise of payment, the target listing and enough surrounding text to show the context. Where the advert gives only a trading name, check whether its address, Maps link or stated service points to a particular branch. Keep any uncertainty in the incident log."
+        },
+        {
+          "type": "p",
+          "text": "Keep the full capture in a restricted case folder and share only relevant information with the people handling the report. You can document a public offer without taking part. Save the individual Google review links and the exact wording that connects each one to the offer. If Google displays a relative date, such as ‘a day ago’, keep that wording alongside the time you captured it."
+        },
+        {
+          "type": "link",
+          "label": "Read Google Maps’ rules on paid reviews and rating manipulation",
+          "href": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Work out what connects each review to the offer",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example from a workshop group",
+          "text": "On 12 November, a manager sees a public post offering cash for one-star ratings on the group’s North Bristol workshop. The post includes the North Bristol Maps link and suggests mentioning a ‘purple service envelope’. Three one-star reviews appear on that branch. The manager saves them individually and uses local time for each capture."
+        },
+        {
+          "type": "table",
+          "caption": "Fictional case log. Times record when the manager captured each item.",
+          "headers": ["Item and time", "What the manager can show", "Next step"],
+          "rows": [
+            ["Offer · 09:10", "The public post names the reward, links to North Bristol and names the unusual phrase.", "Save the post link and screenshot. Use this as the common reference for reviews with supporting evidence."],
+            ["Review A · 10:25", "A public reply in the offer thread links to Review A and says the person submitted it for the reward. The manager has no record of a payment.", "Report A. Point to the public link and describe what the person said. Leave actual payment and identity unconfirmed."],
+            ["Review B · 10:43", "B names the same workshop and uses ‘purple service envelope’. The branch uses plain email receipts. There is no public reply linking B to the offer.", "Check whether a booking partner or another branch might use the envelope. If the mismatch holds, report B and describe the phrase match as circumstantial evidence."],
+            ["Review C · 10:51", "C gives one star with no text. It appeared within the same period.", "Keep it in the incident log. Timing by itself gives you no individual connection to the offer."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Have the colleague who manages the branch check the log before you send it. For Review B, one unusually specific claim can make a report useful even where payment remains unverified. For Review C, an ordinary dissatisfied customer could have posted in the same window. If an offer targets more than one branch, keep separate listing and review links for each location."
+        }
+      ]
+    },
+    {
+      "title": "Report the matching reviews to Google",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sign in with the Google Account that manages the branch. Open the individual review in the Business Profile or Google’s Reviews Management Tool and choose the report reason that fits the evidence. A first report may only offer a list of reasons. Keep the incident note ready for an eligible appeal or another step where Google asks for evidence. Check the status of each review separately."
+        },
+        {
+          "type": "example",
+          "title": "Evidence note for a form that accepts supporting detail",
+          "text": "The public offer at [offer link], captured at [time and time zone], identifies [branch Maps link]. A reply to the offer links directly to [review link] and says the reviewer submitted it for the advertised reward. Please assess the linked review under the paid-engagement policy."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        },
+        {
+          "type": "p",
+          "text": "If someone also demands money or a favour from the business to take reviews down, save that message and use Google’s dedicated merchant extortion route. The Competition and Markets Authority’s guidance for UK businesses and agencies covers commissioning fake reviews. It can inform how you review supplier conduct. Google’s own policies and reporting process determine how it handles an individual Maps review."
+        },
+        {
+          "type": "link",
+          "label": "Record a payment demand and find Google’s extortion route",
+          "href": "/blog/google-review-extortion-evidence/"
+        }
+      ]
+    },
+    {
+      "title": "Decide which cases are ready for help",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A useful handover fits on one page. Give the affected branch, the public offer link, the individual review links, the link between each item and the offer, and any Google decisions. Begin with the strongest matches. If you are comparing a paid service quote, check which reviews the quote covers and what evidence the provider will prepare for each."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Covers paid ratings and reviews, fake engagement and patterns that can indicate rating manipulation."
+    },
+    {
+      "title": "Google’s reporting, status and review appeals guidance",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains how to report individual reviews and check their status or appeal options."
+    },
+    {
+      "title": "Google’s guidance on negative review extortion",
+      "url": "https://support.google.com/business/answer/16404809?hl=en-GB",
+      "note": "Covers demands made to a business in exchange for removing negative reviews."
+    },
+    {
+      "title": "Competition and Markets Authority guidance for businesses and agencies",
+      "url": "https://www.gov.uk/government/publications/reviews-and-social-media-endorsements-guidance-for-businesses-and-brands/reviews-guidance-for-businesses-and-agencies",
+      "note": "Explains the UK consumer protection issues that arise when businesses or suppliers commission fake reviews."
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "Send the UK listing, the public offer and the individual review links you can connect to it. We’ll assess the documented reviews and explain what work would be worth commissioning."
+  },
+  "related": [
+    "/blog/google-review-extortion-evidence/",
+    "/blog/duplicate-google-reviews-two-accounts/",
+    "/blog/ai-written-google-review-fake-evidence/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

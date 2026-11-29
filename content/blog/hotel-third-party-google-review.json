@@ -5,6 +5,7 @@
   "updateNote": "Added two ways to identify the review publisher and the evidence to save for a listing mismatch.",
   "brief": 21,
   "title": "A booking-site review appears on your hotel’s Google profile. Who can change it?",
+  "searchTitle": "How hotels can challenge third-party reviews on Google",
   "description": "See how a UK hotel can find the publisher of a review, challenge a wrong-property link and choose the reporting route for a review left on Google.",
   "category": "UK business sectors",
   "audience": "Hotel owners and revenue managers",
@@ -114,6 +115,7 @@
     "text": "Start with the publisher or Google’s property-association support. Use the directory to find the policy and assessment route for a separate review posted directly on Google."
   },
   "related": [
+    "/blog/google-maps-review-summary-wrong-business/",
     "/guides/fake-google-reviews/",
     "/guides/google-review-removal-appeal/",
     "/blog/google-review-disappeared-came-back/"

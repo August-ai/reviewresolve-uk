@@ -3,6 +3,7 @@
   "published": "2025-02-11",
   "updated": "2026-06-23",
   "title": "A Former Employee Reviewed Us as a Customer. What Evidence Can We Use?",
+  "searchTitle": "Can you remove a Google review by a former employee?",
   "description": "Build a factual case for a possible conflict of interest on a UK Google review. Check the reviewer’s connection and keep personnel records private.",
   "category": "Policy and evidence",
   "audience": "Employers and operations managers",
@@ -113,6 +114,7 @@
     "text": "Share the public Google review, the affected UK listing, the relevant wording and any public evidence for the connection. Note where you are uncertain and whether an appeal has already been filed."
   },
   "related": [
+    "/google-review-removal-checker/",
     "/guides/fake-google-reviews/",
     "/guides/google-review-removal-appeal/",
     "/blog/multi-location-google-review-removal/"
