@@ -16,7 +16,7 @@ Preview: http://127.0.0.1:4187/. Build output: `dist/`. You can also open `index
 
 ## Brand and service
 
-- Claret and ink on warm white, with locally served DM Sans and Lora type. The illustrative British shopfront is an AI-generated image. Responsive layouts, keyboard navigation and reduced-motion support.
+- Navy, cobalt and white with locally served DM Sans typography. The homepage shows UK service coverage, the fee schedule and Luke’s attributed testimonial. The illustrative British shopfront is an AI-generated image. Responsive layouts, keyboard navigation and reduced-motion support.
 - UK business locations only. £29 upfront per accepted review plus £99 per successful removal, as supplied by the owner. Any applicable tax is confirmed before payment; no VAT status is invented.
 - Pricing calculator supports 1–50 reviews and partial removal outcomes. Assessment quantity stays in sync.
 - Luke Hapher's existing ReviewRemoval quote and photo are reused with permission supplied by the owner. Attribution remains ReviewRemoval; it does not imply Luke is a UK customer of this new brand. No aggregate ratings, customer volumes, turnaround promises or success rates have been copied.
