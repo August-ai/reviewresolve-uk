@@ -1,0 +1,123 @@
+{
+  "slug": "dentist-left-practice-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A Dentist Has Left Your Practice. Which Google Profile Does the Patient’s Review Belong To?",
+  "description": "A dentist leaving can expose outdated profile details. Compare the practitioner and practice listings, check the date of the visit and identify what to report.",
+  "category": "Clinics and practices",
+  "audience": "Dental practice owners and practice managers",
+  "brief": 19,
+  "lead": "Start with the listing where the review actually appears and the visit it describes. A patient can name a dentist in a genuine review of a visit to the practice. A report is more useful when the review clearly describes a different provider or location, or contains a separate policy issue.",
+  "visual": {
+    "title": "Dentist or dental practice?",
+    "subtitle": "Match the review to the right profile and visit date.",
+    "alt": "Illustrated practice and dentist listings, with a review linked to the location of an earlier visit."
+  },
+  "sections": [
+    {
+      "title": "Check the profile and build a timeline",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the review in Google Maps or Search and copy its direct link if available. Record the profile title, address and public listing link. Then look for the named dentist’s own listing. Google allows a public-facing practitioner to have an individual profile when patients can contact them directly at the verified location during stated hours. At a practice with several public-facing practitioners, the organisation can have a separate location profile. For a sole practitioner working under a branded organisation, Google recommends a shared profile in that situation."
+        },
+        {
+          "type": "p",
+          "text": "A practitioner’s name in a review does not tell you where it belongs. Check the date of the experience if the review gives one. A review posted in November can describe a visit in September, before the dentist moved. Build a short timeline using public pages, such as a dated practice announcement or current location page. Record when each source was published and distinguish a documented start date from the date you first saw the page."
+        }
+      ]
+    },
+    {
+      "title": "Compare four situations before you act",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "First action by listing and visit",
+          "headers": [
+            "What you can establish",
+            "What to check next"
+          ],
+          "rows": [
+            [
+              "The review on the practice profile describes a visit there before the dentist left",
+              "Treat the departure as context. The visit remains an experience of the practice."
+            ],
+            [
+              "The review on the old practice’s profile describes care at the dentist’s next practice",
+              "Compare the locations and look for an unambiguous detail about where care happened."
+            ],
+            [
+              "The individual profile still points to the previous address",
+              "Ask the authorised profile manager to update it. Use Google’s suggestion route if you do not manage the profile."
+            ],
+            [
+              "The named dentist or branch is ambiguous",
+              "Record what is unclear. A name and posting date alone may not locate the visit."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fictional handover in York",
+          "text": "A dental practice and one of its dentists had separate profiles. After the dentist moved, a review appeared on the practice profile in November. It described a September visit and both the reception and care at the York site. The manager records the September date as stated and leaves the review in place. They resolve the stale address on the dentist’s profile separately. If the review instead names a different address for the visit, the manager records that passage and compares the two public listings before considering a report."
+        }
+      ]
+    },
+    {
+      "title": "Give the report one clear job",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use Google’s profile edit instructions to correct wrong listing details. Google has separate guidance on moving reviews between profiles, with specific conditions. Avoid making a replacement profile or assuming that an individual review can be transferred because a practitioner left."
+        },
+        {
+          "type": "p",
+          "text": "For a specific policy concern, make the report about the review. Record the profile it is on, the detail pointing to another location and a public source that supports the mismatch. Check the status if a colleague already reported it. The General Dental Council requires registrants to protect patients’ information. Keep appointment screenshots and clinical records in the practice’s approved systems and avoid confirming attendance in a public reply."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Business Profile editing guidance",
+          "href": "https://support.google.com/business/answer/3039617?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s review reporting and appeals guide",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google’s Business Profile rules for individual practitioners",
+      "url": "https://support.google.com/business/answer/3038177?hl=en-GB"
+    },
+    {
+      "title": "Google’s guide to correcting profile details",
+      "url": "https://support.google.com/business/answer/3039617?hl=en-GB"
+    },
+    {
+      "title": "Google’s guide to moving reviews across profiles",
+      "url": "https://support.google.com/business/answer/3098204?hl=en-GB"
+    },
+    {
+      "title": "Google Maps content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Use the genuine experience and specific location sections for a possible mismatch."
+    },
+    {
+      "title": "General Dental Council standards on protecting patients’ information",
+      "url": "https://standards.gdc-uk.org/pages/principle4/principle4"
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "Share the affected public review and listing links, the location detail you dispute and any Google report status. Keep a patient’s identity and appointment records out of the initial enquiry."
+  },
+  "related": [
+    "/blog/physiotherapy-review-wrong-clinic/",
+    "/blog/google-reviews-after-business-takeover/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

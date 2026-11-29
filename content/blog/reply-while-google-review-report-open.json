@@ -1,0 +1,127 @@
+{
+  "slug": "reply-while-google-review-report-open",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "Should you reply publicly while a Google review report is open?",
+  "description": "Decide whether a public reply helps while Google reviews a report. Includes a response decision table and a private case-log checklist.",
+  "category": "Policy and evidence",
+  "audience": "UK business managers weighing a public reply",
+  "brief": 39,
+  "lead": "A public reply and a review report serve different purposes. If a reply gives the customer a useful next step, keep it short and avoid repeating disputed or private details. Check the report in Google’s tool and keep the outcome in your case record.",
+  "visual": {
+    "title": "Reply while Google checks?",
+    "subtitle": "Keep the public reply and the report record separate.",
+    "alt": "A review marked decision pending above two cards showing a brief public contact invitation and a separate internal case log."
+  },
+  "sections": [
+    {
+      "title": "Decide what a public reply would do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Read the review alongside the reason you reported it. There may be a genuine service complaint within a post that also raises a policy concern. A public acknowledgement can help if readers would benefit from knowing where to ask about the issue. A reply that names individuals, disputes their account in detail or repeats sensitive information can create a second public problem."
+        },
+        {
+          "type": "table",
+          "caption": "Choose the action based on what the review contains",
+          "headers": [
+            "What readers can see",
+            "Possible public response",
+            "Private case action"
+          ],
+          "rows": [
+            [
+              "A genuine service issue with a separate policy concern.",
+              "Acknowledge the concern generally and offer your usual private contact route.",
+              "Keep the specific evidence about the reported passage in the case file."
+            ],
+            [
+              "A possible wrong-branch review.",
+              "Invite the person to contact the business so you can identify the branch and check the issue.",
+              "Check whether another location or a central service handled it."
+            ],
+            [
+              "Private contact details, threats or a suspected direct payment demand.",
+              "Hold the reply if it would repeat or draw attention to harmful material.",
+              "Use the appropriate Google reporting route and record the evidence securely."
+            ],
+            [
+              "A disputed review with nothing useful to add publicly.",
+              "Wait and keep any customer conversation in the usual private channel.",
+              "Track the report and decide again if the text or outcome changes."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Google describes replies and reporting as separate actions. The published reporting guidance does not describe a reply as a step that decides removal. Check the outcome in Reviews Management Tool. A visible reply and a visible review can coexist while a decision is pending."
+        }
+      ]
+    },
+    {
+      "title": "Save the version you reported before posting anything",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Record the branch listing and direct review link. Capture the current text, rating, displayed date and when you saw it. Keep any copy containing private information in a restricted internal record.",
+            "Record when the report was submitted, the specific policy concern and what the tool currently shows. If you publish a reply, record its date separately so the team can reconstruct the sequence.",
+            "Check the post again if the reviewer edits it. Google says reviewers are notified about replies and can edit their reviews. The displayed date then reflects the most recent update. Compare the two versions and the report status before deciding the next action."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s guidance on public replies, edits and notifications",
+          "href": "https://support.google.com/business/answer/3474050?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Use a short reply when it adds a practical next step",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · a real delay and a private number",
+          "text": "A Leeds repair shop receives a review saying a collection was late. The review also contains what a staff member says is their private mobile number. The manager saves the review link and reports the disclosure. The repair delay goes to the service team. If they choose to reply, the manager writes: “We’re sorry to hear there was a delay. Please contact the shop through our website so our service team can look into it.” The internal log records the report and the reply separately."
+        },
+        {
+          "type": "p",
+          "text": "Check that the chosen contact route is staffed and that the reply describes only what the business can do. If Google finds no violation and the tool offers a one-time appeal, assess whether the evidence supports one. Keep any new customer information out of the public thread."
+        },
+        {
+          "type": "link",
+          "label": "Check the report or eligibility to appeal in Google’s tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile guidance on replies and customer edits",
+      "url": "https://support.google.com/business/answer/3474050?hl=en-GB"
+    },
+    {
+      "title": "Google reporting guidance for pending reports and eligible appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "Google Maps rules on personal information and harassment",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google guidance on direct negative-review extortion demands",
+      "url": "https://support.google.com/business/answer/16404809?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Ask us to assess the reported review",
+    "href": "/#assessment",
+    "text": "Send the public review link, your branch and the status shown in Google’s tool. Identify the issue you reported without including private contact details."
+  },
+  "related": [
+    "/blog/pending-google-review-report/",
+    "/blog/private-gp-google-review-reply/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

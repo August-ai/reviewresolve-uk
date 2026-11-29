@@ -1,0 +1,126 @@
+{
+  "slug": "google-review-extortion-evidence",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "Someone Offered to Delete Our One-Star Reviews for Money. What Evidence Should We Keep?",
+  "description": "Received a demand to pay for removing Google reviews? Save the message, link it to the right reviews and prepare Google's merchant extortion report.",
+  "category": "Policy and evidence",
+  "audience": "UK business owners facing a payment demand",
+  "brief": 2,
+  "lead": "If someone contacts your UK business and demands money, goods or a favour in exchange for removing Google reviews, preserve the message and use Google’s merchant extortion report. Google advises against replying or paying. Use ordinary review reporting for a specific policy concern when there is no direct demand.",
+  "visual": {
+    "title": "Review extortion evidence",
+    "subtitle": "Link the payment demand to the review",
+    "alt": "A one-star review, a payment demand and a timeline for recording which review the demand identifies."
+  },
+  "sections": [
+    {
+      "title": "Capture the message before it disappears",
+      "blocks": [
+        {
+          "type": "link",
+          "label": "Open Google’s merchant extortion report",
+          "href": "https://support.google.com/business/contact/merchant_extortion"
+        },
+        {
+          "type": "p",
+          "text": "Open Google’s merchant extortion form and note what it asks for. Keep the original messages and take clear screenshots with the demand, date, time and visible sender details. Include enough of the surrounding exchange to show what the sender offered and what they wanted in return. Record the time zone so a colleague can match your timeline to the timestamps."
+        },
+        {
+          "type": "p",
+          "text": "Copy the public link to the affected Business Profile. Then save the individual links for reviews you believe relate to the demand, where the Share option is available. Save a screenshot of each review with its date, rating and branch. A screenshot of the overall star average records the impact on the listing. The individual links help Google locate the relevant posts."
+        },
+        {
+          "type": "p",
+          "text": "A sales pitch from a company offering help with review removal can sound similar. Read the actual message and look for a demand tied to identifiable reviews, such as a sender saying they will take down reviews they control once you pay. If there is a specific policy concern and the sender has not made such a demand, use the ordinary review route."
+        }
+      ]
+    },
+    {
+      "title": "Separate a direct match from a timing clue",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Take the fictional example of a guesthouse manager in York. Three one-star posts appear on a Tuesday morning. A WhatsApp message later demands £180 and includes a screenshot of one of the posts. The other two posts are close in time. The message shows neither of them."
+        },
+        {
+          "type": "p",
+          "text": "In the report, identify the screenshot match as a direct link between the demand and that review. List the other two as possibly related and explain what the timing shows. If a staff member identifies one of those posts as feedback about a real stay, leave it out of the incident unless other concrete evidence connects it to the demand."
+        },
+        {
+          "type": "table",
+          "caption": "Fictional incident log. All times are local to the business.",
+          "headers": [
+            "Observed at",
+            "What happened",
+            "How it is linked"
+          ],
+          "rows": [
+            [
+              "09:10",
+              "Manager first sees three new one-star reviews on the York listing.",
+              "Timing clue. Save three individual links."
+            ],
+            [
+              "09:48",
+              "A message demands £180 and includes a screenshot of review A.",
+              "Direct match between the message and review A."
+            ],
+            [
+              "10:05",
+              "Manager checks the other two posts against the screenshot.",
+              "B and C are possible matches by timing alone."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A fictional report summary",
+          "text": "Three one-star reviews were visible on our York listing at 09:10. At 09:48 a message demanded £180 to remove the reviews. The message contains a screenshot that matches review A’s rating, date and text. We have supplied the message and the three public links. We have not found a direct connection between the message and reviews B or C."
+        }
+      ]
+    },
+    {
+      "title": "Send one coherent report through Google",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Write a short chronology with the branch name and Google listing link, the first time you noticed the reviews, and the first time you received the demand. State exactly what was demanded and how you were contacted. Attach the messages through the official form. Store the evidence securely with access limited to the people responsible for the report."
+        },
+        {
+          "type": "p",
+          "text": "Keep the confirmation or case reference so your team can find the submission later. If another demand arrives, save it with its own timestamp and explain whether it names any of the same reviews. Once the immediate report is filed, ReviewResolve can assess a separate suspected policy violation on a UK listing. In the enquiry, share the public review links and a short account of the concern. Keep unredacted messages and private contact details for the official reporting channel."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s instructions before attaching evidence",
+          "href": "https://support.google.com/business/answer/16404809?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google’s merchant extortion report",
+      "url": "https://support.google.com/business/contact/merchant_extortion"
+    },
+    {
+      "title": "Google’s instructions for reporting negative review extortion",
+      "url": "https://support.google.com/business/answer/16404809?hl=en-GB"
+    },
+    {
+      "title": "Google’s ordinary review-reporting instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Get an assessment for a separate review concern",
+    "href": "/#assessment",
+    "text": "If you have already reported the demand and want a separate review concern assessed, send the public listing and individual review references. The initial assessment is free."
+  },
+  "related": [
+    "/blog/one-star-google-rating-no-text/",
+    "/guides/fake-google-reviews/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

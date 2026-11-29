@@ -1,0 +1,129 @@
+{
+  "slug": "letting-agency-landlord-repairs-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 24,
+  "title": "A tenant’s Google review blames our letting agency for landlord-managed repairs. What should we check?",
+  "description": "Trace a tenant’s repair complaint through the agency, landlord and contractor. See where a review may fairly describe the agency’s role and when to investigate.",
+  "category": "UK business sectors",
+  "audience": "Letting agency owners and property managers",
+  "lead": "Separate the complaint about the unfinished repair from the tenant’s experience of your agency. The landlord may control the work while your team receives the report, sends an update or arranges access. Check those steps before deciding whether the review points to a different business or describes your own service.",
+  "visual": {
+    "title": "Who handled the repair?",
+    "subtitle": "Tenant report · agency hand-off · landlord or contractor",
+    "alt": "A one-star letting agency review and a timeline of the tenant’s report, the agency hand-off and the landlord or contractor’s next action."
+  },
+  "sections": [
+    {
+      "title": "Identify which service the review describes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use your management scope and repair log to identify what the agency actually handled at the time. For a let-only instruction, the agency may have passed a message to the landlord or told the tenant where to report it. In a managed tenancy, agency staff may have logged the job and coordinated visits. What happened in practice can matter more to a review than the general service description on the agency’s website."
+        },
+        {
+          "type": "p",
+          "text": "The example below follows a private tenancy in England. GOV.UK sets out the landlord’s usual repair responsibilities. That guidance and Google’s review policy answer different questions. Google asks whether the review concerns a genuine experience. A tenant who interacted with agency staff may have a genuine basis for commenting on the reply they received."
+        },
+        {
+          "type": "link",
+          "label": "Read the government’s private renting repairs guidance",
+          "href": "https://www.gov.uk/private-renting/repairs"
+        }
+      ]
+    },
+    {
+      "title": "Rebuild the repair as a sequence of actions",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Internal checks before deciding how to answer the review",
+          "headers": [
+            "Question",
+            "Internal record to check",
+            "What the record can establish"
+          ],
+          "rows": [
+            [
+              "Who received the tenant’s first message?",
+              "Inbox, portal or call log and its receipt time",
+              "Where the report entered your process."
+            ],
+            [
+              "What did the agency tell the tenant?",
+              "An acknowledgement or response in the relevant channel",
+              "Whether you confirmed receipt, provided a route or promised an update."
+            ],
+            [
+              "Who could arrange the work?",
+              "Applicable management instructions and any hand-off",
+              "Who received the instruction or authorisation request."
+            ],
+            [
+              "What action followed?",
+              "Contractor booking or completion information available to the agency",
+              "Which visits or checks you can confirm. Keep any gap visible."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fictional example at a letting agency in Nottingham",
+          "text": "A tenant reviews an agency after a boiler repair was delayed. The tenant called the agency twice. It sent the issue to the landlord on the first day but gave the tenant no update. The landlord selected the contractor. The agency can substantiate its own hand-off and can improve its communication. The contractor’s role leaves the tenant’s claim about the agency’s updates intact."
+        },
+        {
+          "type": "p",
+          "text": "If a review instead names an unrelated managing agent or describes a property your firm never handled, check whether a portfolio transfer or former trading name could explain it. A public office or business page can help distinguish two agents. A missing match in the current tenancy system is weaker evidence after a portfolio has changed hands."
+        }
+      ]
+    },
+    {
+      "title": "Keep the review and repair routes clear",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For a genuine complaint, deal with the repair through the relevant channel and offer a private follow-up. A short public response could say ‘We’d like to look into the communication you describe. Please contact our office or use our usual repairs channel.’ Keep tenancy dates, addresses, photographs and contractor notes in the appropriate records."
+        },
+        {
+          "type": "p",
+          "text": "If the evidence points to a separate Google policy issue, describe the specific mismatch and save the public review link. Keep the tenant’s existing complaint route open. The agency can consult the government’s redress guidance for complaints about an agent’s service in England."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s review reporting route",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK private renting repairs guidance",
+      "url": "https://www.gov.uk/private-renting/repairs",
+      "note": "Explains the usual responsibilities for repairs."
+    },
+    {
+      "title": "GOV.UK redress schemes for lettings agents and property managers in England",
+      "url": "https://www.gov.uk/government/publications/lettings-agents-and-property-managers-redress-schemes/lettings-agents-and-property-managers-which-government-approved-redress-scheme-do-you-belong-to",
+      "note": "Explains how redress applies to complaints about an agent’s work in England."
+    },
+    {
+      "title": "Google Maps policy on reviews and genuine experiences",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google Business Profile review reporting instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Check whether the review is eligible for reporting",
+    "href": "/guides/fake-google-reviews/",
+    "text": "If the review appears to describe another agent or contains a separate policy concern, check which public facts would support a report. The guide also links to our free assessment."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/blog/restaurant-delivery-google-review/",
+    "/blog/physiotherapy-review-wrong-clinic/"
+  ]
+}

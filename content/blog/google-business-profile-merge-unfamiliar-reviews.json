@@ -1,0 +1,134 @@
+{
+  "slug": "google-business-profile-merge-unfamiliar-reviews",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 36,
+  "title": "Unfamiliar Google reviews appeared after a profile merge. What should you check?",
+  "description": "Reconcile the two Google Business Profiles before challenging a review. See what to save for a duplicate merge, a wrong merge and an individual report.",
+  "category": "Policy and evidence",
+  "audience": "UK Business Profile owners after a merge",
+  "lead": "First establish which listings Google combined. Google says reviews are combined when duplicate profiles for the same business merge. If two separate eligible businesses appear to have been merged, use the duplicate-profile support route. When the profiles really represent the same business, look for a specific policy issue in an individual review before reporting it.",
+  "visual": {
+    "title": "Two profiles became one",
+    "subtitle": "Check which business each review described before the merge.",
+    "alt": "Two profiles labelled Camera Repairs and Laundry lead to one visible listing, with two fictional review cards under it. The image prompts the owner to compare the listing identities before challenging a review."
+  },
+  "sections": [
+    {
+      "title": "Identify the listings before you look at the reviews",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Save the current Maps link and the best public reference for each previous profile. Useful sources include links in old business emails, saved listing addresses, storefront photos and links from your own website. If an older Maps link now opens the surviving listing, note both the old reference and the destination you see today. Record dates you can verify and describe unknowns plainly."
+        },
+        {
+          "type": "p",
+          "text": "Keep a short list of the public names, unit numbers and services for each business. A different postcode or another company’s website may help explain a mismatch. A shared address or two slightly different names can also occur with legitimate duplicate listings, so put the evidence together before drawing a conclusion."
+        }
+      ]
+    },
+    {
+      "title": "Use the right route for what you can establish",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "How the listing evidence changes the next step",
+          "headers": [
+            "What the records suggest",
+            "What to save",
+            "Where to start"
+          ],
+          "rows": [
+            [
+              "Two listings described the same business at the same location",
+              "Both listing references and a few recognisable reviews",
+              "Confirm the combination. Google says reviews are combined and some owner replies may be lost."
+            ],
+            [
+              "Two distinct eligible businesses were combined",
+              "Names, public addresses and evidence showing each operates separately",
+              "Ask Google support to review the possible merge error using its duplicate-profile route."
+            ],
+            [
+              "One imported-looking review makes a separate inaccurate location or service claim",
+              "A direct link to the review, exact disputed passage and public facts",
+              "Check Google’s review policy and reporting tool for that item."
+            ],
+            [
+              "Only the review count changed",
+              "Dated observations of both profiles and any evidence of a merge",
+              "Check what was combined before assigning individual reviews to a former listing."
+            ]
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s duplicate-profile and merge guidance",
+          "href": "https://support.google.com/business/answer/12756178?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "A worked example with two units at one address",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · camera repair and a laundry",
+          "text": "A camera repair business in York notices reviews about washing machines on its surviving listing. It retrieves a saved Maps link for a laundry that used a different unit at the same address. The old link now opens the camera repair profile. The businesses have separate public names and websites. The operator records the two units, the old and current links, and two review references that clearly mention laundry services."
+        },
+        {
+          "type": "p",
+          "text": "The owner takes the listing evidence to Google’s duplicate-profile support route. If a review remains on the listing after the profile issue is clarified, the owner checks whether its content still points to the wrong business. Separately, an old review about a delayed camera repair may be genuine even if the current operator does not remember it."
+        }
+      ]
+    },
+    {
+      "title": "Keep the listing case and review case identifiable",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Record when you first noticed the merge and keep any Google support reference with the profile inventory.",
+            "Record each disputed review link and its own reporting status. A profile support decision and a review report are separate actions.",
+            "If you request an assessment, include the surviving listing, the individual review and which profile steps you have already taken. Share public facts and leave customer or account details out."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s instructions for individual review reports",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile · resolving duplicate profiles",
+      "url": "https://support.google.com/business/answer/12756178?hl=en-GB",
+      "note": "Explains what happens to reviews when profiles merge and how to appeal an incorrect duplicate status."
+    },
+    {
+      "title": "Google Business Profile · moving reviews between profiles",
+      "url": "https://support.google.com/business/answer/3098204?hl=en-GB",
+      "note": "Explains relocation, ownership and other changes that can affect review continuity."
+    },
+    {
+      "title": "Google Business Profile · reporting inappropriate reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "Google Maps · prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Ask us to assess a specific review",
+    "href": "/#assessment",
+    "text": "If a particular review still appears to describe the wrong business, share the current UK profile and direct review link, plus the public information that supports the mismatch."
+  },
+  "related": [
+    "/blog/google-reviews-after-business-takeover/",
+    "/blog/physiotherapy-review-wrong-clinic/",
+    "/guides/fake-google-reviews/"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "Clinics and practices",
+  "slug": "private-scan-clinic-companion-google-review",
+  "title": "Can a Private Scan Clinic Challenge a Google Review Written by a Patient’s Companion?",
+  "description": "A UK diagnostic clinic guide to evaluating a companion’s firsthand experience, secondhand claims and potential policy concerns without confirming anyone’s care.",
+  "audience": "Diagnostic clinic managers",
+  "brief": 14,
+  "lead": "A person can have genuine experience with a scan clinic without receiving or paying for the scan. Before reporting their Google review, separate what they directly experienced from what they heard about someone else’s care. Any claim that relates to an identifiable person deserves private handling.",
+  "visual": {
+    "title": "A companion left the review",
+    "subtitle": "Separate what they saw from what they were told.",
+    "alt": "A two-star scan clinic review with a companion’s reception experience separated from a claim about another person’s scan."
+  },
+  "sections": [
+    {
+      "title": "Identify the part of the visit the companion describes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google’s policy looks for a genuine experience with a business. The useful question for a companion review is whether the writer describes their own contact with your clinic. They might have found the entrance, spoken to reception or waited for news. The clinic can consider feedback about those events without establishing that the reviewer, or anyone they mention, received care."
+        },
+        {
+          "type": "p",
+          "text": "The reverse also matters. A review that retells something heard online, describes another provider or offers no connection to the clinic may justify a closer policy check. A relationship label such as ‘partner’ or ‘friend’ does not by itself show what the reviewer saw. A patient ledger tells you little about who was in reception."
+        },
+        {
+          "type": "p",
+          "text": "If the centre sits inside a larger hospital or rents space near another scanner, check who runs reception, takes bookings and delivers the scan. Then compare the actual issue with those responsibilities. A comment about a shared entrance can describe an experience the clinic should still consider, even when the writer confuses the names of two providers."
+        }
+      ]
+    },
+    {
+      "title": "Separate direct observation from someone else’s account",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Worked example · one review with two claims",
+          "text": "A fictional Brighton scan clinic sees a two-star review. The writer says they waited in an inaccessible reception area while accompanying someone. They also describe the technical quality of the scan, which the review says they heard about later. The clinic checks its accessibility information internally and handles the concern through its own process. It avoids confirming any scan details in public. The review contains genuine firsthand feedback to consider along with a separate, unverified claim."
+        },
+        {
+          "type": "table",
+          "caption": "What the wording can establish in common companion reviews",
+          "headers": [
+            "Wording to look for",
+            "What it may show",
+            "Useful next step"
+          ],
+          "rows": [
+            [
+              "“I waited in the reception area.”",
+              "Firsthand contact with the clinic.",
+              "Consider the feedback without identifying who received care."
+            ],
+            [
+              "“I heard that another person’s scan went badly.”",
+              "An attributed secondhand claim.",
+              "Handle care questions privately and look for context before reporting."
+            ],
+            [
+              "“The clinic was in a named building across town.”",
+              "A possible wrong-location issue.",
+              "Compare the stated location and public clinic details."
+            ],
+            [
+              "The post identifies another person and gives their scan details.",
+              "A potential disclosure of private information.",
+              "Review the relevant Google policy and follow your internal handling process."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Give any report a concrete basis",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For a plausible listing mismatch, save the public profile link and the review reference. Compare the location, service or contact details the review actually describes with the clinic’s own public information. State the precise mismatch and any uncertainty, such as a shared reception or previous address. Avoid making claims about the reviewer’s identity or relationship to the person described."
+        },
+        {
+          "type": "p",
+          "text": "If a post identifies someone else, note which part of the review links the person to a scan without copying the detail into an external enquiry. Use Google’s reporting routes only when you can identify a relevant policy issue. If the available evidence concerns ordinary feedback, the practice’s private response process is the useful route."
+        },
+        {
+          "type": "link",
+          "label": "Check status or report a review in Google’s Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps genuine experience and personal information policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google's instructions on deciding which reviews to report",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "GMC confidentiality guidance on public criticism",
+      "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---responding-to-criticism-in-the-media",
+      "note": "Relevant where GMC-registered medical professionals are considering a public reply."
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "If a particular part appears to describe a different business or discloses private details, send the public listing and a short description of the concern. Omit names, appointment information and clinical records."
+  },
+  "related": [
+    "/blog/private-gp-google-review-reply/",
+    "/blog/physiotherapy-review-wrong-clinic/",
+    "/guides/fake-google-reviews/"
+  ]
+}

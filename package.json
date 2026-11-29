@@ -5,7 +5,8 @@
   "description": "ReviewResolve.co.uk — Google review removal for UK businesses",
   "scripts": {
     "preview": "node server.cjs",
-    "build": "node build.cjs",
-    "check": "node check.cjs"
+    "blog": "node tools/build-blog.cjs",
+    "build": "node tools/build-blog.cjs --check && node build.cjs && node check.cjs --dist",
+    "check": "node tools/build-blog.cjs --check && node check.cjs && node apps-script/check.cjs"
   }
 }

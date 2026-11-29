@@ -1,0 +1,120 @@
+{
+  "slug": "boiler-warranty-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 27,
+  "category": "UK business sectors",
+  "audience": "Heating installation and service businesses",
+  "title": "A Google review blames your boiler installation for a warranty refusal. What should you check?",
+  "description": "Trace the installation, guarantee registration and later service before responding to a boiler warranty review. See what evidence supports a Google report.",
+  "lead": "Read the review for the decision the customer is complaining about. A boiler installer may have fitted the appliance, offered to register it, or handled a later service visit. The manufacturer may have made the guarantee decision. Identify who did each piece of work before you reply or report.",
+  "visual": {
+    "title": "Installation or warranty?",
+    "subtitle": "Match the complaint to the work or decision",
+    "alt": "A low-star boiler review with separate records for the installation visit, the manufacturer’s guarantee decision and a later service appointment."
+  },
+  "sections": [
+    {
+      "title": "Rebuild the handover from quote to warranty claim",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Start with the date of installation and the parts of the agreed job that relate to the review. Note who sold and installed the appliance, whether anyone agreed to register it, and who performed any subsequent service. Keep an internal record of which provider communicated the warranty decision. The complaint may contain more than one of these steps, even where the reviewer calls them all ‘the installation’."
+        },
+        {
+          "type": "p",
+          "text": "Check the terms that applied to the appliance and the relevant dates. For example, Vaillant’s UK guarantee terms refer to the installation and service records and say the guarantee needs to be registered. Its registration page provides more than one registration route, including through an installer. Those examples show why it helps to check what your business actually agreed to do before attributing the whole issue to the manufacturer."
+        },
+        {
+          "type": "link",
+          "label": "Read Vaillant’s UK guarantee terms as an example",
+          "href": "https://www.vaillant.co.uk/technical-pages/terms-and-conditions/"
+        }
+      ]
+    },
+    {
+      "title": "Match each allegation to a record",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Three places to look when a warranty complaint names the installer",
+          "headers": [
+            "What the reviewer says",
+            "First record to check",
+            "What that record can establish"
+          ],
+          "rows": [
+            [
+              "The installer promised to register the boiler and failed to do so.",
+              "The written scope, registration acknowledgement and handover checklist.",
+              "Whether registration was an agreed task and whether you can confirm it happened."
+            ],
+            [
+              "The installer rejected the manufacturer’s guarantee claim.",
+              "The decision notice and the sender’s trading name.",
+              "Who communicated or made the decision, and whether your team acted as an intermediary."
+            ],
+            [
+              "Nobody arrived for the service I booked under warranty.",
+              "The booking confirmation and dispatch record.",
+              "Who accepted the booking and whether a branch, manufacturer or independent engineer handled it."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fictional example · an installer and a separate service visit",
+          "text": "A Swansea heating firm receives a review that criticises its installation handover and says the firm denied a guarantee claim the following winter. The handover notes show the firm agreed to register the appliance and sent confirmation. The later claim response came from the manufacturer. The review also says an engineer missed a paid service appointment. The firm checks who took that booking and finds that it was its own team. The manager investigates the service complaint privately and documents the manufacturer’s separate decision."
+        }
+      ]
+    },
+    {
+      "title": "Choose whether to address the service or flag a mismatch",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A genuine complaint about how you handled registration, communication or a booking can belong on your listing even if a different provider decided the claim. Reply about what you can check and use a private support channel for the records. If the review instead describes a service handled entirely by an unrelated business, compare the public details and identify the precise claim. Google decides whether the content reflects an actual experience of the business or violates another policy."
+        },
+        {
+          "type": "p",
+          "text": "For an initial assessment, send the public review link and a short, dated summary of the work and the relevant mismatch. Keep customer addresses, serial numbers, invoices and technical reports in your authorised records. A Google report addresses the public review. Bring a dispute about the warranty or servicing itself to the applicable provider."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s review reporting and appeals guidance",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vaillant UK guarantee terms",
+      "url": "https://www.vaillant.co.uk/technical-pages/terms-and-conditions/",
+      "note": "One manufacturer's terms. Check the guarantee for the relevant appliance."
+    },
+    {
+      "title": "Vaillant UK guarantee registration",
+      "url": "https://www.vaillant.co.uk/service/your-guarantee/guarantee-registration/",
+      "note": "Shows the routes available for registering a Vaillant appliance."
+    },
+    {
+      "title": "Google Maps rules for genuine experiences and relevance",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google review reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Check whether the review warrants an assessment",
+    "href": "/guides/fake-google-reviews/",
+    "text": "Bring the Google review link and explain which work your team handled, who handled the disputed stage and what you can verify. The eligibility guide will show when a free assessment may be useful."
+  },
+  "related": [
+    "/blog/google-review-quote-only/",
+    "/blog/garage-mot-wrong-test-centre-review/",
+    "/guides/fake-google-reviews/"
+  ]
+}

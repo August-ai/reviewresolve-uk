@@ -1,0 +1,139 @@
+{
+  "slug": "google-reviews-after-business-takeover",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 10,
+  "title": "What happens to Google reviews when you buy a UK business?",
+  "description": "Taking over a UK business? Check who controls the Business Profile, whether reviews stay with it and when a specific older review is worth reporting.",
+  "category": "UK business sectors",
+  "audience": "Business buyers and new owners",
+  "lead": "If you buy a business and keep its name, Google says the existing reviews stay on its Business Profile. Start by securing access to the right profile. Look at individual reviews afterwards if you can identify a separate policy concern.",
+  "visual": {
+    "title": "New owner. Which reviews stay?",
+    "subtitle": "Check the listing before you challenge an older review.",
+    "alt": "Two Business Profile cards show the same café before and after a takeover, with its reviews remaining on the listing. A third card identifies a review that describes another business."
+  },
+  "sections": [
+    {
+      "title": "Put the listing in the handover",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Record the public Maps link, exact trading name and branch address for each location you are buying. Ask the seller which account is the primary owner and have them confirm who will hold that role after completion. Google lets the primary owner transfer that role to another owner or manager. Existing information, including reviews, stays with the profile on transfer."
+        },
+        {
+          "type": "p",
+          "text": "If someone else controls a verified profile and you are authorised to manage the business, use Google’s ownership request. Make the change through the profile's access settings and sign in with your own account. Check for a second listing before commissioning any review work. A duplicate can make two legitimate sets of reviews look like an unexplained change."
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s instructions for transferring primary ownership",
+          "href": "https://support.google.com/business/answer/3415281?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Check what changed at the business",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Which Google process fits the handover?",
+          "headers": [
+            "What you inherited",
+            "Where to start",
+            "What to establish"
+          ],
+          "rows": [
+            [
+              "Same café, name and address with a new owner",
+              "Transfer access to the existing profile",
+              "Older reviews stay. Look at what the customer experienced under the former management."
+            ],
+            [
+              "Same business and name at a different address",
+              "Follow Google’s profile guidance for a move",
+              "Some categories, such as hotels, may be treated differently. Verify what Google moved before interpreting the review list."
+            ],
+            [
+              "Substantially different public name or business identity",
+              "Check Google’s business identity and rebranding rules",
+              "Save the old and current public listing links. Google can assess whether the changes meet its criteria."
+            ],
+            [
+              "One old review describes a different trading business",
+              "Assess the individual review",
+              "Identify the passage and compare the business name, location and services using public material."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Google distinguishes minor name changes from changes that amount to a different business. A different limited company or a new lease date alone does not tell you which rule applies. Compare the public name and business identity first. If there are two profiles, follow the process for the underlying profile problem before asking a provider to challenge several reviews."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s guidance on moving reviews",
+          "href": "https://support.google.com/business/answer/3098204?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "A worked handover for a café",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · an inherited complaint and a possible mismatch",
+          "text": "A buyer keeps the name and premises of a café in Norwich. A two-star review from before completion describes a long wait for lunch. Another review claims the business failed to repair a bicycle and names an address on the other side of town. The buyer checks the original profile and records how each review relates to it."
+        },
+        {
+          "type": "p",
+          "text": "The lunch review is about the same business. The buyer can use a brief public reply to acknowledge the feedback and give an accurate update about changes, if relevant. The bicycle review needs a different record. Save the public review link, the exact passage that describes the repair and a public source showing the two businesses or addresses. If those facts support a mismatch, check the reporting reason and whether someone already filed a report."
+        }
+      ]
+    },
+    {
+      "title": "Decide what to include in a paid enquiry",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Send the public listing and the review you want assessed. Explain whether you already control the profile and whether your concern is the listing itself or the review’s content. Leave the sale agreement, account details and customer records out of the enquiry. A scoped assessment of one identifiable review can help establish what is worth doing before you approve paid work."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile · moving reviews between profiles",
+      "url": "https://support.google.com/business/answer/3098204?hl=en-GB",
+      "note": "Explains retained reviews after an ownership or management change, relocation and duplicate profiles."
+    },
+    {
+      "title": "Google Business Profile · transferring primary ownership",
+      "url": "https://support.google.com/business/answer/3415281?hl=en-GB"
+    },
+    {
+      "title": "Google Business Profile · requesting ownership",
+      "url": "https://support.google.com/business/answer/4566671?hl=en-GB"
+    },
+    {
+      "title": "Google Business Profile · representing your business",
+      "url": "https://support.google.com/business/answer/3038177?hl=en-GB",
+      "note": "Covers business identity and rebranding."
+    },
+    {
+      "title": "Google Business Profile · review eligibility and reporting",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Request an assessment of a specific review",
+    "href": "/#assessment",
+    "text": "If an inherited review appears to describe the wrong business or raises another specific policy concern, send the public link and explain the mismatch."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/blog/google-business-profile-merge-unfamiliar-reviews/",
+    "/blog/google-review-disappeared-came-back/",
+    "/blog/franchise-google-review-removal/"
+  ]
+}

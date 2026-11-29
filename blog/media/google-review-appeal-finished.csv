@@ -1,0 +1,7 @@
+"Offer","Promised work","What has been verified","Classification"
+"A","Written audit of the closed case","Final decision and original review confirmed","Analysis or response only"
+"B","Draft a public response for client approval","Same review remains visible and the appeal is complete","Analysis or response only"
+"C","Prepare a first report about a new review naming the wrong branch","Distinct review link with a plausible location mismatch and no previous report","Separate case to assess"
+"D","Prepare a first report about a new post with a private phone number","Distinct review link with a plausible privacy concern and no previous report","Separate case to assess"
+"E","Pay for a second ordinary appeal of the original review","Same text, same link and completed appeal","Ordinary route unavailable"
+"F","Reopen and handle everything","No defined work, review link or reporting route","Needs clarification"

@@ -1,5 +1,7 @@
 const LEADS_TAB = 'Leads';
 const SHEET_PROPERTY = 'REVIEWRESOLVE_SPREADSHEET_ID';
+const LEADS_TIME_ZONE = 'America/Toronto';
+const RECEIVED_TIME_FORMAT = 'yyyy-mm-dd hh:mm:ss';
 const LEAD_HEADERS = [
   'Received time',
   'Service + number of reviews',
@@ -51,6 +53,7 @@ function setupReviewResolve() {
     sheet.setFrozenRows(1);
   }
   if (!hasLeadHeaders_(sheet)) throw new Error('The Leads tab has a different header row. No data was overwritten.');
+  spreadsheet.setSpreadsheetTimeZone(LEADS_TIME_ZONE);
   SpreadsheetApp.flush();
   properties.setProperty(SHEET_PROPERTY, spreadsheet.getId());
 }
@@ -88,10 +91,12 @@ function doPost(event) {
     const row = lastRow + 1;
     if (row > sheet.getMaxRows()) sheet.insertRowsAfter(lastRow, 1);
     // Record the reference first so a lost response cannot duplicate a saved lead.
-    sheet.getRange(row, 1, 1, 1).setNote(lead.request_id);
+    const receivedTime = sheet.getRange(row, 1, 1, 1);
+    receivedTime.setNote(lead.request_id);
+    receivedTime.setNumberFormat(RECEIVED_TIME_FORMAT);
     SpreadsheetApp.flush();
     sheet.getRange(row, 1, 1, LEAD_HEADERS.length).setValues([[
-      new Date().toISOString(),
+      new Date(),
       'Google review removal · ' + lead.review_count + (lead.review_count === 1 ? ' review' : ' reviews'),
       textCell_(lead.full_name),
       textCell_(lead.business_name),
@@ -138,7 +143,6 @@ function validateLead_(event) {
     if (name !== 'reason' && name !== 'review_links' && /[\r\n\t]/.test(lead[name])) return null;
   }
   if (!lead.full_name || !lead.business_name || !/^[^\s@<>]+@[^\s@<>.]+(?:\.[^\s@<>.]+)+$/.test(lead.email_address)) return null;
-  if (lead.review_url && !/^https?:\/\/\S+$/i.test(lead.review_url)) return null;
   if (lead.concern_category && !REVIEW_CONCERNS.includes(lead.concern_category)) return null;
   return lead;
 }

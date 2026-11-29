@@ -1,0 +1,183 @@
+{
+  "slug": "google-review-appeal-finished",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "Our one-time Google review appeal is finished. What should we check before paying anyone else?",
+  "description": "Confirm the appeal outcome, check what has changed and use a written scope to evaluate paid Google review help after a completed appeal.",
+  "category": "Hiring and pricing",
+  "audience": "UK owners with a completed Google review appeal",
+  "brief": 35,
+  "lead": "Find Google's actual result before accepting a new quote. Its ordinary review process offers one eligible appeal. If Google has finished deciding the same, unchanged review, ask what another provider can deliver now and which route, if any, they can actually use.",
+  "visual": {
+    "title": "The appeal is finished",
+    "subtitle": "Compare the decision, the current review and the proposed work.",
+    "alt": "A completed appeal email beside the live review and a written scope card showing a case audit as a separate deliverable."
+  },
+  "sections": [
+    {
+      "title": "Read the outcome and match it to the review",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use the authorised Business Profile account to check the original case in Google's Reviews Management Tool. Find the result email that matches the branch and review. Google says a review it decides is compliant can stay live, with the tool still showing the escalated status directing you to email. A screenshot of that status alone cannot tell you whether a decision has arrived."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s free Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        },
+        {
+          "type": "table",
+          "caption": "What to verify before treating a case as closed",
+          "headers": [
+            "What you can verify",
+            "What it tells you",
+            "What to do next"
+          ],
+          "rows": [
+            [
+              "The tool shows an escalated status and you cannot locate the result.",
+              "The status alone leaves the outcome unconfirmed.",
+              "Check the authorised mailbox and your internal case notes. Ask the profile owner who received updates."
+            ],
+            [
+              "A final decision says the review can remain, and the same review is still visible.",
+              "Google completed the ordinary appeal for that review.",
+              "Keep the result and consider a response or a scoped review of the evidence."
+            ],
+            [
+              "The result says the review was removed, but a similar review is visible.",
+              "The visible item may be different or may require another status check.",
+              "Compare the public review links and dates. Establish that it is a distinct item before discussing any new report."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Check the deliverable, reporting route and fees",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Ask what you will receive. A written assessment can explain why the first evidence was weak or what would support a different concern. That delivers analysis on its own.",
+            "Ask which item and process the provider would use. If a proposed filing concerns a new review, verify its link and current status. If it concerns the completed appeal, ask them to explain the genuinely available route and who can act.",
+            "Ask when fees apply and what happens if the promised route is unavailable. Working up evidence and achieving removal are different activities. Google decides the outcome."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Google's policies for third parties require truthful explanations of services, costs and expected results. Verify any claimed Google connection separately. A realistic quote can identify a deliverable the provider controls, even if the conclusion is that the original case should stay closed."
+        }
+      ]
+    },
+    {
+      "title": "A franchise owner receives a second offer",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional case · one completed appeal and a second review",
+          "text": "A Coventry hospitality franchise finds its result email. The first review remains and the one-time appeal is complete. A later review has similar wording but a different link. The owner requests a quote that separates evaluating the original evidence from checking whether the second item is eligible for a first report. The owner can approve one task and decline the other."
+        },
+        {
+          "type": "p",
+          "text": "Keep the earlier decision, live review reference and actual quote together. If another outcome would require a new Google action, its availability should be clear in the written scope before you authorise work. If you only need a second opinion, agree what the final note will cover."
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "Worked comparison of six quotes after an appeal",
+    "method": "These offers and the reviews behind them are fictional. Classify each promised deliverable using these rules in order. An undefined service needs clarification. A claimed second ordinary appeal for the same unchanged review lacks the documented route. A defined analysis or response drafting service can be delivered independently of a new report. A first report on a separately identified, unreported review with a specific policy concern is a separate case to assess. Count the offers in each category. The counts describe the exercise and give no price, success or removal estimate.",
+    "unit": "Fictional quotes by the work promised",
+    "series": [
+      {
+        "label": "Analysis or response only",
+        "value": 2
+      },
+      {
+        "label": "Separate case to assess",
+        "value": 2
+      },
+      {
+        "label": "Ordinary route unavailable",
+        "value": 1
+      },
+      {
+        "label": "Needs clarification",
+        "value": 1
+      }
+    ],
+    "headers": [
+      "Offer",
+      "Promised work",
+      "What has been verified",
+      "Classification"
+    ],
+    "rows": [
+      [
+        "A",
+        "Written audit of the closed case",
+        "Final decision and original review confirmed",
+        "Analysis or response only"
+      ],
+      [
+        "B",
+        "Draft a public response for client approval",
+        "Same review remains visible and the appeal is complete",
+        "Analysis or response only"
+      ],
+      [
+        "C",
+        "Prepare a first report about a new review naming the wrong branch",
+        "Distinct review link with a plausible location mismatch and no previous report",
+        "Separate case to assess"
+      ],
+      [
+        "D",
+        "Prepare a first report about a new post with a private phone number",
+        "Distinct review link with a plausible privacy concern and no previous report",
+        "Separate case to assess"
+      ],
+      [
+        "E",
+        "Pay for a second ordinary appeal of the original review",
+        "Same text, same link and completed appeal",
+        "Ordinary route unavailable"
+      ],
+      [
+        "F",
+        "Reopen and handle everything",
+        "No defined work, review link or reporting route",
+        "Needs clarification"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google’s reporting and one-time review appeal guidance",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains how Google communicates a final result and what the escalated status can show."
+    },
+    {
+      "title": "Google Business Profile third-party policies",
+      "url": "https://support.google.com/business/answer/7353941?hl=en-GB",
+      "note": "Covers transparent costs and truthful claims by providers that manage profiles."
+    },
+    {
+      "title": "Google Maps policy on contributed content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Lists the review policy categories used to assess a distinct new item."
+    }
+  ],
+  "next": {
+    "label": "Compare the work and fees in a written quote",
+    "href": "/google-review-removal-cost/",
+    "text": "Check what the quoted amount covers and whether the offer depends on another action by Google. Use the free assessment link there if you have a new review or a specific evidence question."
+  },
+  "related": [
+    "/blog/google-review-removal-quote/",
+    "/blog/google-review-disappeared-came-back/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

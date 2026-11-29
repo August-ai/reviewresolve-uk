@@ -1,0 +1,116 @@
+{
+  "slug": "hotel-third-party-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 21,
+  "title": "A booking-site review appears on your hotel’s Google profile. Who can change it?",
+  "description": "See how a UK hotel can find the publisher of a review, challenge a wrong-property link and choose the reporting route for a review left on Google.",
+  "category": "UK business sectors",
+  "audience": "Hotel owners and revenue managers",
+  "lead": "Before you report the review, open the source named beside the rating. UK hotels generally need to use the travel publisher’s process for a review written on its site. If Google is displaying another property’s reviews on your Business Profile, contact Google about the link between the properties.",
+  "visual": {
+    "title": "Google or booking site?",
+    "subtitle": "Check the publisher and the property",
+    "alt": "A hotel review card above separate routes for a booking-site review, a link to the wrong property and a policy concern about a Google review."
+  },
+  "sections": [
+    {
+      "title": "Find out where the review was written",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the hotel’s Google Business Profile on Search or Maps and select the reviews. Check for a travel-site name beside the review or aggregate score. Follow the highlighted name or the link that opens it in a new window. Google may display a total from a travel site as well as individual reviews. Check that you have the same item and the same property before you save a screenshot or message either platform."
+        },
+        {
+          "type": "table",
+          "caption": "Match what you see to the right support team",
+          "headers": [
+            "What Google displays",
+            "What to check",
+            "Start here"
+          ],
+          "rows": [
+            [
+              "A review marked with a travel publisher’s name",
+              "The provider’s live item and the property page it sits on.",
+              "Ask the travel publisher to assess the review under its terms."
+            ],
+            [
+              "A travel-site score or review linking to a different hotel",
+              "Both property addresses and the source URL shown on Google.",
+              "Ask Google Business Profile support to correct the property association."
+            ],
+            [
+              "An individual review left on Google",
+              "The review permalink, the hotel’s profile and the specific policy concern.",
+              "Use Google’s review-reporting process."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Google offers a direct route for certain third-party reviews on Business Profiles in the European Economic Area. Its hotel guidance directs businesses outside the EEA, including UK hotels, to the third-party publisher. Google separately directs all businesses to its support team when reviews from another property are attached."
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s instructions for third-party hotel reviews",
+          "href": "https://support.google.com/business/answer/10286840?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Prepare a request the publisher or Google can act on",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · two hotels with almost the same name",
+          "text": "A York hotel sees a review about a rooftop pool on its Google profile. The travel-site badge opens a hotel with a similar name in Leeds. The review appears on the correct Leeds property page, so the York manager sends Google both public property URLs and a screenshot of the incorrect link. If the travel site had attached the review to York on its own website, the manager would start there and ask it to check the underlying property."
+        },
+        {
+          "type": "p",
+          "text": "For a provider request, record the public property URL, the review date or visible identifier and the reason you think the publisher’s terms apply. For a Google association request, save the two public profiles and the travel-site URL. Identify whether a single entry or the entire score links to the wrong property. Keep guest names and reservation references out of any initial message unless an authorised support channel later needs a specific detail."
+        }
+      ]
+    },
+    {
+      "title": "Check eligibility before buying help",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Check the provider’s terms if your reason is that the guest never stayed. For example, Booking.com’s UK review guidelines allow submissions from guests who arrived but did not stay. A cancelled room in your system therefore needs more context. If a guest is describing a genuine experience at your hotel, use the provider’s feedback tools or respond politely."
+        },
+        {
+          "type": "p",
+          "text": "Once the provider corrects or removes a review, check the original source and then check Google again. Save the provider’s decision and the original URL in case the wrong property stays attached. If a separate review was written directly on Google, handle it under Google’s review policy and record it as a separate case."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile guidance on third-party reviews",
+      "url": "https://support.google.com/business/answer/10286840?hl=en-GB",
+      "note": "Covers travel providers, reporting outside the EEA and errors linking reviews to a different property."
+    },
+    {
+      "title": "Booking.com UK guest review guidelines",
+      "url": "https://www.booking.com/reviews_guidelines/guidelines.en-gb.html",
+      "note": "Explains review eligibility and the booking platform’s review standards."
+    },
+    {
+      "title": "Google Business Profile review reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains the report and appeal routes for reviews left on Google."
+    }
+  ],
+  "next": {
+    "label": "Review the Google reporting routes",
+    "href": "/guides/",
+    "text": "Start with the publisher or Google’s property-association support. Use the directory to find the policy and assessment route for a separate review posted directly on Google."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/guides/google-review-removal-appeal/",
+    "/blog/google-review-disappeared-came-back/"
+  ]
+}

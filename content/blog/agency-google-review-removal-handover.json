@@ -1,0 +1,171 @@
+{
+  "slug": "agency-google-review-removal-handover",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "What should an agency hand over before its client pays for Google review help?",
+  "description": "A four-field handover for UK agencies that need to pass a disputed Google review to a client or specialist without losing its report status.",
+  "category": "Hiring and pricing",
+  "audience": "UK agency account leads and client teams",
+  "brief": 32,
+  "lead": "Send a review-specific case note. A monthly reputation report may show a rating drop, but the person taking over needs the exact post, the client’s concern, the last Google status and the action the client wants next. Those four facts let the client decide whether to handle the report themselves or request help.",
+  "visual": {
+    "title": "From agency to case owner",
+    "subtitle": "Carry the review, evidence and latest decision forward.",
+    "alt": "A vague review ticket followed by case records for the review and evidence, latest Google status and named next action."
+  },
+  "sections": [
+    {
+      "title": "Send one compact record per review",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Four fields to put in each handover",
+          "headers": [
+            "Field",
+            "What to record",
+            "What the next person can do"
+          ],
+          "rows": [
+            [
+              "Public identifiers",
+              "The Google review link plus the affected listing or branch. If the review link is missing, record the branch and what remains visible.",
+              "Open the right listing without relying on a generic business name."
+            ],
+            [
+              "Policy concern and evidence",
+              "Point to the disputed passage and one fact that supports the concern. Record relevant uncertainty beside it.",
+              "Assess a specific policy question, such as whether the review names another branch."
+            ],
+            [
+              "Last confirmed Google status",
+              "Record what the authorised person saw in the Reviews Management Tool and when they checked. Mark an unverified status as unknown.",
+              "Check for an existing report or an eligible appeal before relying on the old agency ticket."
+            ],
+            [
+              "Named action owner",
+              "Identify who will check status, report or respond, and what decision the client wants from the handover.",
+              "Put the next action with the person who can actually take it."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A case note can carry public identifiers and a summary while personal evidence stays with the client. If a source contains customer details, describe what it supports and how the authorised person can retrieve it privately. Use the client’s approved access process if someone else genuinely needs to see it."
+        }
+      ]
+    },
+    {
+      "title": "Confirm authority before anyone acts",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The client can request a free assessment while keeping control of the profile. For an on-profile action, identify the person whose own account is authorised to act. Google’s third-party rules require owner consent to claim and manage a profile, and explicit approval to reply on a client’s behalf. Google provides a free route to report and check reviews. A paid scope should say which work the provider would do and which actions remain with the client."
+        },
+        {
+          "type": "link",
+          "label": "Review Google’s rules for agencies and other third parties",
+          "href": "https://support.google.com/business/answer/7353941?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Check the review in Google’s free Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "A handover at the end of a retainer",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional case · one review, two account teams",
+          "text": "A UK account team hands over a review of a coworking branch. Their original ticket says the post describes a staffed reception, but the new team discovers the two branches share a reception service. The authorised client lead checks Google and sees the report is pending. The handover names them to check again and identifies the location question still worth investigating."
+        },
+        {
+          "type": "p",
+          "text": "The new team can now distinguish two tasks. The current report has a status to track. The location mismatch still needs a check against public branch details before the client decides whether to commission further case preparation."
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "Worked study of handover completeness",
+    "method": "These three fictional handovers illustrate the four-field checklist. Score each field one when it meets the requirements in the table above and zero otherwise. In the first row a forwarded review link identifies the post and listing. The second models a partial handover with an unknown report status. The third includes all four fields. Sum the four fields to measure how much case information is ready to pass on.",
+    "unit": "Required fields present out of four in each fictional handover",
+    "series": [
+      {
+        "label": "Link forwarded alone",
+        "value": 1
+      },
+      {
+        "label": "Partial handover",
+        "value": 3
+      },
+      {
+        "label": "Complete handover",
+        "value": 4
+      }
+    ],
+    "headers": [
+      "Fictional handover",
+      "Public identifiers",
+      "Evidence and concern",
+      "Google status checked",
+      "Action owner named",
+      "Fields present"
+    ],
+    "rows": [
+      [
+        "Link forwarded alone",
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        "Partial handover",
+        1,
+        1,
+        0,
+        1,
+        3
+      ],
+      [
+        "Complete handover",
+        1,
+        1,
+        1,
+        1,
+        4
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Business Profile third-party policies",
+      "url": "https://support.google.com/business/answer/7353941?hl=en-GB",
+      "note": "Explains responsibilities for managing client profiles, owner consent, approvals and fees."
+    },
+    {
+      "title": "Google Business Profile owners and managers",
+      "url": "https://support.google.com/business/answer/3403100?hl=en-GB",
+      "note": "Describes invitations and account roles."
+    },
+    {
+      "title": "Google Business Profile review reports and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains review status, reporting and eligible appeals."
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "Send the review or listing link, the concern, the most recent confirmed Google status and who will handle the next step. Keep customer records with the client."
+  },
+  "related": [
+    "/blog/franchise-google-review-removal/",
+    "/blog/google-review-screenshot-no-link/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

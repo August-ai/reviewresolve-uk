@@ -1,0 +1,121 @@
+{
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "slug": "recruitment-agency-applicant-google-review",
+  "brief": 47,
+  "title": "An unsuccessful applicant reviewed our recruitment agency. What can we do?",
+  "description": "Separate a candidate’s first-hand recruitment experience from an unsupported hiring-client claim before reporting a Google review of a UK recruitment agency.",
+  "category": "UK business sectors",
+  "audience": "UK recruitment agency directors and branch managers",
+  "lead": "An unsuccessful applicant can still describe a real experience with a recruitment agency. Work out whether the review describes the candidate journey, a different organisation’s service or a hiring-client claim. The right response depends on what the review says about your agency.",
+  "visual": {
+    "title": "Applicant or hiring client?",
+    "subtitle": "Match the review’s claim to the service the writer describes.",
+    "alt": "A one-star review card about a missed callback above separate cards for applying for a job and hiring staff through an agency."
+  },
+  "sections": [
+    {
+      "title": "Read for the role and the event",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Put the review link and branch in a private case note, then identify the event the writer says happened. Registration, a telephone screen and interview preparation are interactions with a recruitment agency. A person can experience those steps even when they never start a placement. Conversely, comments about an interview entirely run by an employer may describe another organisation, depending on what the agency arranged or communicated."
+        },
+        {
+          "type": "table",
+          "caption": "Claims about the candidate and hiring journeys",
+          "headers": [
+            "What the review says",
+            "What the agency can check",
+            "What to do first"
+          ],
+          "rows": [
+            [
+              "I registered with the agency and nobody called back.",
+              "Which team took registrations and whether the callback process failed.",
+              "Address the reported experience. Avoid confirming the applicant’s details publicly."
+            ],
+            [
+              "The employer cancelled my interview and the agency never told me.",
+              "Which team cancelled it and who was responsible for telling the candidate.",
+              "Review the agency’s communication separately from the employer’s decision."
+            ],
+            [
+              "As the employer, I hired staff through this office and paid its fee.",
+              "Whether the reviewed branch offers the staffing service described. If an authorised colleague can verify the business-side facts, record only what is needed.",
+              "If the specific hiring claim is unsupported or contradicted, document the mismatch before deciding whether to report."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Work from the conduct described",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · an agency and a vacancy advertised by someone else",
+          "text": "A Leeds recruitment agency finds a review saying it registered a candidate but failed to relay an interview change. The team realises it hosted an initial screening call, even though the employer handled the interview. It treats the communication issue as a genuine complaint. A separate review claims the same office placed ten catering staff for a client. The office only handles office support placements and has a public service page showing its remit. The manager checks whether another branch filled the assignment before deciding if the specific allegation is worth reporting."
+        },
+        {
+          "type": "p",
+          "text": "In the second case, the strongest note is a factual comparison of the review’s statement against the services the agency and any relevant branches actually provided. A candidate-style name, a missing CRM match and one star do not establish a false review. Keep the applicant’s rejection, suitability or motives out of the assessment."
+        },
+        {
+          "type": "p",
+          "text": "Where a review suggests an applicant has a real concern, use a neutral reply if useful. For example, “We would like to look into the communication you describe. Please contact our candidate care team through our website.” Leave out the vacancy, interview outcome, contact details, CV and any internal notes. Let the applicant choose what to share through a private channel."
+        }
+      ]
+    },
+    {
+      "title": "Use the right route for a specific mismatch",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Save the public review link and the exact passage describing the hiring, placement or payment claim.",
+            "Check the public description of the branch’s services and whether a different agency or branch handled the activity. Mark what remains unknown.",
+            "If the material supports a specific Google policy concern, report the review in Google’s tool. Keep any recruitment complaint or internal investigation in its own channel."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Review Google’s official reporting instructions",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "The rules on genuine experiences, misrepresentation, off-topic content and privacy."
+    },
+    {
+      "title": "Google Business Profile reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "How businesses report a review, check the result and find an eligible appeal."
+    },
+    {
+      "title": "ICO recruitment and selection data protection guidance",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/recruitment-and-selection/",
+      "note": "Discusses candidate information handled by employers and recruiters. The ICO marks the guidance as under review."
+    },
+    {
+      "title": "Google guidance on handling negative reviews",
+      "url": "https://support.google.com/business/answer/3474122?hl=en-GB",
+      "note": "Explains how to invite private contact while protecting privacy."
+    }
+  ],
+  "next": {
+    "label": "Check whether the review raises a policy concern",
+    "href": "/guides/fake-google-reviews/",
+    "text": "Use the eligibility guide to decide whether a mismatch warrants reporting. If you ask for an assessment, include the link and the public service information supporting the discrepancy."
+  },
+  "related": [
+    "/blog/former-employee-google-review/",
+    "/blog/google-review-quote-only/",
+    "/guides/fake-google-reviews/"
+  ]
+}

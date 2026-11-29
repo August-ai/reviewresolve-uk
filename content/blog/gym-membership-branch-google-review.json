@@ -1,0 +1,190 @@
+{
+  "slug": "gym-membership-branch-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 29,
+  "category": "UK business sectors",
+  "audience": "Gym group operators and branch managers",
+  "title": "A member moved gyms and reviewed a different branch. What should the operator check?",
+  "description": "Distinguish a gym’s home-club change, a visit and a central support request before acting on a disputed Google review. Includes six worked scenarios.",
+  "lead": "Start with the branch and date the review actually describes. A membership transfer may change the home club without changing where a visit happened or who handled a cancellation request. Check those records separately before deciding what belongs on the reviewed listing.",
+  "visual": {
+    "title": "Which gym handled it?",
+    "subtitle": "Check the home club, visit and support record",
+    "alt": "A gym review with a timeline showing the former branch, the new home club and a separate handover to central membership support."
+  },
+  "sections": [
+    {
+      "title": "Make a timeline before you contact the member",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Save the Google review link and the public listing it appears on. Make a private note of each event the review describes and the best date you can verify. Look up the home club in force at that time, any later effective transfer date and the branch or support team that handled the disputed request. Keep the original complaint and the business’s later actions separate."
+        },
+        {
+          "type": "p",
+          "text": "A shared membership can make more than one club relevant. PureGym’s published terms give a concrete example of home-club changes connected with use of additional gyms, and its contact page directs several membership tasks to its Members’ Area. Use the rules and service channels that applied to your own member at the relevant time. One operator’s terms do not establish another’s responsibilities."
+        },
+        {
+          "type": "link",
+          "label": "Read PureGym’s terms as an example of home-club arrangements",
+          "href": "https://www.puregym.com/membership-terms-conditions/"
+        }
+      ]
+    },
+    {
+      "title": "Ask who handled the particular complaint",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Records that answer different branch questions",
+          "headers": [
+            "What the review describes",
+            "Check first",
+            "Important limit"
+          ],
+          "rows": [
+            [
+              "Access refused at the old club before the transfer",
+              "The date, applicable access entitlement and that club’s incident record.",
+              "The current home-club setting cannot explain the earlier visit by itself."
+            ],
+            [
+              "A cancellation request after the transfer",
+              "The channel that received the request and the team that handled it.",
+              "The billing team and the branch that helped the member may be different."
+            ],
+            [
+              "A coach, class or changing room at another gym",
+              "The club name spoken or written in the review and each relevant public address.",
+              "A guest or multi-site member may have visited a club outside their home membership."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fictional example · the member transferred, but the complaint spans both clubs",
+          "text": "A gym group moves a member from its Nottingham North club to a city-centre club on 12 March. A Google review appears on the city-centre listing and describes an access problem at North on 8 March and a cancellation request sent through the group’s app on 14 March. The city-centre manager checks whether their staff helped with either issue. North holds the access record, central support holds the cancellation ticket, and the city-centre team may still have spoken with the member. The group investigates both issues before deciding whether the location named in the review is inaccurate."
+        }
+      ]
+    },
+    {
+      "title": "Use the public location evidence only where it helps",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If the review documents dealings with the branch or the group’s support, address the relevant complaint through a private channel. If the person describes only a different business or location, write down the exact mismatch and compare the public addresses and services. Google’s Maps policy focuses on genuine experiences and contributions about the place. A transfer by itself gives Google little to assess."
+        },
+        {
+          "type": "p",
+          "text": "When seeking help, include the public Google review, the two listings and the event order. Keep member IDs, access logs and payment details within your authorised records. If the location or contact channel remains unclear, say what is unknown."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s guidance on reporting inappropriate reviews",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "Worked study of routing six fictional gym complaints",
+    "method": "Each fictional member’s current home club is coded B. Compare that default with the team the dated event would require the manager to contact first. When the recorded team is B, mark Same first check. When the record shows A or Central, mark Different first check. If the reviewed event does not identify a team, mark Unknown. To reproduce the chart, count the Outcome values in the table. The examples test a routing shortcut. They do not predict whether Google will remove a review.",
+    "unit": "Fictional cases by result of using the current home club alone",
+    "series": [
+      {
+        "label": "Same first check",
+        "value": 2
+      },
+      {
+        "label": "Different first check",
+        "value": 3
+      },
+      {
+        "label": "Unknown",
+        "value": 1
+      }
+    ],
+    "headers": [
+      "Case",
+      "Event noted in the review",
+      "Current home club",
+      "Dated event’s first check",
+      "Outcome"
+    ],
+    "rows": [
+      [
+        "A",
+        "Access recorded at old club before transfer",
+        "B",
+        "A",
+        "Different first check"
+      ],
+      [
+        "B",
+        "New club attended on transfer date",
+        "B",
+        "B",
+        "Same first check"
+      ],
+      [
+        "C",
+        "Cancellation handled through group app",
+        "B",
+        "Central",
+        "Different first check"
+      ],
+      [
+        "D",
+        "New club team dealt with a class complaint",
+        "B",
+        "B",
+        "Same first check"
+      ],
+      [
+        "E",
+        "Old club team logged a complaint after transfer",
+        "B",
+        "A",
+        "Different first check"
+      ],
+      [
+        "F",
+        "No club, date or channel mentioned",
+        "B",
+        "Unknown",
+        "Unknown"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "title": "PureGym’s published membership terms",
+      "url": "https://www.puregym.com/membership-terms-conditions/",
+      "note": "An operator example covering home gyms and membership services."
+    },
+    {
+      "title": "PureGym’s membership contact and support page",
+      "url": "https://www.puregym.com/contact/",
+      "note": "Examples of tasks handled online and through support."
+    },
+    {
+      "title": "Google Maps review content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google Business Profile review reporting",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Check whether the location mismatch warrants a report",
+    "href": "/guides/fake-google-reviews/",
+    "text": "If the review describes another location or a distinct policy concern, use the evidence guide to decide what to include in a free assessment."
+  },
+  "related": [
+    "/blog/multi-location-google-review-removal/",
+    "/blog/franchise-google-review-removal/",
+    "/guides/fake-google-reviews/"
+  ]
+}

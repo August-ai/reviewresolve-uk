@@ -1,0 +1,122 @@
+{
+  "slug": "franchise-google-review-removal",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "Can Head Office Commission Google Review Removal for a Franchisee?",
+  "description": "Help for UK franchise teams agreeing who signs off review removal costs, who controls the branch’s Google Business Profile and who follows up.",
+  "category": "Hiring and pricing",
+  "audience": "UK franchise directors and brand operations teams",
+  "brief": 31,
+  "lead": "Head office can coordinate an assessment, but first identify who may approve paid work for that branch and who can act on its Google Business Profile. Those can be different people. A short handover before commissioning a report makes clear who pays, who submits and who receives Google’s decision.",
+  "visual": {
+    "title": "Who signs off the branch review?",
+    "subtitle": "The written scope and Google profile need different checks.",
+    "alt": "An illustrated one-star branch review with separate checks for the person approving costs and the authorised Google Business Profile user."
+  },
+  "sections": [
+    {
+      "title": "Identify the franchisee, the payer and the Google account",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Start with the exact public listing and the trading entity at that address. A brand name shared across a network does not explain who agreed to pay for a specific job. Check who can accept the written scope for the intended payer and record any approval needed from the franchisee or the central team before work begins."
+        },
+        {
+          "type": "p",
+          "text": "Then identify an owner or authorised person with access to the correct Google Business Profile. Google lets owners invite another user as an owner or manager using that user’s own Google Account. Someone coordinating a report can collect the public links and prepare a handover while the branch’s authorised user takes any step that needs its account. Keep passwords and verification codes with the account holder."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s owners and managers guidance",
+          "href": "https://support.google.com/business/answer/3403100?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Write three decisions next to each public review link",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Approval checklist for one branch",
+          "headers": [
+            "Confirm",
+            "Record",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "The branch and review",
+              "Listing address, review link, current Google reporting status and the suspected policy concern.",
+              "A dispute about one operator should reach the correct listing and existing case."
+            ],
+            [
+              "The paid scope",
+              "The entity taking the invoice, the person approving it, named reviews, the agreed fees and whether follow-up is included.",
+              "A central budget can cover preparation for one review while the others remain outside the order."
+            ],
+            [
+              "The action in Google",
+              "The authorised account holder who can check the report, submit if required and share the result internally.",
+              "The payer may never see Google’s decision email."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If the team cannot identify the review or the relevant account, prepare a short assessment request with the branch address and public wording. Ask the franchisee to confirm what work and account action they can support before anyone accepts a paid scope."
+        }
+      ]
+    },
+    {
+      "title": "Head office funds the work and the branch acts",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional Bristol franchise",
+          "text": "Head office agrees to cover preparation for one review of a Bristol franchise. The review describes a service available at a different location. The branch owner confirms the address mismatch, checks the Reviews Management Tool and keeps the authorised profile access. Head office approves the written order and the owner agrees who will check for decisions."
+        },
+        {
+          "type": "p",
+          "text": "For one approved review, the preparation fee is £29. If Google removes it, a further £99 brings the service fees to £128 before applicable tax. When another branch sends a second review, head office opens a separate line in its approval record. Charging the central team for the first review does not authorise work or account changes for the second."
+        },
+        {
+          "type": "link",
+          "label": "Check the review status in Google’s free tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile Help — profile owner and manager roles",
+      "url": "https://support.google.com/business/answer/3403100?hl=en-GB",
+      "note": "Explains invitations, profile roles and using individual accounts."
+    },
+    {
+      "title": "Google Business Profile Help — eligibility and ownership",
+      "url": "https://support.google.com/business/answer/13763036?hl=en-GB",
+      "note": "Sets out who may manage business information and Google's expectations for authorised representatives."
+    },
+    {
+      "title": "Google Business Profile Help — review reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains how to check or act on a report through the associated Business Profile."
+    },
+    {
+      "title": "ReviewResolve UK fees and calculator",
+      "url": "/google-review-removal-cost/",
+      "note": "Shows preparation and per-removal fees before applicable tax."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment for the branch",
+    "href": "/#assessment",
+    "text": "Provide the public listing and review references, tell us whether head office or the franchisee is coordinating, and include the latest Google report status. We’ll explain the proposed scope before you decide whether to approve paid work."
+  },
+  "related": [
+    "/blog/multi-location-google-review-removal/",
+    "/blog/google-review-removal-quote/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

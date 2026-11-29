@@ -1,0 +1,5 @@
+"Pair","Review A","Review B","Shared words","All distinct words","Overlap percent","Check next"
+"A · Identical wording","the green side gate was locked after my tuesday fitting","the green side gate was locked after my tuesday fitting","10","10","100","Check dates, listing and independent context."
+"B · Reused uncommon phrase","numbered blue ticket left in the side gate","they left the numbered blue ticket in the side gate","8","9","89","Save the unusual phrase and check the rest of each account."
+"C · Common phrase only","never again long wait for keys","never again broken zip on coat","2","10","20","Treat the shared phrase as weak evidence."
+"D · Separate details","my repaired shoes were ready late","the till receipt listed two bags","0","12","0","Record as separate allegations."

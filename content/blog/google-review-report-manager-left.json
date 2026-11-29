@@ -1,0 +1,120 @@
+{
+  "slug": "google-review-report-manager-left",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "The manager who reported our Google review has left. How do we find its status?",
+  "description": "Find the right UK branch, use your own authorised Google Account and rebuild a missing review case record after a manager leaves.",
+  "category": "Policy and evidence",
+  "audience": "Incoming UK branch and practice managers",
+  "brief": 40,
+  "lead": "Start with the exact branch on Maps and a current account authorised to manage its Business Profile. Then look up the review in Google's Reviews Management Tool. If part of the record is missing, write down what you can verify before deciding whether anyone needs to report or appeal.",
+  "visual": {
+    "title": "Recover the review case",
+    "subtitle": "Match the branch, authorised account and latest decision.",
+    "alt": "A branch listing, an invitation for a new Business Profile manager and a case status record showing what can be verified."
+  },
+  "sections": [
+    {
+      "title": "Find the listing and restore the right access",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Save the public listing link and full branch address first. Use a work Google Account already linked to that profile, or ask an existing owner to invite your own account in People and access. Google gives owners and managers different permissions. An existing authorised owner can help with invitations and access changes."
+        },
+        {
+          "type": "table",
+          "caption": "Access problems and the route to check",
+          "headers": [
+            "What you find",
+            "Next step"
+          ],
+          "rows": [
+            [
+              "A current profile owner can sign in.",
+              "Ask them to invite the new manager’s own account. Confirm the invitation names the correct branch."
+            ],
+            [
+              "The former manager is still the primary owner.",
+              "Check Google’s transfer instructions. Where the primary owner can help, arrange a formal transfer. Google restricts certain ownership changes for newly added accounts during their first seven days."
+            ],
+            [
+              "Nobody in the current team can manage the verified profile.",
+              "Follow Google’s verified-profile ownership request instructions. Use the matching business location and profile type."
+            ],
+            [
+              "Several similar listings appear for different branches.",
+              "Use the public address and listing link before changing access or searching the review history."
+            ]
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s owner and manager instructions",
+          "href": "https://support.google.com/business/answer/3403100?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Rebuild one source of truth for the report",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Locate the exact review from its link in a ticket, an authorised company mailbox or a branch handover. If you have only a capture, record the branch, published wording and date visible so your team can try to match it.",
+            "Choose the correct business in the Reviews Management Tool and look for reported review status. Record what is displayed and the date you checked. Compare it with any authorised copy of a decision email.",
+            "If you cannot match the report, mark the status unknown and record which account and listing you checked. Ask a current owner or case contact what else can be verified. Have the business handle any mailbox access through its own approved process."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Check the report in Google’s free Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "A new branch lead finds the previous report",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional case · two branches with the same trading name",
+          "text": "A serviced office group in Glasgow changes branch managers. The handover contains a link to the city-centre Maps listing and a screenshot of a review. The new manager signs into their own work account and sees only the suburban branch. A company profile owner invites that account to manage the existing city-centre profile. The new manager then matches the review and records that Google’s report is pending."
+        },
+        {
+          "type": "p",
+          "text": "The manager logs who will check the status, which review it concerns, and where a company copy of the eventual decision should go. If an appeal option appears, the branch can now review the evidence against the exact status. Before paying anyone to help, the manager can show whether help is needed with access, the record or the policy concern."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google guidance on Business Profile owners and managers",
+      "url": "https://support.google.com/business/answer/3403100?hl=en-GB",
+      "note": "Explains account invitations, permissions and role restrictions."
+    },
+    {
+      "title": "Google’s primary ownership transfer instructions",
+      "url": "https://support.google.com/business/answer/3415281?hl=en-GB"
+    },
+    {
+      "title": "Google guidance on requesting Business Profile ownership",
+      "url": "https://support.google.com/business/answer/4566671?hl=en-GB"
+    },
+    {
+      "title": "Google Business Profile review reporting and appeals guidance",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains choosing an associated account and checking the review tool and appeal result."
+    }
+  ],
+  "next": {
+    "label": "Identify the available next step",
+    "href": "/guides/google-review-removal-appeal/",
+    "text": "Once the correct profile and review are confirmed, use the appeals guide to interpret the status or request help with a specific policy concern."
+  },
+  "related": [
+    "/blog/google-review-screenshot-no-link/",
+    "/blog/agency-google-review-removal-handover/",
+    "/blog/pending-google-review-report/"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "clinic-booking-agency-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A Private Clinic’s Google Review Mentions a Booking Agency. Who Handled the Appointment?",
+  "description": "Trace a private clinic complaint through booking, payment and care. See what a clinic can establish privately and when a specific Google review claim warrants assessment.",
+  "category": "Clinics and practices",
+  "audience": "Private clinic managers using external booking services",
+  "brief": 20,
+  "lead": "Split the review into the events it describes. A booking agency may send the confirmation, a separate company may take payment and the patient may still experience the clinic’s reception or care. That distinction helps you route the complaint and identify a specific claim worth checking.",
+  "visual": {
+    "title": "Who handled the appointment?",
+    "subtitle": "Trace the booking, payment and care separately.",
+    "alt": "Illustrated cards separate the work of a booking agency, payment handler and clinic, with the complaint attached to its relevant stage."
+  },
+  "sections": [
+    {
+      "title": "Start with the event the reviewer describes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Follow your public appointment link from the clinic’s Business Profile. Note which business appears on the first booking page, who promises to confirm or reschedule the slot and who is identified as providing care. An agent can manage booking and payment for a genuine clinic visit. Equally, similar clinic names or an outdated link can make a reviewer attribute a service to the wrong provider."
+        },
+        {
+          "type": "table",
+          "caption": "Appointment stages and the first question to ask",
+          "headers": [
+            "Stage",
+            "First check",
+            "Evidence to record privately"
+          ],
+          "rows": [
+            [
+              "Booking and confirmation",
+              "Who offered or confirmed the slot?",
+              "Current public booking page, then the sender and date in the approved system."
+            ],
+            [
+              "Payment and refund",
+              "Who took the payment or promised the refund?",
+              "Public payment terms and the payment handler recorded in the relevant system."
+            ],
+            [
+              "Arrival and care",
+              "Which location and provider delivered the service?",
+              "Public clinic address and provider information, then an authorised internal check where needed."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The public link is a starting point. A trading name on a statement can differ from the clinic brand and a booking link can change after the event. Record which fact the source supports, whether that fact applies to the date in the review, and what still needs confirmation."
+        }
+      ]
+    },
+    {
+      "title": "Check shared responsibility before assigning a route",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional split between booking and reception",
+          "text": "A Sheffield clinic reads a review saying a booking platform moved the appointment twice and reception refused entry after an arrival time changed. The clinic’s public site identifies the booking partner. An authorised manager checks the clinic’s record and finds that reception gave advice during a change. The booking history and the reception interaction need different checks. The clinic investigates the reception concern privately and asks the booking partner to check its messages. The reference to the booking partner gives no independent basis to challenge the whole review."
+        },
+        {
+          "type": "p",
+          "text": "Save one internal line per claim. Record the stage, the first team to check, the source and any uncertain hand-off. If you reply publicly, offer a private complaints route without confirming attendance, payment or treatment. The Care Quality Commission’s complaints guidance for England directs patients to the organisation that provided or paid for their care and explains the regulator’s own role. Check the relevant local process for services elsewhere in the UK."
+        },
+        {
+          "type": "p",
+          "text": "A broken or misdirected booking button is a profile issue. Google explains how to manage local business links, including third-party booking links. A review report concerns the content itself. Compare the exact passage with the public provider details and choose a report only where the evidence reasonably points to a policy issue."
+        },
+        {
+          "type": "link",
+          "label": "Manage booking links on Google Business Profile",
+          "href": "https://support.google.com/business/answer/6218037?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s review reporting criteria",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Use a small routing exercise to train the team",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The chart below groups six fictional appointment claims by who should check them first. It shows how a clinic can assign a next action without pre-judging who caused the problem. The ‘joint check’ row records a hand-off that needs both teams."
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "Worked study of six claims about a clinic booking",
+    "method": "This example uses six fictional review claims with one initial route each. Assign a claim to the team that controlled the action or holds the relevant record. Use joint check where the first useful check needs both booking and clinic records. Group the rows by route and count them to reproduce the chart. The totals describe only this fictional routing exercise.",
+    "unit": "Fictional claims by first team to check",
+    "series": [
+      {
+        "label": "Booking partner",
+        "value": 2
+      },
+      {
+        "label": "Payment handler",
+        "value": 1
+      },
+      {
+        "label": "Clinic",
+        "value": 2
+      },
+      {
+        "label": "Joint check",
+        "value": 1
+      }
+    ],
+    "headers": [
+      "Fictional claim",
+      "First check",
+      "Route"
+    ],
+    "rows": [
+      [
+        "The booking confirmation never arrived",
+        "See whether the booking platform sent the message",
+        "Booking partner"
+      ],
+      [
+        "The booking reminder listed a different time",
+        "Check the reminder and source of the slot shown",
+        "Booking partner"
+      ],
+      [
+        "The promised refund never appeared",
+        "Identify who collected and refunded the payment",
+        "Payment handler"
+      ],
+      [
+        "The front desk would not explain the delay",
+        "Check what reception was told and communicated",
+        "Clinic"
+      ],
+      [
+        "The consultation started late",
+        "Check the clinic appointment record privately",
+        "Clinic"
+      ],
+      [
+        "The booking platform confirmed a revised time that reception could not see",
+        "Compare the confirmation event with the clinic’s receipt of the change",
+        "Joint check"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Maps rules on genuine experiences and location relevance",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google’s local business and booking link guidance",
+      "url": "https://support.google.com/business/answer/6218037?hl=en-GB"
+    },
+    {
+      "title": "Google’s review reporting and appeals instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "Care Quality Commission guidance on complaints about a service or provider",
+      "url": "https://www.cqc.org.uk/contact-us/how-complain/complain-about-service-or-provider",
+      "note": "Applies to this regulator’s remit in England."
+    },
+    {
+      "title": "ICO guidance on data minimisation",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/"
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "Send the public review link, the clinic’s public booking link and the specific passage you dispute. Describe the booking hand-off without sharing case notes, receipts or patient details."
+  },
+  "related": [
+    "/blog/private-scan-clinic-companion-google-review/",
+    "/blog/private-gp-google-review-reply/",
+    "/guides/fake-google-reviews/"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "one-star-google-rating-no-text",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "Can a Business Challenge a One-Star Google Rating With No Written Review?",
+  "description": "A blank one-star Google rating can affect your average. See when independent evidence supports reporting it and how the impact varies by listing size.",
+  "category": "Policy and evidence",
+  "audience": "UK business owners managing a rating with no text",
+  "brief": 5,
+  "lead": "A one-star rating with no text can be reported when other evidence points to a Google policy violation. A blank comment gives you less detail to check against the policy. It does not establish that the rating is fake. Before paying for help, work out what you can show about the specific rating and the listing it sits on.",
+  "visual": {
+    "title": "A one-star rating with no text",
+    "subtitle": "Review score impact changes with listing size",
+    "alt": "Illustration of a one-star review with no comment next to a chart showing larger impact for listings with fewer ratings."
+  },
+  "sections": [
+    {
+      "title": "Start with the facts you can record",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Save the public link to the affected listing, the date you saw the rating and an individual review link or screenshot if you can get one. For a business with several locations, confirm the precise branch before looking for records. A mismatch with one branch’s appointment list says little if another branch handled the enquiry or the person dealt with staff by phone."
+        },
+        {
+          "type": "p",
+          "text": "Google’s policy covers fake engagement and conflicts of interest. A manager who can point to a public, relevant conflict has more to assess than a manager who has never seen the account name before. A short burst of low ratings can justify preserving links and times. It cannot tell you by itself whether any particular rating was fabricated."
+        },
+        {
+          "type": "p",
+          "text": "For historical context, Google reported blocking or removing 55 million policy-violating Maps reviews worldwide in 2020. Its February 2021 report combines blocks before publication and removals. It gives no separate figures for textless one-star ratings, so that total cannot estimate what happens to a business’s report about one."
+        }
+      ]
+    },
+    {
+      "title": "Model the change in the average before you decide",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google calculates the review score as an average of the published Google ratings for the place. The chart shows how adding a single one-star rating affects a fictional listing with a starting average of 4.60. The smallest listing moves by six-tenths of a point. The largest moves by less than two-hundredths."
+        },
+        {
+          "type": "p",
+          "text": "For example, a location with 20 ratings starts with 92 total stars. One more one-star rating makes that 93 stars divided by 21, or 4.429 to three decimal places. The resulting drop is about 0.171 points. These are exact means rounded for the table. The figure a customer sees depends on the display precision and when the visible score refreshes."
+        },
+        {
+          "type": "p",
+          "text": "The arithmetic can help a branch manager understand why a few reviews feel disproportionately important. A larger impact on the average supplies no evidence about the reviewer’s experience or whether the review is eligible for removal."
+        }
+      ]
+    },
+    {
+      "title": "Decide whether to report, monitor or request help",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Suppose a fictional independent bike repair shop has five ratings and receives a one-star rating with no text. It cannot connect the public profile name to a service record and sees no other unusual activity. The shop records the rating and checks whether a customer may have dealt with another member of staff. It has no concrete policy theory to put in a removal report."
+        },
+        {
+          "type": "p",
+          "text": "If another business has a direct demand tied to the rating, Google has a dedicated merchant extortion route. If it can document a different potential breach, the owner can use Google’s free reporting tool. A free ReviewResolve assessment is most useful when you can identify a UK listing, the rating in question and the particular fact or pattern you would like us to assess."
+        },
+        {
+          "type": "link",
+          "label": "Read the evidence guide for suspected fake reviews",
+          "href": "/guides/fake-google-reviews/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google’s explanation of review scores",
+      "url": "https://support.google.com/business/answer/4801187?hl=en-GB"
+    },
+    {
+      "title": "Google Maps policy on genuine experiences and conflicts",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google’s review-reporting instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "Google Maps moderation report covering 2020",
+      "url": "https://blog.google/products-and-platforms/products/maps/google-maps-101-how-we-tackle-fake-and-fraudulent-contributed-content/",
+      "note": "Published 18 February 2021. Worldwide Maps moderation activity."
+    },
+    {
+      "title": "Google’s merchant extortion guidance",
+      "url": "https://support.google.com/business/answer/16404809?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Check which reviews you can challenge",
+    "href": "/guides/fake-google-reviews/",
+    "text": "Use the evidence guide to identify a specific policy concern. If the rating is linked to a concrete fact you can share, the guide leads to a free assessment."
+  },
+  "related": [
+    "/blog/google-review-extortion-evidence/",
+    "/guides/fake-google-reviews/",
+    "/guides/google-review-removal-appeal/"
+  ],
+  "study": {
+    "title": "One new one-star rating has a bigger effect on a smaller listing",
+    "unit": "Drop in the mean score after one new one-star rating (star points)",
+    "method": "The original scenarios use four synthetic counts with an exact starting average of 4.60. Each count has a possible whole-number star total. To reproduce a row, add one to the starting star total, divide by the starting count plus one, and subtract the new mean from 4.60. Chart values and means are rounded to three decimal places. The change measures the effect of one new rating under the same assumptions for each listing.",
+    "series": [
+      {
+        "label": "5 existing ratings",
+        "value": 0.6
+      },
+      {
+        "label": "20 existing ratings",
+        "value": 0.171
+      },
+      {
+        "label": "50 existing ratings",
+        "value": 0.071
+      },
+      {
+        "label": "200 existing ratings",
+        "value": 0.018
+      }
+    ],
+    "headers": [
+      "Starting count",
+      "Starting star total",
+      "Starting mean",
+      "New star total",
+      "New count",
+      "New mean",
+      "Drop in star points"
+    ],
+    "rows": [
+      [
+        "5",
+        "23",
+        "4.60",
+        "24",
+        "6",
+        "4.000",
+        "0.600"
+      ],
+      [
+        "20",
+        "92",
+        "4.60",
+        "93",
+        "21",
+        "4.429",
+        "0.171"
+      ],
+      [
+        "50",
+        "230",
+        "4.60",
+        "231",
+        "51",
+        "4.529",
+        "0.071"
+      ],
+      [
+        "200",
+        "920",
+        "4.60",
+        "921",
+        "201",
+        "4.582",
+        "0.018"
+      ]
+    ]
+  }
+}

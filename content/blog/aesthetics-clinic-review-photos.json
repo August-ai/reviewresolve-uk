@@ -1,0 +1,125 @@
+{
+  "slug": "aesthetics-clinic-review-photos",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A Google Review Includes Before-and-After Photos. What Can an Aesthetics Clinic Report?",
+  "description": "Find the right Google route for a review photo or caption, identify the privacy concern and prepare a clinic handover without circulating the image.",
+  "category": "Clinics and practices",
+  "audience": "Aesthetics clinic owners and managers",
+  "brief": 12,
+  "lead": "Check who or what appears in the photograph, then find where Google displays it. The written review and the photo can raise different issues, so record them as separate items before reporting either one.",
+  "visual": {
+    "title": "Review photos and captions",
+    "subtitle": "Report the item that raises the concern",
+    "alt": "A two-star review with redacted before-and-after photo placeholders. Separate the caption from the photos when deciding what to report."
+  },
+  "sections": [
+    {
+      "title": "Check the image, the written review and who uploaded each one",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the review on the clinic’s listing. Note whether the picture sits in the review, opens as individually selectable media, or was uploaded by the clinic itself. If the clinic uploaded the image, check its own upload controls and internal records. For customer-uploaded media, open the specific item when possible and use Google’s photo report option. Record any issue in the text separately and use the review reporting route for that issue."
+        },
+        {
+          "type": "p",
+          "text": "Look for facts that can be stated without redistributing the picture. For example, a second person may be visible in a reflection, a treatment document may be readable at the edge of a frame, or the image may be from a different branch. A customer might also share a photo of themself and describe their own experience. The mere presence of a before-and-after comparison does not establish a violation. Check the exact identifying detail or other relevant rule before choosing a report reason."
+        }
+      ]
+    },
+    {
+      "title": "Fictional example with three different outcomes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "An aesthetics clinic sees a two-star review about delays. The review has two photographs. The first shows the author’s own face, as far as the clinic can tell. In the second, the corner of a document shows another person's details. The manager flags the document using a brief locator. A description of the exact image and area is easier for a moderator to check."
+        },
+        {
+          "type": "table",
+          "caption": "Separate the report decisions in the fictional example",
+          "headers": [
+            "Item",
+            "What to check",
+            "Route in this example"
+          ],
+          "rows": [
+            [
+              "Author’s own comparison photo",
+              "Is another person, private record or separate violation visible?",
+              "No report on the available facts"
+            ],
+            [
+              "Second image with the document",
+              "Exactly where the private information can be seen",
+              "Google photo report, if the item can be selected"
+            ],
+            [
+              "Review text about the delay",
+              "Does a separate passage raise a policy issue?",
+              "Clinic feedback process"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Neutral report locator",
+          "text": "Second image, lower edge. Identifying details can be read on a document in that area. The accompanying review describes a delay and makes no reference to the person shown on the document."
+        }
+      ]
+    },
+    {
+      "title": "Send the smallest useful report",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For a selectable customer photo, Google’s Business Profile instructions point to the Photos area, the individual image and the Report a problem control. On the Maps app the control appears under the photo’s menu. Google provides privacy and relevance among the example reporting reasons. When the photo cannot be selected separately, keep the original review reference and use the reporting options available for that item. State which picture and area caused concern, so the person reviewing the report can locate it."
+        },
+        {
+          "type": "p",
+          "text": "Keep an internal note of the listing, capture time, first or second image, location of the issue and action taken. Keep patient documents and identifiable copies in the clinic’s approved internal process. Sending multiple reports for the same item can delay photographic review, according to Google."
+        },
+        {
+          "type": "link",
+          "label": "Use Google’s customer photo and video reporting instructions",
+          "href": "https://support.google.com/business/answer/6130451?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "When an assessment can help",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If the caption also identifies another person or makes claims about a service offered at a different clinic, a text review may warrant its own assessment. Start with the public business listing, a short description of what concerns you and the status of any Google report. Leave out clinical images, treatment records and identifiable details. An assessment can help identify which part of a case needs attention and whether the review itself has a plausible reporting basis."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google’s route for reporting customer photos and videos",
+      "url": "https://support.google.com/business/answer/6130451?hl=en-GB"
+    },
+    {
+      "title": "Google Maps policy on privacy in imagery",
+      "url": "https://support.google.com/contributionpolicy/answer/7401426?hl=en-GB"
+    },
+    {
+      "title": "Google’s review reporting instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "Google’s instructions for managing photos uploaded to your Business Profile",
+      "url": "https://support.google.com/business/answer/6103862?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Ask about the written review",
+    "href": "/#assessment",
+    "text": "If the caption or surrounding review raises a separate concern, send the public clinic listing and the reporting status for a free initial assessment."
+  },
+  "related": [
+    "/blog/dental-review-patient-information/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

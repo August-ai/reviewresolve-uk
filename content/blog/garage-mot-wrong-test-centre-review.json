@@ -1,0 +1,132 @@
+{
+  "slug": "garage-mot-wrong-test-centre-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 26,
+  "title": "A Google review blames your garage for an MOT elsewhere. What can you verify?",
+  "description": "Compare the garage, MOT centre and services actually supplied. Find evidence for a wrong-location Google review without sharing vehicle or customer records.",
+  "category": "UK business sectors",
+  "audience": "Independent garage and service centre owners",
+  "lead": "Find out which site ran the MOT and what your garage actually did for the customer. A different testing address can help explain a mistaken review. If your team booked the test or carried out repairs, the customer may still have a genuine experience of your business to describe.",
+  "visual": {
+    "title": "Which MOT centre?",
+    "subtitle": "Compare the garage and the testing address",
+    "alt": "A one-star MOT review above three cards that distinguish the drop-off garage, the actual testing station and the listing named in the review."
+  },
+  "sections": [
+    {
+      "title": "Identify the garage, test station and service",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Capture the Google review link and the business address on which it appears. Then note exactly which job the reviewer is talking about. Separate booking a test, running the official test, transporting a vehicle and carrying out repairs. They may involve several businesses. Compare the locations named in the review with the public addresses and advertised services of each relevant business."
+        },
+        {
+          "type": "p",
+          "text": "For England, Scotland and Wales, compare the test station’s name, address and vehicle classes with the DVSA’s active MOT test station list. The DVSA updates it periodically, so a current entry or omission is evidence about the register at the last update. Check the date before using it to explain a past appointment. For a Northern Ireland case, use the DVA test-centre directory on nidirect. It lists locations and the types of testing conducted at each centre."
+        },
+        {
+          "type": "link",
+          "label": "Check the DVSA list for Great Britain",
+          "href": "https://www.gov.uk/government/publications/active-mot-test-stations"
+        },
+        {
+          "type": "link",
+          "label": "Check DVA test centre locations in Northern Ireland",
+          "href": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres"
+        }
+      ]
+    },
+    {
+      "title": "Check whether the review describes your role",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Different MOT arrangements and what to verify",
+          "headers": [
+            "Review claim",
+            "Check first",
+            "What to do with the result"
+          ],
+          "rows": [
+            [
+              "The garage failed my vehicle at its test centre.",
+              "Whether the named test site matches the Google listing and whether your garage operates there.",
+              "Consider reporting a clearly documented wrong location."
+            ],
+            [
+              "The garage sent the vehicle somewhere else for a test and was late returning it.",
+              "Whether your team booked or transported the vehicle.",
+              "Investigate the booking or collection complaint as feedback about your service."
+            ],
+            [
+              "Staff quoted me for unnecessary repairs after the failure.",
+              "Which business quoted for repairs and what contact the reviewer describes.",
+              "Check the repair relationship separately from who ran the test."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fictional example · a service branch and a test centre",
+          "text": "A review appears on a Cardiff service branch’s listing. It says the reviewer waited beside the inspection lane at a test station across town and identifies that station by street. The listed branch repairs cars. Its public details and the DVSA list show two different addresses. The manager checks whether their branch arranged the test or did any repairs, then describes the exact location discrepancy. If the reviewer also dealt with the branch, the manager acknowledges that interaction in the case notes."
+        }
+      ]
+    },
+    {
+      "title": "Share the smallest useful packet first",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use the two public business links, the date range mentioned in the review and a brief statement of why the named test location appears to differ. A testing log may help you check your own work, but keep registration marks, test numbers, invoices and vehicle or customer identifiers within the authorised business process. A case about where a review belongs does not require the customer’s full MOT record in an initial enquiry."
+        },
+        {
+          "type": "p",
+          "text": "Inform the customer privately if the issue is a service complaint your garage can help with. A dispute about the MOT result itself has its own official process. If the concern is how the review represents the location or business, use the relevant Google reporting route. The official listing and address evidence may support a report, and Google decides whether its policy applies."
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s review reporting guidance",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Google sets its rules for genuine experiences and contributions about a specific place."
+    },
+    {
+      "title": "Google Business Profile review reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains the report and appeal routes for reviews left on Google."
+    },
+    {
+      "title": "DVSA active MOT test stations for England, Scotland and Wales",
+      "url": "https://www.gov.uk/government/publications/active-mot-test-stations",
+      "note": "Contains station names, addresses and vehicle classes, with update dates."
+    },
+    {
+      "title": "DVA driving and vehicle test centres in Northern Ireland",
+      "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+      "note": "Lists Northern Ireland locations and test types."
+    },
+    {
+      "title": "GOV.UK guidance for MOT test-result appeals in Great Britain",
+      "url": "https://www.gov.uk/getting-an-mot/problems-with-your-test-result",
+      "note": "The MOT test-result process is separate from asking Google to assess a review."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment",
+    "href": "/#assessment",
+    "text": "Send the public review and testing location links and explain which part of the review identifies another site. We can assess the policy concern using those details."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/blog/google-review-quote-only/",
+    "/blog/multi-location-google-review-removal/"
+  ]
+}

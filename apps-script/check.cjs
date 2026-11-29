@@ -2,6 +2,7 @@ const assert = require('node:assert/strict');
 const { createHash, webcrypto } = require('node:crypto');
 const { readFileSync } = require('node:fs');
 const path = require('node:path');
+const { isDate } = require('node:util').types;
 const vm = require('node:vm');
 
 const source = readFileSync(path.join(__dirname, 'Code.gs'), 'utf8');
@@ -9,7 +10,9 @@ const properties = new Map();
 const cache = new Map();
 const rows = [];
 const timestampNotes = new Map();
+const timestampFormats = new Map();
 let sheetExists = false;
+let sheetTimeZone = 'Europe/London';
 let canLock = true;
 let locked = false;
 let failWrite = false;
@@ -45,6 +48,13 @@ const sheet = {
         timestampNotes.set(row, note);
         flushed = false;
       },
+      setNumberFormat(format) {
+        assert.equal(column, 1);
+        assert.equal(length, 1);
+        assert.equal(columns, 1);
+        timestampFormats.set(row, format);
+        flushed = false;
+      },
       setValues(values) {
         assert.equal(column, 1);
         assert.equal(length, 1);
@@ -65,6 +75,7 @@ const sheet = {
 };
 const spreadsheet = {
   getId: () => 'mock-spreadsheet',
+  setSpreadsheetTimeZone: timeZone => { sheetTimeZone = timeZone; },
   getSheetByName: name => name === 'Leads' && sheetExists ? sheet : null,
   insertSheet(name) {
     assert.equal(name, 'Leads');
@@ -132,7 +143,7 @@ const payload = {
   email_address: 'jamie@example.invalid',
   phone_number: '+44 7700 900123',
   review_count: '2',
-  review_url: 'https://maps.app.goo.gl/example',
+  review_url: 'Example Store, 10 High Street, Brighton',
   concern_category: 'Off-topic content',
   review_links: 'https://maps.app.goo.gl/example-one\nhttps://maps.app.goo.gl/example-two',
   reason: 'First line\nSecond line',
@@ -154,12 +165,17 @@ context.setupReviewResolve();
 assert.equal(properties.get('REVIEWRESOLVE_SPREADSHEET_ID'), 'mock-spreadsheet');
 assert.deepEqual(rows[0], headers);
 assert.equal(rows.length, 1);
+assert.equal(sheetTimeZone, 'America/Toronto');
+assert.equal(JSON.parse(readFileSync(path.join(__dirname, 'appsscript.json'), 'utf8')).timeZone, sheetTimeZone);
+const torontoTime = new Intl.DateTimeFormat('en-GB', { timeZone: sheetTimeZone, timeStyle: 'medium', hourCycle: 'h23' });
+assert.equal(torontoTime.format(new Date('2026-01-15T12:00:00Z')), '07:00:00');
+assert.equal(torontoTime.format(new Date('2026-07-15T12:00:00Z')), '08:00:00');
 
 for (const invalid of [
   { request_id: 'not-a-uuid' }, { full_name: ' ' }, { business_name: ' ' },
   { email_address: 'not-an-address' }, { review_count: '51' }, { review_count: '1.5' },
   { review_count: '0' }, { website: 'spam' }, { reason: 'a'.repeat(5001) },
-  { review_url: 'javascript:alert(1)' }, { concern_category: 'Unknown category' }
+  { review_url: 'a'.repeat(2001) }, { review_url: 'First line\nSecond line' }, { concern_category: 'Unknown category' }
 ]) assert.deepEqual(post({ ...payload, ...invalid }), { result: 'error', code: 'invalid_input' });
 assert.deepEqual(post(payload, 'application/json'), { result: 'error', code: 'invalid_input' });
 assert.equal(rows.length, 1);
@@ -168,7 +184,8 @@ const success = { result: 'success', reference: payload.request_id };
 assert.deepEqual(post(payload), success);
 assert.ok(flushed && !locked);
 assert.equal(timestampNotes.get(2), payload.request_id);
-assert.equal(new Date(rows[1][0]).toISOString(), rows[1][0]);
+assert.ok(isDate(rows[1][0]) && Number.isFinite(rows[1][0].getTime()));
+assert.equal(timestampFormats.get(2), 'yyyy-mm-dd hh:mm:ss');
 assert.deepEqual(rows[1].slice(1), [
   'Google review removal · 2 reviews', payload.full_name, "'=Example Store", payload.email_address,
   payload.review_url, payload.review_links, payload.reason
@@ -187,9 +204,10 @@ assert.equal(rows.length, 2);
 assert.equal(maxRows, 3);
 assert.equal(timestampNotes.get(3), other.request_id);
 failWrite = false;
-assert.deepEqual(post({ ...other, review_count: '1' }), { result: 'success', reference: other.request_id });
+assert.deepEqual(post({ ...other, review_count: '1', review_url: '=1+1' }), { result: 'success', reference: other.request_id });
 assert.equal(rows.length, 3);
 assert.equal(rows[2][1], 'Google review removal · 1 review');
+assert.equal(rows[2][5], "'=1+1");
 assert.deepEqual(post(other), { result: 'success', reference: other.request_id });
 assert.equal(rows.length, 3);
 cache.clear();

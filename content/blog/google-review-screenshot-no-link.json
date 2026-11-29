@@ -1,0 +1,122 @@
+{
+  "slug": "google-review-screenshot-no-link",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "We Have a Screenshot of a Google Review but No Link. Is It Enough to Request an Assessment?",
+  "description": "Find the right Google review from a screenshot, check whether it is still visible, and send the minimum information needed for a UK business assessment.",
+  "category": "Policy and evidence",
+  "audience": "UK owners with a screenshot and an incomplete review reference",
+  "brief": 50,
+  "lead": "A screenshot is enough to begin an enquiry when you can name the business, identify the location and describe the specific review. A public link to the live item makes it easier to confirm the case. Keep the screenshot for your own records and take a moment to establish whether it shows the right listing and the current version.",
+  "visual": {
+    "title": "From screenshot to review link",
+    "subtitle": "Find the branch, then match the actual review.",
+    "alt": "A cropped one-star review card without a link alongside a branch-matching step and possible results for a live review or a missing review."
+  },
+  "sections": [
+    {
+      "title": "Use the screenshot to find the listing and the post",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Ask whoever captured it for the business name as shown on Google, the branch address or postcode and the day they took the screenshot. The date within the review is a separate clue.",
+            "Open the correct listing in Google Maps or Business Profile. Look for the star rating and a short stretch of distinctive, non-sensitive wording. Search within the listing’s reviews where that option is available. If the screenshot shows stars without text, rely on the branch, observed date and any other context you can verify.",
+            "Confirm that what you find matches the screenshot. Use the individual review’s share or copy action if your interface offers it. Open the link again to check what it leads to. A listing link still helps when the review-specific link is unavailable."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Use Google’s instructions for finding and reading Maps reviews",
+          "href": "https://support.google.com/maps/answer/6230175?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Record what happens if you cannot find it",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "What to send based on what you can verify",
+          "headers": [
+            "What you have",
+            "Best next reference",
+            "What it tells us"
+          ],
+          "rows": [
+            [
+              "A live, clearly identifiable review",
+              "The individual review link and affected branch.",
+              "Shows the current post and where it appeared."
+            ],
+            [
+              "The correct listing with a plausible match",
+              "Public listing link or branch name and postcode, star rating, observation date and a short identifier.",
+              "Lets someone attempt to find the item while preserving uncertainty."
+            ],
+            [
+              "A screenshot, and the review currently does not appear",
+              "Branch and date checked, plus whether the review had already been reported and the tool’s current status.",
+              "Distinguishes a missing item from a confirmed Google decision."
+            ],
+            [
+              "A screenshot with stars only and no listing clues",
+              "Ask the sender which business and branch they saw.",
+              "Prevents an enquiry about the wrong listing."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Google says reviews can be delayed, for example after a Business Profile merge. The review may also have been edited since the screenshot was taken. If you already reported it, check the existing record in Google’s Reviews Management Tool. A screenshot records what someone saw at a certain time. A status or decision can explain what has happened since."
+        }
+      ]
+    },
+    {
+      "title": "A worked example for the assessment form",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · a supplier forwards a cropped review",
+          "text": "An independent kitchen showroom in Swansea receives a cropped one-star review that mentions a weekend warehouse collection. The shop has two listings. The manager confirms which branch was shown in Google and finds its public listing, but cannot confirm a live match. They keep the original screenshot and send the branch location, the rating, the capture date and one sentence about why the location mentioned appears to be a different business."
+        },
+        {
+          "type": "p",
+          "text": "Enter the listing or your UK location in the business-details field. Add a short description and any earlier report status in Additional context. Keep names, phone numbers and other private information from the image out of the form. If Google shows an existing report, send the status and the public review link if you can find it."
+        },
+        {
+          "type": "link",
+          "label": "Check an existing report with Google",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps Help — find, read and report reviews",
+      "url": "https://support.google.com/maps/answer/6230175?hl=en-GB",
+      "note": "Explains where reviews appear and how editing can change the date on display."
+    },
+    {
+      "title": "Google Business Profile Help — missing or delayed reviews",
+      "url": "https://support.google.com/business/answer/10313341?hl=en-GB",
+      "note": "Explains some reasons a review may be unavailable on Search or Maps."
+    },
+    {
+      "title": "Google Business Profile Help — report and check review status",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains how to check what happened after you reported the review."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment with the details you have",
+    "href": "/#assessment",
+    "text": "Send the UK business name and branch, the review link if available, and a short description of the suspected policy concern. Mention if you’ve lost sight of the review or if Google has already made a decision."
+  },
+  "related": [
+    "/blog/google-review-disappeared-came-back/",
+    "/blog/one-star-google-rating-no-text/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

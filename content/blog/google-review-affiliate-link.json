@@ -1,0 +1,122 @@
+{
+  "slug": "google-review-affiliate-link",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A customer’s Google review contains an affiliate link. When is it promotional?",
+  "description": "Assess a product mention, referral code or sales link in a Google review and report the passage that raises a policy concern.",
+  "category": "Policy and evidence",
+  "audience": "UK retailers, showroom teams and service businesses",
+  "brief": 42,
+  "lead": "Look at what the reviewer is asking readers to do. Naming the model they bought can help describe a genuine visit. Asking readers to buy from another site with a referral code raises a different concern. Google’s advertising and solicitation policy also lists links to other websites in user reviews, so you can describe the link without claiming the reviewer earned a commission.",
+  "visual": {
+    "title": "Review or sales pitch?",
+    "subtitle": "A product mention and a referral offer need different checks.",
+    "alt": "Mock review cards compare feedback about a purchased product with a sales pitch containing a referral link and promotional code."
+  },
+  "sections": [
+    {
+      "title": "Read the line around the link",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Record the part of the review that points readers elsewhere and any nearby call to buy, book or use a code. A page address with a long string of parameters can be tracking for many reasons. If all you can see is the link, tell Google it is a link. If there is also a discount offer or an instruction to buy from the reviewer, record those visible facts."
+        },
+        {
+          "type": "table",
+          "caption": "Choose the fact you can actually support",
+          "headers": [
+            "What the review contains",
+            "What the facts show",
+            "A sensible next step"
+          ],
+          "rows": [
+            [
+              "“I tried the Oak desk in the showroom.”",
+              "A named product and a claimed experience at the shop.",
+              "Check the claim as ordinary customer feedback if there is no separate policy concern."
+            ],
+            [
+              "“Here is the manufacturer page for the model I bought.”",
+              "An external link with an apparent reference purpose. The review itself may still describe a genuine purchase.",
+              "If reporting, use the external link rule accurately. Establish a paid relationship separately, for example from a commission disclosure."
+            ],
+            [
+              "“Buy from my shop with this link and use my code.”",
+              "The post contains a purchase instruction, a destination and a promotional code.",
+              "Record that passage and the destination as shown. Assess the promotional content and the external link."
+            ],
+            [
+              "“I earn a commission if you purchase here.”",
+              "The author discloses a financial relationship with the linked purchase.",
+              "Record the disclosure as part of the facts. Google still applies its own rules to the review."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The UK Advertising Standards Authority describes affiliate marketing as marketing in which an affiliate can be rewarded for the interest or sales their links generate. This can help you interpret an explicit commission disclosure. Google’s review process applies its own content policy regardless of how an advertisement is labelled."
+        }
+      ]
+    },
+    {
+      "title": "Preserve the evidence on the listing",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Save the review’s own link and the destination advertised inside it. Add the Google Business Profile and the line that uses the referral link or code.",
+            "If you can see where the link points, record the displayed domain. Separate what the text shows from assumptions about who controls the site or gets paid.",
+            "File a report through Google for the specific review if the evidence supports it. Keep the report status and any later edit with your case notes."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s guide to reporting an inappropriate review",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "A genuine product comment with a sales instruction",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional case · a review of a bicycle shop test ride",
+          "text": "The review explains that a staff member adjusted a test bicycle. It then asks readers to order a bicycle from a different seller using the author’s code. The manager records the promotional line and referral link. They keep the test ride in the case note as a genuine experience the report need not dispute."
+        },
+        {
+          "type": "p",
+          "text": "If the author later edits the review to remove the link and sales pitch, check what remains on the listing before deciding what action is still useful. A product name and a description of the test ride need a different assessment from the earlier version."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "See advertising and solicitation and the rules for links in user reviews."
+    },
+    {
+      "title": "Google review reporting and appeal guidance",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains reporting, status checks and eligible appeals."
+    },
+    {
+      "title": "ASA and CAP guidance on online affiliate marketing",
+      "url": "https://www.asa.org.uk/advice-online/affiliate-marketing.html",
+      "note": "Explains affiliate marketing and recognition of associated advertising in the UK."
+    }
+  ],
+  "next": {
+    "label": "Check the review against Google’s policy",
+    "href": "/guides/fake-google-reviews/",
+    "text": "If a review appears to direct readers to a sale, use the guide to check the relevant rule and work out what evidence would support an assessment."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/blog/promotional-spam-google-reviews-across-businesses/",
+    "/blog/google-review-quote-only/",
+    "/blog/google-review-screenshot-no-link/"
+  ]
+}

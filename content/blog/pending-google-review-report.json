@@ -1,0 +1,127 @@
+{
+  "slug": "pending-google-review-report",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "Google says our review report is pending. Is it worth paying for help?",
+  "description": "Check a pending Google review report for free. Decide whether to wait for Google's decision or commission specific evidence work before it arrives.",
+  "category": "Hiring and pricing",
+  "audience": "UK owners awaiting a Google review decision",
+  "brief": 33,
+  "lead": "If Google shows that a review report is pending, it has yet to evaluate the report and issue a decision. Check the exact review in Google's free tool. Only pay for work at this stage if you can name an evidence gap or a defined task that is worth handling now.",
+  "visual": {
+    "title": "The report is pending",
+    "subtitle": "Check the status first. Decide what preparation is worth doing.",
+    "alt": "A pending Google review report card beside separate steps for monitoring its status, preparing useful evidence and checking the eventual decision."
+  },
+  "sections": [
+    {
+      "title": "Check the exact item and put one person in charge",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the Reviews Management Tool with a Google Account associated with the correct Business Profile. Select the business or branch and look at previously reported reviews. Google's pending status means it has received the flag and has yet to evaluate it. Save the public review link, branch, date reported if known, reason selected and the date you checked. One person can own the next check so colleagues and agencies work from the same record."
+        },
+        {
+          "type": "link",
+          "label": "Check the status in Google’s free Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Decide whether there is a job worth paying for",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Choices while the original report is pending",
+          "headers": [
+            "What you know",
+            "Next step",
+            "Where paid help can add value"
+          ],
+          "rows": [
+            [
+              "The original report addresses a clear concern and the evidence is already saved.",
+              "Monitor the existing status. Set a reminder for the named case owner.",
+              "A fee for a second routine status check adds little."
+            ],
+            [
+              "A possible policy breach depends on a fact you have yet to verify.",
+              "Identify the missing fact. Save the public review and current wording now.",
+              "Consider a scoped evidence check if you need help establishing the difference between two branches or services."
+            ],
+            [
+              "The report was prompted by a low rating or disagreement with the customer.",
+              "Check whether any other factual concern matches Google’s policy. Handle ordinary service feedback with your usual process.",
+              "Ask for an assessment if you can point to a specific policy concern."
+            ],
+            [
+              "Someone has demanded money, goods or services to remove negative reviews.",
+              "Save the demand and affected review links. Follow Google’s merchant extortion reporting instructions.",
+              "Use the dedicated Google route promptly. Seek outside help separately if there is evidence to organise."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A paid scope can produce a short policy analysis, a set of public evidence links or a draft for an eligible appeal if Google later offers one. Ask which of those you would actually receive. Google controls the timing and result, and its reporting and status tool is free. Set a budget for a defined deliverable before committing."
+        }
+      ]
+    },
+    {
+      "title": "A pending case at a kitchen showroom",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional case · one useful check",
+          "text": "A Leeds kitchen showroom reports a review saying it missed a home installation. The review is still pending. The manager has a public service page saying this branch supplies kitchen units, but is unsure whether a partner arranged the installation. The manager asks the operations team for a simple record of who offered that service. That factual check is more useful than paying someone merely to see the same pending status."
+        },
+        {
+          "type": "p",
+          "text": "If the partner acted for the showroom, the report may need a different interpretation. If public information clearly identifies another business, the manager can preserve links and dates for an eligible appeal or a scoped assessment. They leave the original status in the case record until Google changes it."
+        }
+      ]
+    },
+    {
+      "title": "Match the next action to the decision",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If Google finds no policy violation, check whether it offers the one-time appeal and decide what evidence would improve it. If an appeal has already been escalated, check the relevant email for its outcome. Keep the review link and dated status together. If there is no actionable evidence, the useful next step may simply be recording what happened and moving on."
+        },
+        {
+          "type": "link",
+          "label": "Read the next steps after a Google review decision",
+          "href": "/guides/google-review-removal-appeal/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile Help · review reports and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Defines the pending and later statuses and explains the eligible one-time appeal."
+    },
+    {
+      "title": "Google Maps content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Helps identify which specific review facts could raise a policy concern."
+    },
+    {
+      "title": "Google’s merchant extortion guidance",
+      "url": "https://support.google.com/business/answer/16404809?hl=en-GB",
+      "note": "Gives a dedicated route for demands connected to negative reviews."
+    }
+  ],
+  "next": {
+    "label": "Request a free evidence assessment",
+    "href": "/#assessment",
+    "text": "Send the public review link, the current status and the unanswered question you need help investigating. Keep records with personal details private."
+  },
+  "related": [
+    "/guides/google-review-removal-appeal/",
+    "/blog/agency-google-review-removal-handover/",
+    "/google-review-removal-cost/"
+  ]
+}

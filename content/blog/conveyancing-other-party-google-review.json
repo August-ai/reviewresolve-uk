@@ -1,0 +1,115 @@
+{
+  "slug": "conveyancing-other-party-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 25,
+  "title": "Someone on the other side of a conveyancing transaction reviewed our firm. Can we challenge it?",
+  "description": "Check whether a conveyancing review describes direct contact or claims a client role. Use a confidential workflow and decide whether a Google report is appropriate.",
+  "category": "UK business sectors",
+  "audience": "SRA-regulated conveyancing teams in England and Wales",
+  "lead": "Read the review as a description of what happened, then check what role the author claims. A buyer or seller may have interacted with the other side’s firm even if they never instructed it. A review that claims the firm acted for the writer can raise a separate question if the context supports a specific misrepresentation.",
+  "visual": {
+    "title": "Client or other party?",
+    "subtitle": "Separate direct contact from the role claimed",
+    "alt": "A one-star conveyancing review above cards comparing direct contact with the firm and a claim that the firm acted for the reviewer."
+  },
+  "sections": [
+    {
+      "title": "Classify the statements one at a time",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Start with the public review link, the exact wording and the branch profile on which it appears. Ask the team whether the author is describing direct contact, repeating what an intermediary said, or claiming to have instructed the firm. A search that finds no instruction under the display name leaves open a phone call, an email or contact with another member of the team."
+        },
+        {
+          "type": "table",
+          "caption": "Three review claims and the first question to resolve",
+          "headers": [
+            "What the post says",
+            "Question for the firm",
+            "What may follow"
+          ],
+          "rows": [
+            [
+              "The firm never returned my call.",
+              "Did the writer try to reach the team directly?",
+              "Treat plausible contact as feedback about communication."
+            ],
+            [
+              "I instructed and paid this firm.",
+              "Does the wording clearly assert a client relationship with this firm? Can the firm substantiate a discrepancy appropriately?",
+              "Consider a specific misrepresentation report after internal review."
+            ],
+            [
+              "My purchase was delayed because their team was slow.",
+              "What did the author experience directly and what came from their own representative?",
+              "Avoid assumptions about the reviewer’s role or the cause of the delay. Look for an identifiable policy issue."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Keep the matter file inside the practice",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example at a conveyancing practice",
+          "text": "A practice receives a review whose author says they instructed the firm and received poor updates. The practice manager can identify direct contact from its enquiry log. The post does not say enough about the alleged instruction to distinguish the practice from a similarly named firm. The manager keeps the role unresolved and asks the appropriate partner to check the matter privately before deciding whether to make a report."
+        },
+        {
+          "type": "p",
+          "text": "The SRA’s confidentiality guidance applies to the affairs of current and former clients. Its online reviews guidance also asks firms to respond professionally and protect confidential and privileged information. Start with a neutral public reply, if the practice chooses to respond. ‘Please contact our practice manager if you would like us to look into the concern’ invites follow-up without confirming a transaction or the role of either party."
+        },
+        {
+          "type": "p",
+          "text": "For a report or an initial assessment, use a public review reference and a description of the concern the practice can share. Keep names, property addresses, chain information, contracts, case correspondence and internal checks in the firm’s usual systems. If the practice believes further context is needed, let its responsible person decide what it can disclose before sending anything."
+        }
+      ]
+    },
+    {
+      "title": "Choose a report for a specific policy concern",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google distinguishes negative feedback from content that breaches its policy. If a sentence appears to misrepresent who provided the service, explain that concern precisely and record what the firm can show. If the only evidence is that the reviewer was on the other side of the transaction, address any service issue through the practice’s appropriate procedure first."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s review reporting and appeals guidance",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "SRA guidance on engaging with online reviews",
+      "url": "https://www.sra.org.uk/solicitors/resources/fees/engaging-online-reviews/",
+      "note": "Gives guidance for regulated solicitors and firms on professional responses and confidentiality."
+    },
+    {
+      "title": "SRA guidance on confidentiality of client information",
+      "url": "https://www.sra.org.uk/solicitors/guidance/confidentiality-client-information/",
+      "note": "Explains duties concerning current and former clients."
+    },
+    {
+      "title": "Google Maps policy on genuine experiences and misrepresentation",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google Business Profile review reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "Send the public link and describe the specific policy concern in general terms. Keep matter records, client and other-party identities, and privileged details in the practice."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/blog/google-review-quote-only/",
+    "/blog/google-review-appeals-evidence-per-review/"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "slug": "google-review-refund-threat",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A reviewer wants a refund and threatens more Google reviews. What should you do?",
+  "description": "Separate the refund decision from the review threat. Compare the exact demands, the evidence and the Google reporting route for each situation.",
+  "category": "Policy and evidence",
+  "audience": "UK owners handling a refund dispute",
+  "brief": 38,
+  "lead": "Decide the refund on the facts of the transaction. Then read the exact message about Google reviews. A customer who says they will leave feedback raises a different issue from someone who links a payment or favour to removing reviews already online. Save the wording before you decide which route applies.",
+  "visual": {
+    "title": "Refund request or review threat?",
+    "subtitle": "Save the wording and check what the sender wants in exchange.",
+    "alt": "Three message cards contrast a normal refund request, a threat to post more reviews, and a demand for money to remove existing reviews."
+  },
+  "sections": [
+    {
+      "title": "Record what the sender wants and what they say will happen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Keep the original conversation. Write down the amount requested, what the sender says it covers, whether existing reviews are mentioned, and what the sender offers or threatens to do. Record when you received the message. Where a post is already visible, copy its public link and note any detail that connects it to the message. Record a connection as uncertain if the only link is timing."
+        },
+        {
+          "type": "table",
+          "caption": "Three fictional messages and the first useful action",
+          "headers": [
+            "What the message says",
+            "What it connects",
+            "First action"
+          ],
+          "rows": [
+            [
+              "“Please refund the broken item. I want to leave honest feedback about it.”",
+              "A request based on the transaction and an intention to review it.",
+              "Deal with the refund through the normal process."
+            ],
+            [
+              "“Refund this or my friends will post one-star reviews.”",
+              "The requested refund is tied to future posts. No promise to remove an existing review.",
+              "Preserve the message and look for evidence about any specific posts that later appear."
+            ],
+            [
+              "“Send me £100 and I’ll take down these three reviews.”",
+              "A payment in exchange for removal of existing reviews.",
+              "Use Google’s merchant extortion route if you suspect an extortion attempt. Save the message and identified review links."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Google’s merchant extortion route is specifically for businesses directly subjected to a demand for money or favours in exchange for review removal. If you only have a threat to post future reviews, record it and assess any posts that appear against Google’s ordinary policies. An unrelated low rating supplies little evidence of a link. Google makes the moderation decision."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s eligibility and evidence guidance for extortion reports",
+          "href": "https://support.google.com/business/answer/16404809?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Handle the refund on its own merits",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For a genuine customer dispute, have the usual refund or complaints team review the product, purchase terms and applicable consumer rights. Keep any remedy independent of what the customer posts. Google prohibits offering incentives in exchange for posting, revising or removing a review. Avoid offers like ‘we’ll refund you if the review comes down’, even when you believe the review is unfair."
+        },
+        {
+          "type": "example",
+          "title": "Fictional example · a damaged chair and two unrelated posts",
+          "text": "A furniture shop in Plymouth receives photographs of a damaged chair and a message saying the buyer will ask friends to post one-star reviews. The shop saves the message and sends the damaged-goods issue to its returns team. Two new reviews appear. One describes an actual collection from that week. The other explicitly says the writer has never shopped there and references the dispute. The shop handles the first as customer feedback and assesses the second against Google’s genuine-experience policy, using its own public link and the relevant passage."
+        },
+        {
+          "type": "link",
+          "label": "Read GOV.UK’s guidance on returns and refunds",
+          "href": "https://www.gov.uk/accepting-returns-and-giving-refunds"
+        }
+      ]
+    },
+    {
+      "title": "Share the minimum needed for the reporting route",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you suspect a direct extortion attempt involving existing reviews, Google advises preserving the evidence, reporting promptly and avoiding engagement or payment to the suspected sender. Supply the relevant messages privately using Google’s official route. For an ordinary policy concern, record each public review link and what supports the concern. Keep transaction records and private messages in your own case file when asking ReviewResolve about an individual review."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s merchant extortion report for a direct demand",
+          "href": "https://support.google.com/business/contact/merchant_extortion"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile guidance on direct extortion attempts",
+      "url": "https://support.google.com/business/answer/16404809?hl=en-GB"
+    },
+    {
+      "title": "Google Maps policies on genuine experiences and review incentives",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google Business Profile instructions for reporting specific reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "GOV.UK guidance on returns and refunds",
+      "url": "https://www.gov.uk/accepting-returns-and-giving-refunds"
+    }
+  ],
+  "next": {
+    "label": "Ask us to assess an identifiable Google review",
+    "href": "/#assessment",
+    "text": "Share the listing and public review links, and explain which post appears to breach Google’s policy. Tell us whether the business has already reported it."
+  },
+  "related": [
+    "/blog/google-review-extortion-evidence/",
+    "/blog/vet-practice-viral-google-reviews/",
+    "/guides/fake-google-reviews/"
+  ]
+}

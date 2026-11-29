@@ -1,0 +1,7 @@
+"Fictional claim","First check","Route"
+"The booking confirmation never arrived","See whether the booking platform sent the message","Booking partner"
+"The booking reminder listed a different time","Check the reminder and source of the slot shown","Booking partner"
+"The promised refund never appeared","Identify who collected and refunded the payment","Payment handler"
+"The front desk would not explain the delay","Check what reception was told and communicated","Clinic"
+"The consultation started late","Check the clinic appointment record privately","Clinic"
+"The booking platform confirmed a revised time that reception could not see","Compare the confirmation event with the clinic’s receipt of the change","Joint check"

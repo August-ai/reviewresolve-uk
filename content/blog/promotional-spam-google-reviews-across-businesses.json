@@ -1,0 +1,120 @@
+{
+  "slug": "promotional-spam-google-reviews-across-businesses",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 43,
+  "title": "The same sales pitch appears in reviews of unrelated businesses. What can you report?",
+  "description": "Build a small, traceable sample of a sales pitch repeated across Google listings. Learn what to record and how to report the review on your UK business.",
+  "category": "Policy and evidence",
+  "audience": "UK listing managers dealing with promotional spam",
+  "lead": "Start with the review on your own listing. If it directs readers to an unrelated seller or repeats a promotional pitch you can already see on other listings, save the public references and record the wording. A few examples you can verify are more useful than a long list of guesses about who posted them.",
+  "visual": {
+    "title": "One sales pitch. Three listings.",
+    "subtitle": "Record the repeated offer and its public review references.",
+    "alt": "Three fictional business review cards for a print shop, a bookshop and a garage show the same promotional text. The cards identify the print shop review as the item to report."
+  },
+  "sections": [
+    {
+      "title": "Identify the promotional passage on your own listing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the review on the correct Business Profile and save its direct link if available, the exact passage that appears commercial and the date you captured it. Write down what the reader is being asked to do, such as visit an unrelated seller, enter a discount code or contact a sales channel. Google Maps has separate policies on advertising and solicitation and on repetitive content. Use the most accurate reporting reason for the material you can see."
+        },
+        {
+          "type": "p",
+          "text": "A customer might mention the brand of a product they bought, or describe two shops in a genuine comparison. The fact that the same brand name appears in several reviews adds little. A repeated instruction to buy, book or redeem an unrelated offer gives you a more specific issue. If a review combines real service feedback and a pitch, identify the commercial passage without dismissing the remainder."
+        }
+      ]
+    },
+    {
+      "title": "Build a small evidence sample",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "What each public record supports",
+          "headers": [
+            "Record",
+            "What to save",
+            "What you can show"
+          ],
+          "rows": [
+            [
+              "The review on your listing",
+              "Exact listing and review links, visible date and short relevant passage",
+              "Which review you are asking Google to assess."
+            ],
+            [
+              "Two other unrelated listings with the same sales pitch",
+              "One direct review link per listing and the shared passage",
+              "The repetition spans unrelated businesses."
+            ],
+            [
+              "A different review that mentions the same product",
+              "A short note on the report record explaining why you excluded it",
+              "The sample distinguishes a shopping experience from a repeated offer."
+            ],
+            [
+              "A destination in the pitch",
+              "Where the address or contact instruction appears in the review",
+              "The action the pitch asks the reader to take. You can record it without opening it."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Avoid saving irrelevant profile details or trying to connect accounts. Similar wording can support a repetitive-content concern without identifying an author. If a comparison post later disappears, mark it as unavailable and retain the capture date. Keep the review under assessment distinct from the comparison links so the report has a clear target."
+        }
+      ]
+    },
+    {
+      "title": "A worked example across three unrelated listings",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · a print shop, bookshop and garage",
+          "text": "A Leeds print shop finds a one-star review offering an unrelated voucher deal. A bookshop and garage each have a public post with the same wording and code. The shop also finds a review that mentions the voucher company while describing a genuine purchase. The owner records the three pitches, leaves the genuine purchase example out of the reported sample and focuses the report on the print shop’s review."
+        },
+        {
+          "type": "p",
+          "text": "The case note names the policy concern and points to the promotional line. It includes both comparison links as context and leaves authorship unknown. If the review concerns another branch or has already been reported, add the exact listing and current status before submitting anything further."
+        }
+      ]
+    },
+    {
+      "title": "Report the specific item and keep its status",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use your Business Profile account to report the review to Google and check the decision in the Reviews Management Tool. Google’s published process offers a one-time appeal for eligible declined reports. If an appeal is available, check that the public references still work and explain what the repeated wording shows."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps content policy on advertising, solicitation and repetitive content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Describes both rules and includes promotional content and repeated posts."
+    },
+    {
+      "title": "Google Business Profile review reports and appeal instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Ask us to assess the review on your listing",
+    "href": "/#assessment",
+    "text": "Send the UK business listing, the disputed review and one or two directly relevant comparison links if available. Describe the repeated offer and any earlier report."
+  },
+  "related": [
+    "/blog/google-review-affiliate-link/",
+    "/blog/duplicate-google-reviews-two-accounts/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

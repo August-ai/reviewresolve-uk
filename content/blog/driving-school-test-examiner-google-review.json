@@ -1,0 +1,141 @@
+{
+  "slug": "driving-school-test-examiner-google-review",
+  "brief": 45,
+  "category": "UK business sectors",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A driving school review criticises the test examiner. What should the school check?",
+  "description": "Separate a lesson, use of the school car and the official test decision before reporting a Google review. Find the DVSA and DVA complaint routes.",
+  "audience": "UK driving school owners and instructors",
+  "lead": "Read for the part of test day the reviewer is describing. The school may provide tuition, a pre-test lesson or a car. The official examiner conducts the practical test. Check the role of each before deciding whether the review raises a specific Google policy concern.",
+  "visual": {
+    "title": "Lesson or driving test?",
+    "subtitle": "Separate the instructor’s service from the examiner’s decision.",
+    "alt": "A low-star driving school review above cards that separate the instructor and school car from the official test examiner."
+  },
+  "sections": [
+    {
+      "title": "Identify who did what on test day",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Make a simple timeline. Start with any lessons, then note any support the school agreed to provide on the day, such as use of its vehicle. Identify who accompanied the learner and who conducted the official test. For car tests in Great Britain, GOV.UK explains that a learner can ask their instructor to observe the test and hear the feedback. That observer takes no part in the test."
+        },
+        {
+          "type": "p",
+          "text": "Check the date and kind of booking mentioned. A lesson or test-day car booking with the school is a different transaction from booking the practical test. Under the Great Britain car-test rules since 12 May 2026, only the learner can book and manage their own test. Check the published rules for the test and jurisdiction if the review turns on who arranged it."
+        },
+        {
+          "type": "link",
+          "label": "Read how the Great Britain practical car test works",
+          "href": "https://www.gov.uk/driving-test/what-happens-during-test"
+        }
+      ]
+    },
+    {
+      "title": "Decide which part the school can look into",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Three kinds of complaint on a driving school’s review page",
+          "headers": [
+            "What the learner describes",
+            "What to check privately",
+            "First useful action"
+          ],
+          "rows": [
+            [
+              "The instructor arrived late or brought a different car.",
+              "The school’s test-day arrangement, vehicle booking and contact record.",
+              "Address the school’s service complaint."
+            ],
+            [
+              "The person assessing me gave an unfair result.",
+              "Whether the school was providing tuition or an official test was in progress. Identify the relevant official test agency by location.",
+              "Direct the learner to the agency’s published complaints procedure."
+            ],
+            [
+              "The school’s instructor conducted the official test and failed me.",
+              "The sequence of lesson, vehicle handover and test. Check whether the instructor only observed.",
+              "If the record supports a specific misattribution, document it for Google and deal with any separate tuition complaint."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fictional example · a lesson, a school car and a test",
+          "text": "A Newcastle school supplies a car and a warm-up lesson for a learner’s practical test. The learner’s review describes a late warm-up lesson and says the school’s instructor marked the test. The instructor was in the back as an observer. The school checks the lateness through its own service process. It makes a short, dated note distinguishing the lesson, its vehicle and the official examination before deciding whether to raise the attribution with Google."
+        }
+      ]
+    },
+    {
+      "title": "Use the official route for the disputed event",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For an examiner-service complaint about a test in England, Scotland or Wales, consult the DVSA complaints procedure. For Northern Ireland, use the DVA complaints route on nidirect. The driver should use the relevant agency’s instructions for submitting test information. Keep licence numbers, booking references and result emails out of public replies and initial review assessment requests."
+        },
+        {
+          "type": "link",
+          "label": "Open the DVSA complaints procedure for Great Britain",
+          "href": "https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency/about/complaints-procedure"
+        },
+        {
+          "type": "link",
+          "label": "Open the DVA complaints procedure for Northern Ireland",
+          "href": "https://www.nidirect.gov.uk/articles/make-complaint-or-claim-compensation-dva"
+        },
+        {
+          "type": "p",
+          "text": "A review containing an actual experience with the school may include valid criticism even if it also mentions the test result. If there is a specific wrong-business or relevance concern, save the Google review link and explain the exact attribution supported by your records. Google handles the platform decision."
+        },
+        {
+          "type": "link",
+          "label": "Check how Google considers review reports",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK practical car test guidance",
+      "url": "https://www.gov.uk/driving-test/what-happens-during-test",
+      "note": "Explains who conducts the test and the limits of an observer’s role."
+    },
+    {
+      "title": "DVSA car-test booking rule changes",
+      "url": "https://www.gov.uk/guidance/changes-to-driving-test-booking-rules-in-2026",
+      "note": "Dates the changes to who can book and manage a car test in Great Britain."
+    },
+    {
+      "title": "DVSA complaints procedure",
+      "url": "https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency/about/complaints-procedure",
+      "note": "Includes complaints about the examiner and other aspects of the service."
+    },
+    {
+      "title": "Northern Ireland DVA complaints",
+      "url": "https://www.nidirect.gov.uk/articles/make-complaint-or-claim-compensation-dva",
+      "note": "Official complaint route for DVA services."
+    },
+    {
+      "title": "Google Maps content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Explains review relevance and genuine experience."
+    },
+    {
+      "title": "Google’s review reporting guidance",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Check whether the review warrants an assessment",
+    "href": "/guides/fake-google-reviews/",
+    "text": "Share the public review link and describe which parts concerned your school, the official test and any claim you can support with public facts."
+  },
+  "related": [
+    "/blog/garage-mot-wrong-test-centre-review/",
+    "/blog/google-review-quote-only/",
+    "/guides/fake-google-reviews/"
+  ]
+}

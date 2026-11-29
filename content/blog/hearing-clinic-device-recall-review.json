@@ -1,0 +1,127 @@
+{
+  "slug": "hearing-clinic-device-recall-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A Google review mentions a hearing device recall. Is it about the product or the clinic?",
+  "description": "Separate a manufacturer’s device notice from a first-hand complaint about fitting or aftercare at a UK hearing clinic, then decide which concern to report.",
+  "category": "Clinics and practices",
+  "audience": "Audiology business owners and hearing clinic managers",
+  "lead": "Read the review for what the writer says they experienced at the clinic. A complaint about how your team handled fitting or aftercare may be genuine even when it mentions a recall. A statement about a product or a different supplier needs a separate check before you consider reporting it.",
+  "visual": {
+    "title": "Device notice or clinic review?",
+    "subtitle": "Check the manufacturer notice and the appointment claim separately.",
+    "alt": "A mock hearing-aid notice next to a two-star clinic review, separating the manufacturer’s notice from the fitting and aftercare experience."
+  },
+  "sections": [
+    {
+      "title": "Preserve the original review and identify the claim",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Save the review link and the exact clinic listing. Mark the part that describes a service the writer received, such as a fitting, adjustment, call or replacement request. Mark the part about the device, its supplier or the reported recall. They may both matter, but they call for different checks."
+        },
+        {
+          "type": "p",
+          "text": "The Medicines and Healthcare products Regulatory Agency publishes information on safety communications and explains that manufacturers or their representatives send field safety notices to customers. If the reviewer refers to a notice, compare the public manufacturer, model and date with the notice itself. Refer any question about a particular person’s device or safety to the clinic’s designated team and existing procedures. A review report does not handle that work."
+        },
+        {
+          "type": "link",
+          "label": "Read the MHRA’s guide to safety communications",
+          "href": "https://www.gov.uk/government/publications/safety-communications-concerning-medicines-medical-devices-and-other-healthcare-products/safety-communications-concerning-medicines-medical-devices-and-other-healthcare-products"
+        }
+      ]
+    },
+    {
+      "title": "Match the evidence to what the review criticises",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "First checks for four kinds of review wording",
+          "headers": [
+            "What the reviewer describes",
+            "Evidence to check",
+            "Next step to consider"
+          ],
+          "rows": [
+            [
+              "A fitting and a missed follow-up call.",
+              "Which clinic the review describes and what service the writer says they received.",
+              "Handle the complaint privately through the clinic."
+            ],
+            [
+              "A failed device bought from another named supplier, with no claimed clinic contact.",
+              "The supplier’s public identity and the reviewed clinic’s public services.",
+              "Look for a clear mismatch or off-topic passage before reporting."
+            ],
+            [
+              "A notice shared publicly and questions about how the clinic handled a replacement.",
+              "The source and date of the notice, plus the separate account of the clinic experience.",
+              "Treat the two issues separately and route the service feedback to the clinic’s complaints process."
+            ],
+            [
+              "A serious allegation about an unidentified model and no branch details.",
+              "What the public text actually identifies and any relevant official notice.",
+              "Flag the matter internally if it raises a safety concern. Record the uncertainties before taking action on the review."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Google expects reviews to reflect a genuine experience and has a policy on off-topic content. A product reference can be relevant to the business a reviewer dealt with. A media story or press notice on its own does not show a visit to this clinic. Compare the claim with the evidence and focus any report on the identifiable issue."
+        }
+      ]
+    },
+    {
+      "title": "Run the safety enquiry and the review decision separately",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · one review combines a notice and an aftercare complaint",
+          "text": "A reviewer mentions a manufacturer’s notice and says a hearing clinic fitted the device and took days to return a call. The clinic verifies the notice internally and routes possible safety concerns to its designated team. The review still describes how the writer says the clinic handled aftercare. The practice responds privately. If the review instead described a purchase from another named supplier with no contact with the clinic, the manager would check and record that mismatch first."
+        },
+        {
+          "type": "p",
+          "text": "In a public reply, point people towards the clinic’s private support route. For HCPC-registered hearing aid dispensers, the proficiency standards apply confidentiality to digital communications. Keep hearing test results, device serial numbers linked to individuals and identifiable appointment details out of a public reply and any general review assessment form."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s official instructions before reporting a review",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Covers genuine experiences, rating manipulation, harassment, personal information and off-topic posts."
+    },
+    {
+      "title": "Google Business Profile · review reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains individual reports, report statuses and the one-time appeal where eligible."
+    },
+    {
+      "title": "MHRA guidance on medical device safety communications",
+      "url": "https://www.gov.uk/government/publications/safety-communications-concerning-medicines-medical-devices-and-other-healthcare-products/safety-communications-concerning-medicines-medical-devices-and-other-healthcare-products",
+      "note": "Explains field safety notices and Device Safety Information alerts."
+    },
+    {
+      "title": "HCPC proficiency standards for hearing aid dispensers",
+      "url": "https://www.hcpc-uk.org/standards/standards-of-proficiency/hearing-aid-dispensers/",
+      "note": "See standard 6 on confidentiality and digital platforms."
+    }
+  ],
+  "next": {
+    "label": "Check whether the review raises a Google policy issue",
+    "href": "/guides/fake-google-reviews/",
+    "text": "Use the eligibility guide to identify the policy concern and evidence. If the review appears to describe a different business, an assessment can review the public links and the relevant claim."
+  },
+  "related": [
+    "/blog/restaurant-delivery-google-review/",
+    "/blog/pharmacy-google-review-wrong-seller/",
+    "/guides/fake-google-reviews/"
+  ],
+  "brief": 18
+}

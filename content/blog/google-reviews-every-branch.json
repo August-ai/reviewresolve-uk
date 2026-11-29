@@ -1,0 +1,183 @@
+{
+  "slug": "google-reviews-every-branch",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "One customer reviewed every branch. How should a chain check which Google reviews belong?",
+  "description": "Map each Google review to the visit, appointment or shared service it describes. Includes a branch-by-branch checklist and a six-case worked study.",
+  "category": "Policy and evidence",
+  "audience": "UK operators of several locations",
+  "brief": 37,
+  "lead": "Start with what each review says happened and where it happened. One customer can have genuine interactions with several branches or a shared service team. Focus on posts that repeat the same content or describe an experience at the wrong location, and check the facts before reporting them.",
+  "visual": {
+    "title": "One dispute. Several branches.",
+    "subtitle": "Match each review to the location and experience it describes.",
+    "alt": "A review about the original branch sits above two other branch reviews, one describing a separate visit and one apparently referring to the original location."
+  },
+  "sections": [
+    {
+      "title": "Build a map of the reviews and the customer journey",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Record the public link to each branch listing and the direct link to each review. Add the branch the review is posted on, the branch or team named in the text, the service step, and the date as displayed. If the dates are relative, keep a dated capture so colleagues can tell what ‘last week’ meant at the time. Give one person responsibility for keeping the list current."
+        },
+        {
+          "type": "p",
+          "text": "Use the actual customer journey to check the map. A return might be processed at a different shop from the original purchase, and a central contact team could have handled the complaint on behalf of several branches. Ask each location what it can verify through the usual internal process. Keep order details and private contacts inside that process."
+        },
+        {
+          "type": "table",
+          "caption": "How the branch evidence changes the next action",
+          "headers": [
+            "What the review describes",
+            "Check first",
+            "What to do next"
+          ],
+          "rows": [
+            [
+              "A transaction or separate visit at the reviewed branch.",
+              "The specific interaction the reviewer describes.",
+              "Handle the substance as feedback when the account fits."
+            ],
+            [
+              "The same unusual passage at several locations.",
+              "The complete text, listed branches and any separate interactions.",
+              "Document the repetition and decide whether it supports reporting the identified posts."
+            ],
+            [
+              "A service that another branch delivered.",
+              "The branch named in the review, the locations shown publicly and any shared services.",
+              "Explain the precise mismatch if the available facts support it."
+            ],
+            [
+              "A short posting that could refer to a central team.",
+              "Which team handled the issue and how the reviewer describes it.",
+              "Keep the case open until there is enough information to place the experience."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Use the location evidence in each individual report",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google requires a genuine experience and says reviews should accurately represent the place or product. It also lists the same content posted repeatedly under its repetitive content policy. Those are different concerns. A review can misidentify a branch without copying text. A repeated passage may be relevant even where the sequence of visits is still unknown."
+        },
+        {
+          "type": "example",
+          "title": "Fictional example · one return dispute, three shops",
+          "text": "A specialist retailer sees posts at its Bristol, Bath and Cardiff shops after a Bristol return dispute. Bristol’s review describes the return accurately. Bath’s describes a separate collection appointment that the branch can verify. Cardiff’s reproduces the Bristol branch’s distinctive wording and names its counter. The public shops list confirms different addresses. The manager keeps Bristol and Bath in the customer feedback process and assesses Cardiff using its own review link, disputed passage and the branch information."
+        },
+        {
+          "type": "p",
+          "text": "Keep notes factual, particularly if all posts show the same display name. A matching name can help locate the reviews, but the report should explain the content and the verified branch evidence. Check existing report outcomes separately and use the available Google route for each eligible item."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Make the handover easy to review",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Give the incoming manager or assessor a short list of the links, the service step in dispute and what can be verified for each branch. Keep the original complaint open in the business’s own process. If you need help, ask for a review of the items that have an identifiable location or repetition concern rather than treating the entire set as one incident."
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "Worked study of six reviews after one branch dispute",
+    "method": "These six reviews and supporting facts are fictional. Start by assigning case-specific policy review if the available record supports a location mismatch or an identifiable copied passage without corroborating local context. If neither applies and a separate experience at the reviewed branch is described with a supporting record, use feedback process. If the available record cannot establish the connection, use verify first. Apply the rules to the evidence column, then count rows by the resulting route. The numbers illustrate a case allocation decision and do not estimate how often Google will remove a review.",
+    "unit": "Fictional reviews by suggested first route",
+    "series": [
+      {
+        "label": "Feedback process",
+        "value": 2
+      },
+      {
+        "label": "Verify first",
+        "value": 2
+      },
+      {
+        "label": "Policy review",
+        "value": 2
+      }
+    ],
+    "headers": [
+      "Reviewed branch",
+      "Claim in the review",
+      "Available evidence",
+      "Suggested first route"
+    ],
+    "rows": [
+      [
+        "Bristol",
+        "The counter refused the return.",
+        "The original branch confirms the interaction.",
+        "Feedback process"
+      ],
+      [
+        "Bath",
+        "Collection order took 45 minutes.",
+        "Bath confirms a distinct collection appointment.",
+        "Feedback process"
+      ],
+      [
+        "Cardiff",
+        "Copies the Bristol complaint and names its counter.",
+        "Identical unusual wording names a different public branch.",
+        "Policy review"
+      ],
+      [
+        "Exeter",
+        "The delivery team failed to ring.",
+        "A central dispatch team may have handled it. Route unresolved.",
+        "Verify first"
+      ],
+      [
+        "Swindon",
+        "The chain was slow to answer.",
+        "The post gives no branch or distinct interaction.",
+        "Verify first"
+      ],
+      [
+        "Taunton",
+        "Returns adviser at a Bristol address refused the item.",
+        "The stated address identifies Bristol. Public listings show two different shops.",
+        "Policy review"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Maps policy on genuine experiences and repetitive content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "See fake engagement and repetitive content for the two concerns assessed separately."
+    },
+    {
+      "title": "Google Business Profile reporting and appeal guidance",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains reporting individual reviews and checking their status."
+    },
+    {
+      "title": "Google’s instructions for sharing direct review links",
+      "url": "https://support.google.com/business/answer/3474050?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Ask us to assess the identified branch reviews",
+    "href": "/#assessment",
+    "text": "Share the review links and tell us which branch or service each disputed passage refers to. Tell us what you have already confirmed or reported."
+  },
+  "related": [
+    "/blog/multi-location-google-review-removal/",
+    "/blog/duplicate-google-reviews-two-accounts/",
+    "/guides/fake-google-reviews/"
+  ]
+}

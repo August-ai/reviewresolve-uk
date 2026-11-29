@@ -1,0 +1,112 @@
+{
+  "slug": "subcontractor-google-review",
+  "brief": 44,
+  "title": "Can a builder challenge a Google review about a subcontractor’s work?",
+  "description": "Find out who agreed, managed and carried out the work before you challenge a review. Use an example from a UK building project to choose the right next step.",
+  "audience": "UK builders and main contractors",
+  "lead": "Start with the piece of work the reviewer describes. If your business sold the job, arranged the subcontractor or managed the work on site, the customer may be describing a real experience of your service. A specific mismatch is easier to assess when the customer separately instructed a trade and the review attributes that work to your business.",
+  "visual": {
+    "title": "Who supplied the work?",
+    "subtitle": "Trace the quote, the work and who dealt with the customer.",
+    "alt": "A fictional low-star review above two routes. One homeowner hired a builder who arranged a roofer. The other hired a separate tradesperson directly."
+  },
+  "sections": [
+    {
+      "title": "Reconstruct the customer’s experience",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Read the complete review and identify what the customer says happened. Separate the original quote, work on site and later communication. Compare the agreed scope, who appointed the trade, who invoiced for the work and who arranged the follow-up. Each record answers a different question. An invoice from a roofer to your business, for example, suggests you arranged the trade. It tells you less about what the customer was promised or experienced."
+        },
+        {
+          "type": "p",
+          "text": "Google asks for reviews to reflect genuine experiences and the business being reviewed. It also says it does not resolve ordinary disputes between businesses and customers. The finding that someone outside your payroll carried out a task is therefore only one part of the review check. Keep a note of any handover your own team accepted and any direct contact the customer had with it."
+        }
+      ]
+    },
+    {
+      "title": "Check the scope against the exact wording",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Three ways subcontracted work can appear in a review",
+          "headers": [
+            "What the review describes",
+            "First evidence to check",
+            "Likely next step"
+          ],
+          "rows": [
+            [
+              "Our builder’s roofing team missed two visits.",
+              "Written scope, which business appointed the roofer and who arranged the visits.",
+              "Check the dates and respond to the coordination complaint through the business."
+            ],
+            [
+              "The builder installed a driveway that keeps flooding.",
+              "Your accepted quote and any dated instructions to the paving firm.",
+              "If the customer hired the paving firm separately, establish who supplied the driveway before reporting a possible mismatch."
+            ],
+            [
+              "The builder ignored our call when the independent roofer’s work was delayed.",
+              "Customer contact history, any referral and what the builder offered to do.",
+              "Deal with the communication concern on its own facts. Attribute the roof delay only when the records support it."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fictional example · one extension and two trades",
+          "text": "A Bristol builder agrees to deliver an extension and hires a roofer to complete the roof. The homeowner separately contracts a paving firm to replace the drive. After both projects run late, the homeowner leaves one review of the builder. It describes the roofing visits accurately and states that the builder paved the drive. The builder records the roof delay as its own service issue. It makes a brief note of the separate paving arrangement and checks whether it ever offered to coordinate that work."
+        }
+      ]
+    },
+    {
+      "title": "Send enough to identify the concern",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If a mixed review contains a specific inaccurate attribution, identify that passage and explain the issue to Google without dismissing the rest of the account. Include the public review and listing links. Where the relationship remains uncertain, explain what is missing. Google decides whether the review breaches a policy."
+        },
+        {
+          "type": "p",
+          "text": "If you need a second opinion, give a short summary of the work and which business the customer dealt with. Keep the homeowner’s address, full contracts, private correspondence and payment details in the appropriate records. Explain what you can verify before offering any files."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s review reporting guidance",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps policy on genuine and relevant experiences",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Read the sections on fake engagement and content relevance."
+    },
+    {
+      "title": "Google Business Profile review reporting",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains eligibility and the reporting workflow."
+    },
+    {
+      "title": "ICO data minimisation guidance",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+      "note": "Supports limiting personal information to what is necessary."
+    }
+  ],
+  "next": {
+    "label": "Check whether the review warrants an assessment",
+    "href": "/guides/fake-google-reviews/",
+    "text": "Send the public review reference and a short summary of who took the brief, arranged the trade and did the work. We can assess the specific part you can support."
+  },
+  "related": [
+    "/blog/google-review-quote-only/",
+    "/blog/boiler-warranty-google-review/",
+    "/guides/fake-google-reviews/"
+  ],
+  "category": "UK business sectors",
+  "updated": "2026-11-29",
+  "published": "2026-11-29"
+}

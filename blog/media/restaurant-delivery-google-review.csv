@@ -1,0 +1,7 @@
+"Case","Review claim","First check","Record or question","What remains uncertain"
+"A","The restaurant accepted the order then cancelled it","Kitchen record","Compare the order log and any cancellation reason visible to the merchant","Who initiated the cancellation"
+"B","The bag had a different meal from the one ordered","Kitchen record","Compare the submitted order with the kitchen ticket","Whether packaging or hand-off changed the contents"
+"C","The app marked my delivery complete but I received nothing","Courier record","Check the post-collection status with the courier operator","Whether the customer received the bag"
+"D","Your city-centre branch refused to accept my order","Listing and menu","Check both addresses and the branch listed on the app","Whether the central kitchen handled either listing"
+"E","Your venue delivered a dish listed under a different trader","Listing and menu","Compare the trading names and menus shown to the customer","Whether the restaurants share a kitchen or trading name"
+"F","Your delivery never came","Clarify the order","Ask through a private support channel for the branch and rough time","Which order or stage the reviewer means"

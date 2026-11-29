@@ -1,0 +1,120 @@
+{
+  "slug": "former-employee-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A Former Employee Reviewed Us as a Customer. What Evidence Can We Use?",
+  "description": "Build a factual case for a possible conflict of interest on a UK Google review. Check the reviewer’s connection and keep personnel records private.",
+  "category": "Policy and evidence",
+  "audience": "Employers and operations managers",
+  "brief": 6,
+  "lead": "Google lists current or former employment as a possible conflict of interest for Maps reviews. Before reporting, separate two questions. What connects the reviewer to your business, and what does the review actually describe? A first name you recognise or a critical review posted just after someone left is too little to establish that the review came from them.",
+  "visual": {
+    "title": "Check the reviewer’s connection",
+    "subtitle": "Public facts • review wording • uncertainty",
+    "alt": "Illustration comparing a fictional star review, the author’s public employment connection and an unresolved identity check."
+  },
+  "sections": [
+    {
+      "title": "Start with the claims in the review",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Copy the public review link and note the paragraph describing the reviewer’s experience. A complaint about a rota, a shift or a handover may describe employment even if the review appears among customer ratings. A former staff member may also have made a real purchase. If both are possible, record both. Google decides whether the review is based on a conflict."
+        },
+        {
+          "type": "p",
+          "text": "Ask what a person outside your business could verify. Look for a public self-identification in the review or a dated public source showing the relationship. A shared name, an avatar that looks familiar or a missing name in your sales system leaves several possibilities open."
+        }
+      ]
+    },
+    {
+      "title": "Match the strength of the evidence to your next step",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "How to describe evidence for a possible conflict",
+          "headers": [
+            "What you can point to",
+            "What it supports",
+            "Useful next step"
+          ],
+          "rows": [
+            [
+              "The review says the author worked at this branch and describes their own shift handover.",
+              "The content itself describes the relationship and the context.",
+              "Link to the review and identify the relevant wording in a short note."
+            ],
+            [
+              "A dated public staff page supports the claimed role. The review account has a common name.",
+              "The former role is corroborated. The account’s identity remains uncertain.",
+              "Record the public source and leave identity open."
+            ],
+            [
+              "A team member recognises the first name. The review was posted near a departure.",
+              "A possible lead to check. Neither fact identifies the author.",
+              "Set the case aside until there is independent support."
+            ],
+            [
+              "A reliable source supports the connection, but the review describes an ordinary purchase.",
+              "Both employment and a customer interaction are plausible.",
+              "Record the context and ask whether anything connects the complaint to the former role."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "For an initial enquiry, use public links, relevant dates and a short description. Leave out contracts, payroll records, personal contact details and internal complaints. If someone later requests private records, identify what the information would establish and refer the request to the person responsible for employee data before sharing anything."
+        }
+      ]
+    },
+    {
+      "title": "Write a report note like this",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example for a flooring business",
+          "text": "The review on our Exeter branch profile describes the author’s last shift and a stock handover. The review itself says the author worked on that team. A dated public careers article describes the role at this branch. We are concerned about a conflict of interest because the review discusses that employment. Our records do not establish whether the author also purchased from us."
+        },
+        {
+          "type": "p",
+          "text": "If a public source covers the role but fails to establish who operates the review account, say so. Remove speculation about motives. If the only clue is the timing, an allegation about a specific former employee adds no verifiable support."
+        }
+      ]
+    },
+    {
+      "title": "Use the route that matches the current status",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For a supported concern, report the review via your Business Profile or Google’s Reviews Management Tool. If a colleague already submitted it, check the existing decision and keep the reference. A reviewed report may offer a one-time appeal. Before using it, check whether you have added a fact that addresses the reason for challenging the review."
+        },
+        {
+          "type": "link",
+          "label": "Find Google’s review reporting and appeal steps",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps User Contributed Content Policy — rating manipulation and conflicts of interest",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Information Commissioner’s Office — using and sharing employment records",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/employment-practices-and-data-protection-keeping-employment-records/using-employment-records",
+      "note": "Explains the considerations for sharing workers’ personal information."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment",
+    "href": "/#assessment",
+    "text": "Share the public Google review, the affected UK listing, the relevant wording and any public evidence for the connection. Note where you are uncertain and whether an appeal has already been filed."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/guides/google-review-removal-appeal/",
+    "/blog/multi-location-google-review-removal/"
+  ]
+}

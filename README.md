@@ -12,7 +12,7 @@ npm run check
 npm run build
 ```
 
-Preview: http://127.0.0.1:4187/. Build output: `dist/`. You can also open `index.html` directly.
+Open the [local homepage](http://127.0.0.1:4187/) or the [review help directory](http://127.0.0.1:4187/guides/) after starting the preview. The build writes the public site to `dist/`. Run `node server.cjs --dist` to inspect that artifact.
 
 ## Brand and service
 
@@ -23,7 +23,7 @@ Preview: http://127.0.0.1:4187/. Build output: `dist/`. You can also open `index
 
 ## Enquiry delivery
 
-The assessment form sends enquiries to a dedicated Google Apps Script web app. The web app records each enquiry on the `Leads` tab of the bound spreadsheet. Columns A to H are Received time (UTC), Service + number of reviews, Name, Business name, Email, Business link, Review link, and Additional context. A retry of the same submission keeps the same request reference and writes one row.
+The assessment form sends enquiries to a dedicated Google Apps Script web app. The web app records each enquiry on the `Leads` tab of the bound spreadsheet. Columns A to H are Received time (Toronto), Service + number of reviews, Name, Business name, Email, Business link, Review link, and Additional context. The Business link column can contain a link or plain-text business details. A retry of the same submission keeps the same request reference and writes one row.
 
 1. Open [ReviewResolve UK Leads](https://docs.google.com/spreadsheets/d/1EuCL171-xTixbFXiMRtgl4LXT1NNa_-xOrc-k5wnJi4/edit) and choose **Extensions → Apps Script**.
 2. Paste `apps-script/Code.gs` into `Code.gs`. In **Project Settings**, enable **Show "appsscript.json" manifest file in editor**, then replace its contents with `apps-script/appsscript.json`.
@@ -37,7 +37,19 @@ Review the `Leads` tab regularly and remove assessment-only enquiries within 90 
 
 ## Domain and publication
 
-The requested domain is used in metadata and the sitemap. No DNS records were changed, no domain was purchased, and this local folder has not been deployed. Publish the contents of `dist/` after the launch configuration is completed. Serve `404.html` for missing pages.
+The site uses `reviewresolve.co.uk` as its canonical domain. The sitemap supplies the page inventory to the builder, preview and checker. When adding a guide, include the canonical directory URL in `sitemap.xml`, add an editorial link from the relevant directory or service section, and register any new assets in `public-files.cjs`.
+
+For GitHub Pages, select **Settings → Pages → Build and deployment → Source → GitHub Actions** using a repository maintainer account. The Pages workflow runs the checks and publishes `dist/` on a push to `main` or a manual run. The artifact includes the custom domain and nested 404 recovery. [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+After release, check the public directory, all three linked guides, the custom-domain sitemap and a deep missing URL. Verify an approved synthetic enquiry with plain-text business details against the deployed Apps Script version. Record the website release and first observed recrawl separately in the [acquisition plan](_planning/UK-SEO-PLAN.md).
+
+The [50 article titles and directory roadmap](_planning/UK-EDITORIAL-DIRECTORY.md) are editorial working files outside the published site.
+
+## Blog publishing
+
+Edit article sources in `content/blog/`. Each article has an audience, a lead illustration, an optional worked study and links to primary sources. Record its actual publication date and update the modification date after a substantive revision. The first collection uses 29 November 2026. Set `published` and `updated` explicitly for subsequent releases.
+
+Add every new article to `content/guide-directory.json` with a task, business type and useful search terms. Run `npm run blog` after changes. It refreshes the public articles, help directory, blog index, editorial page, feed, study data and sitemap. Commit the generated files alongside the source. For new or revised illustrations, edit `tools/blog-art.py` and run it with Python and Pillow. The release build uses the committed WebP files and Node.js alone.
 
 ## Source references
 

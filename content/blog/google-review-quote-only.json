@@ -1,0 +1,107 @@
+{
+  "slug": "google-review-quote-only",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 8,
+  "title": "Can you challenge a Google review from someone who only asked for a quote?",
+  "description": "A quote enquiry can be a real customer interaction. See how UK trades and service businesses can separate genuine feedback from a possible policy breach.",
+  "category": "Policy and evidence",
+  "audience": "Trades and service businesses",
+  "lead": "Start with what the reviewer says happened. If they describe unanswered calls, a site visit or the way you handled a quotation, a purchase or invoice is beside the point. If they describe completed work your business never undertook, look for a specific mismatch worth reporting.",
+  "visual": {
+    "title": "Quote requested. Work completed?",
+    "subtitle": "Compare the review with the service actually provided.",
+    "alt": "Illustrated quote request and review card. The quotation shows a site visit with no work booked, while the review describes a completed installation."
+  },
+  "sections": [
+    {
+      "title": "Separate the enquiry from the work",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google expects reviews to reflect a genuine experience with a business. Its removal guidance says Google does not resolve disputes about ordinary customer feedback. A site survey, a phone conversation or an email exchange may give someone a real experience to describe. Missing from your invoice system tells you that you cannot identify a sale. It cannot tell you whether the person spoke to your team."
+        },
+        {
+          "type": "table",
+          "caption": "Three quote-stage reviews and the first thing to check",
+          "headers": [
+            "What the review describes",
+            "What to verify",
+            "Likely next step"
+          ],
+          "rows": [
+            [
+              "Nobody replied after I asked them to quote.",
+              "Check the relevant enquiry channel and whether an agent takes calls for you.",
+              "Treat it as feedback about communication if an interaction is plausible."
+            ],
+            [
+              "Their engineer arrived late for the survey.",
+              "Check site-visit records and who handled the appointment.",
+              "Address the survey complaint if it concerns your business."
+            ],
+            [
+              "They completed the installation but the boiler failed.",
+              "Compare the alleged job, date, service type and branch with records and public service pages.",
+              "Assess a potential mismatch before choosing a reporting reason."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A worked example for a heating firm",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · one quote, two claims",
+          "text": "A review of a Bristol heating firm says its estimator arrived two hours late and it installed solar panels that failed. The appointment diary shows an estimator visited. The firm's public list covers boiler maintenance, and an affiliated business advertises solar installation under a similar name. The diary supports a real interaction. The solar claim needs a separate check."
+        },
+        {
+          "type": "p",
+          "text": "The firm checks both public listings and whether it ever referred or arranged solar work. It keeps the review link, the public pages and a short note about the scope of the visit. If the business still cannot account for the installation, it describes that specific discrepancy. The note also states that the survey did take place so the report does not mischaracterise the entire relationship."
+        }
+      ]
+    },
+    {
+      "title": "Decide whether to reply, report or seek help",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Reply to ordinary feedback by offering a private contact route. A reply such as ‘If you would like us to follow up on your enquiry, please contact our office’ leaves names, addresses and prices out of public view.",
+            "Report a possible policy breach with the exact passage, the listing it appears on, and the public facts that conflict with it. Keep your conclusion provisional if a subcontractor, referral partner or alternate trading name could explain the review.",
+            "If you reported the wrong review or the reporting tool shows a previous decision, check its status before commissioning help. An eligible appeal can benefit from a clearer case description."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s review reporting instructions",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Explains the genuine-experience requirement and other policy categories."
+    },
+    {
+      "title": "Google Business Profile reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains eligibility, reporting and appeal options."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment",
+    "href": "/#assessment",
+    "text": "Send the public review link and a few lines on the quotation and the disputed claim. We can explain if there is a plausible case to prepare."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/guides/google-review-removal-appeal/",
+    "/blog/former-employee-google-review/"
+  ]
+}

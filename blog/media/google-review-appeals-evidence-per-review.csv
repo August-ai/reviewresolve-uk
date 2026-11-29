@@ -1,0 +1,4 @@
+"Review","Target evidence IDs","Copied evidence IDs","Copied matches","Tailored evidence IDs","Tailored matches"
+"A","A1 A2","A1 A2","2","A1 A2","2"
+"B","B1 B2","A1 A2","0","B1 B2","2"
+"C","C1 C2","A1 A2","0","C1 C2","2"

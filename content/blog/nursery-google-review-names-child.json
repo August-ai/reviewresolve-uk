@@ -1,0 +1,131 @@
+{
+  "slug": "nursery-google-review-names-child",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A Google Review Identifies a Child at Your Nursery. What Should You Report?",
+  "description": "Identify the review text or photo that exposes a child’s details, make a restricted handover and choose the appropriate Google reporting route.",
+  "category": "UK business sectors",
+  "audience": "Nursery managers and early years safeguarding leads",
+  "brief": 28,
+  "lead": "Send the review to the person responsible for privacy or safeguarding at your nursery and record where the identifying detail appears. A brief locator such as ‘second sentence identifies another child’ gives staff a practical starting point. Keep the child’s name, image and family details out of routine messages and public replies.",
+  "visual": {
+    "title": "A review identifies a child",
+    "subtitle": "Record the location of the disclosure without repeating it.",
+    "alt": "A mock starred nursery review with redacted details, a placeholder image and a restricted handover note."
+  },
+  "sections": [
+    {
+      "title": "Identify the part that exposes information",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the nursery’s listing and check whether the identifying detail is in the text, a photo, or both. It may be a full name or a recognisable face. A combination of clues such as a room, regular pickup time and relationship can also make a child identifiable. Google’s Maps policy addresses personal information posted without consent, including identifying names and imagery. If consent is unknown, describe the material and what you know without asserting facts you cannot verify."
+        },
+        {
+          "type": "table",
+          "caption": "What to do with each part of a review",
+          "headers": [
+            "Material",
+            "Minimum locator for the internal note",
+            "First Google route to consider"
+          ],
+          "rows": [
+            [
+              "Criticism of pickup queues",
+              "Identify the review and describe the service concern",
+              "Handle through the nursery’s complaints process unless a separate Google policy issue applies"
+            ],
+            [
+              "A third party names another child in review text",
+              "Paragraph or sentence position, review link and when seen",
+              "Report the review using the available reason that best describes the disclosure"
+            ],
+            [
+              "A recognisable child appears in a photo",
+              "Location of the image on the listing and which item it is",
+              "Use Google’s inappropriate photo or video route for that item"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hand the issue to the right person without forwarding the details",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example from an early years setting",
+          "text": "A parent criticises how pickup was organised, names another child in the middle of the post and adds a group photo. The manager records the link, discovery time and position of the relevant sentence in one restricted note. The designated lead checks both the review and the image. A colleague handles the queue complaint through the nursery’s private process. Nobody copies the child’s name into a reply or forwards the photo in a group chat."
+        },
+        {
+          "type": "p",
+          "text": "In your restricted record, add who is handling it, the time you last checked the item, any report status and when someone should check again. Follow your nursery’s evidence handling and retention process if an authorised person needs to keep a copy. The ICO’s early years guidance highlights the need to keep children’s data secure, including where sensitive or safeguarding information is involved."
+        },
+        {
+          "type": "p",
+          "text": "If the content suggests a safeguarding concern, use your setting’s safeguarding process alongside the Google report. The appropriate safeguarding service can act on the concern even while the review remains visible. GOV.UK provides a direct reporting route and says to call 999 if a child is at immediate risk."
+        },
+        {
+          "type": "link",
+          "label": "Read the ICO’s data protection guidance for early years settings",
+          "href": "https://ico.org.uk/for-organisations/advice-for-small-organisations/news-blogs-and-events/blogs/data-protection-tips-for-early-years-settings/"
+        }
+      ]
+    },
+    {
+      "title": "Report the item and keep the public response brief",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Report the review text using Google’s review workflow and the image using its media instructions where applicable. Check and record the status of each report separately. If the review is declined, use Google’s status tool to see whether the one-time appeal is available. Describe the location and nature of the disclosure without repeating what identifies the child in a public reply."
+        },
+        {
+          "type": "p",
+          "text": "If a public response helps, use a general invitation such as ‘Please contact the nursery manager through our website so we can look into your concern privately.’ Keep the question of attendance and the identities of children or relatives in the appropriate private channel."
+        },
+        {
+          "type": "link",
+          "label": "Report review text using Google’s review instructions",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Report a photo or video on the Business Profile",
+          "href": "https://support.google.com/business/answer/6130451?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps policy on personal information",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google’s reporting and appeals instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "Google’s instructions for reporting customer photos or videos",
+      "url": "https://support.google.com/business/answer/6130451?hl=en-GB"
+    },
+    {
+      "title": "ICO data protection tips for early years settings",
+      "url": "https://ico.org.uk/for-organisations/advice-for-small-organisations/news-blogs-and-events/blogs/data-protection-tips-for-early-years-settings/"
+    },
+    {
+      "title": "GOV.UK reporting route for child safeguarding concerns",
+      "url": "https://www.gov.uk/report-child-abuse"
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "Share the nursery’s public listing and a short generic description of where the disclosure appears. If the item link itself exposes a child’s details, give us the listing only and keep the identifying material within the nursery’s approved process."
+  },
+  "related": [
+    "/blog/dental-review-patient-information/",
+    "/blog/google-review-staff-private-phone/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

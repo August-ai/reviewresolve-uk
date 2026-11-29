@@ -1,0 +1,134 @@
+{
+  "slug": "dental-review-patient-information",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A Dental Review Names Another Patient. What Can the Practice Safely Report?",
+  "description": "A UK dental practice guide to reporting identifying patient details in a Google review, recording the right evidence and replying without confirming anyone's care.",
+  "category": "Clinics and practices",
+  "audience": "Dental practice managers",
+  "brief": 4,
+  "lead": "If a Google review identifies another patient, flag the specific disclosure and keep the practice’s own response neutral. A short note showing where the information appears is often enough for colleagues to triage the issue without spreading it.",
+  "visual": {
+    "title": "A dental review names a patient",
+    "subtitle": "Identify the disclosure without repeating it",
+    "alt": "A one-star dental review with another patient’s name redacted. The report describes the disclosure, and the public reply offers a private contact route."
+  },
+  "sections": [
+    {
+      "title": "Distinguish a patient's details from criticism of the practice",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "An unhappy visitor may criticise the wait, explain why they felt uncomfortable or name a dentist who publicly practises under their own name. Google allows respectful negative accounts, and its personal information policy makes room for names of public-facing professionals doing business under their names. The privacy concern is stronger when a review connects an identifiable third person with dental care, a treatment plan, an appointment or other private information."
+        },
+        {
+          "type": "p",
+          "text": "Start with the words already displayed on the review. A report can describe the location and type of disclosure without republishing the person’s name. Keep the question of whether the post breaches Google’s policy separate from any question about how the information became public. If the practice suspects its own systems or staff were involved, refer that issue internally to the person responsible for information governance. A Google report handles the public content."
+        }
+      ]
+    },
+    {
+      "title": "Worked example for an NHS or private practice",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Imagine a review with three sentences. The first says, “Our appointment started late.” The next names another person in the waiting room and describes their treatment. The last criticises the dentist by the name used on the practice website. The report focuses on the second sentence. The manager records that it links an identifiable third party with dental treatment. The report need not debate the waiting time or argue that the dentist’s professional name is itself private."
+        },
+        {
+          "type": "table",
+          "caption": "How to triage three passages in one fictional review",
+          "headers": [
+            "Passage",
+            "What it shows",
+            "Where it goes"
+          ],
+          "rows": [
+            [
+              "Complaint about waiting",
+              "Feedback about the service",
+              "Practice feedback process"
+            ],
+            [
+              "Identifiable third person and treatment",
+              "Possible exposure of another person’s private details",
+              "Google personal information report"
+            ],
+            [
+              "Advertised dentist’s name",
+              "Public professional identifier in this example",
+              "Look for a separate policy concern"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Prepare a brief handover without copying the disclosure",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Write a short internal handover. Add the date and time found, the affected listing, the position of the passage and the reporting status. Limit access to any evidence your own process requires."
+        },
+        {
+          "type": "p",
+          "text": "Use the account that manages the practice’s Business Profile. Locate the review in Google’s Reviews Management Tool, choose the reason that best describes the issue and record the outcome. If Google later offers an eligible appeal, revisit the exact wording and surrounding context before deciding what to submit. Google makes the moderation decision."
+        },
+        {
+          "type": "example",
+          "title": "Internal case note without identifiers",
+          "text": "The second sentence of the review on the practice listing identifies another person and appears to disclose information about their dental care. The identifying details are omitted from this note. The public reply is pending."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Keep your public reply separate from the report",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The General Dental Council’s confidentiality standard covers information learned in a professional role. A practice can acknowledge a concern without saying who attended, what treatment occurred or whether its records match the story. If a reply is appropriate, use the practice’s normal private complaints route and keep the wording neutral."
+        },
+        {
+          "type": "p",
+          "text": "If you want a free assessment, send the public practice listing, the report status and a brief description such as “the second sentence links another identifiable person with treatment”. Omit patient names, clinical records, photographs and appointment details. Keep any material your practice needs to handle internally within its own secure process."
+        },
+        {
+          "type": "example",
+          "title": "Public reply template",
+          "text": "We take concerns about privacy seriously. Please use the contact details on our website so the practice can review your concerns privately."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps policy on personal information and professional names",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google’s instructions for reporting and appealing reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "General Dental Council’s standards on protecting patients’ information",
+      "url": "https://standards.gdc-uk.org/pages/principle4/principle4"
+    },
+    {
+      "title": "General Dental Council’s guidance on dealing with feedback and concerns",
+      "url": "https://www.gdc-uk.org/standards-guidance/supporting-the-dental-team/dealing-with-feedback-and-concerns"
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "Tell us the affected practice listing, the type of disclosure and whether Google has already decided the report. Keep identifiable patient material in the practice’s own secure process."
+  },
+  "related": [
+    "/guides/google-review-removal-appeal/",
+    "/blog/aesthetics-clinic-review-photos/"
+  ]
+}

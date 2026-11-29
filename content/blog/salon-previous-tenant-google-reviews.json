@@ -1,0 +1,132 @@
+{
+  "slug": "salon-previous-tenant-google-reviews",
+  "brief": 46,
+  "category": "UK business sectors",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A salon’s new premises have Google reviews about the previous tenant. Which listing is it?",
+  "description": "Identify the old salon listing, correct outdated Maps details and assess reviews that appear on your own profile. Includes a UK salon handover example.",
+  "audience": "UK salon owners opening in previously occupied premises",
+  "lead": "Open each Maps result and check the business name at the top of the review. An old salon’s profile can still appear for the address, even after it closes. If reviews for another business actually sit on your own profile, establish whether Google is mixing up the listings before reporting individual reviews.",
+  "visual": {
+    "title": "Same address. New salon.",
+    "subtitle": "Check which business profile carries the review.",
+    "alt": "Two fictional Maps listings share an address. The former tenant’s card carries older stars and a relocation note. The new salon has a separate profile."
+  },
+  "sections": [
+    {
+      "title": "Give each business its own line in your notes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Search for your salon’s exact trading name and then search for the address. Save the public link for each profile that appears. Compare the name, website, contact number and current shopfront. Check which profile opens when you select an old review or a link from your booking page. The Maps pin and street address alone cannot identify which business the review describes."
+        },
+        {
+          "type": "p",
+          "text": "Record when your salon began serving customers under its current name. If the previous tenant still trades elsewhere, look for its published relocation notice. If you took over the previous business under the same name, Google says existing reviews can remain. The profile rules for a continued salon differ from those for a separate business that opened in the same unit."
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s guidance on when reviews stay with a profile",
+          "href": "https://support.google.com/business/answer/3098204?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Match the visible problem to the right route",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Four ways a former tenant’s reviews can appear",
+          "headers": [
+            "What you see",
+            "Evidence to save",
+            "Where to start"
+          ],
+          "rows": [
+            [
+              "The review opens the old salon’s own profile.",
+              "Its Maps link and a public notice that it closed or moved.",
+              "If the operating status or address is out of date, use Google Maps’ edit route for the previous tenant’s listing."
+            ],
+            [
+              "Two unrelated businesses exist, but Google has marked your salon as a duplicate or combined the profiles.",
+              "Both public links, separate trading names and supporting shopfront or website evidence.",
+              "Use Google’s duplicate-profile support guidance."
+            ],
+            [
+              "A specific review is on your correct salon profile and describes the previous tenant’s services.",
+              "The review link and a short comparison of the two salons’ names, services and dates.",
+              "Check whether the review raises a clear relevance or genuine-experience issue."
+            ],
+            [
+              "Your booking link sends customers to the former tenant’s profile.",
+              "The booking page and the Maps link it opens.",
+              "Correct the booking link you control and retest where customers land."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fictional example · a salon opens after a barbershop moves",
+          "text": "A Cardiff salon opens in a unit vacated by a barbershop that moved across town. Searching the postcode still shows the barbershop’s listing and older reviews. The salon’s own profile has a different name, website and service list. The owner saves the two Maps links and the barbershop’s public move notice. The booking page also sends users to the old listing. The owner corrects that link and uses Google Maps to suggest the verified move for the old business."
+        }
+      ]
+    },
+    {
+      "title": "Review individual posts after the profile check",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Once you have identified your own listing, open any review that still seems out of place. Save the direct link, displayed date and the exact detail that identifies the other business, such as a service your salon never offered. An older date helps orient the search. The trading identity and account of the visit give the assessment more context."
+        },
+        {
+          "type": "p",
+          "text": "Send the public facts first. A link to the old salon’s announcement, your service page and the affected review can identify the issue without appointment records, lease documents or customer messages."
+        },
+        {
+          "type": "link",
+          "label": "Use the Google Maps guidance for a place that has moved or closed",
+          "href": "https://support.google.com/maps/answer/10552932?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Use Google’s reporting guidance for a specific review",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google’s guidelines for Business Profile names, addresses and rebranding",
+      "url": "https://support.google.com/business/answer/3038177?hl=en-GB"
+    },
+    {
+      "title": "Google’s guidance on when reviews move or remain",
+      "url": "https://support.google.com/business/answer/3098204?hl=en-GB"
+    },
+    {
+      "title": "Google’s duplicate and ownership resolution guidance",
+      "url": "https://support.google.com/business/answer/12756178?hl=en-GB"
+    },
+    {
+      "title": "Google Maps guidance on moved and closed locations",
+      "url": "https://support.google.com/maps/answer/10552932?hl=en-GB"
+    },
+    {
+      "title": "Google Business Profile review reporting",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Ask us to assess an affected review",
+    "href": "/#assessment",
+    "text": "If an individual review is on your UK salon’s profile and appears to describe a different business, share the current profile, the review link and a short summary of the mismatch."
+  },
+  "related": [
+    "/blog/google-business-profile-merge-unfamiliar-reviews/",
+    "/blog/google-reviews-after-business-takeover/",
+    "/guides/fake-google-reviews/"
+  ]
+}

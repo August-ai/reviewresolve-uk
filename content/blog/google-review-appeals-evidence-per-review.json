@@ -1,0 +1,160 @@
+{
+  "slug": "google-review-appeals-evidence-per-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "Google Declined Three Review Reports. Should We Use the Same Evidence for Every Appeal?",
+  "description": "Build a precise evidence note for each eligible Google review appeal. See a three-review worked example with a chart and downloadable evidence matrix.",
+  "category": "Policy and evidence",
+  "audience": "UK operations teams with several declined review reports",
+  "brief": 34,
+  "lead": "You can reuse the format of a Google review appeal. Reuse a source only when it actually supports the claim about that specific review. Before using an available appeal, give each review a public reference, the policy concern and a sentence showing how the evidence relates to the disputed content.",
+  "visual": {
+    "title": "Match the evidence to the review",
+    "subtitle": "A worked comparison for three declined reports.",
+    "alt": "An illustration of three review records with separate evidence labels and example scores for a copied pack and a tailored pack."
+  },
+  "sections": [
+    {
+      "title": "Check which reviews can still be appealed",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the Reviews Management Tool with the account associated with the Business Profile. Match the status to each individual review. For a declined report, confirm whether the tool currently shows an appeal option. Google describes a one-time appeal and allows selection of up to ten eligible reviews in the tool. In a mixed group, a pending review needs a status check and a completed appeal needs its decision recorded."
+        },
+        {
+          "type": "link",
+          "label": "Check which reviews are eligible in Google’s free tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Write a short evidence note for each review",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Start with the public review link, branch address and current status. State the disputed wording or its location within the review. Leave sensitive details out of the overview.",
+            "Identify the possible policy breach, then pair each source with the fact it supports. A public address supports a location mismatch. It rarely supports a claim about a reviewer’s employment.",
+            "Record what remains uncertain. If the same document truly supports two different reviews, reference it for each and explain the link. A common template makes the pack easier to read."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Three fictional declined reports on the same Business Profile",
+          "headers": [
+            "Review",
+            "Possible issue",
+            "Two example evidence slots"
+          ],
+          "rows": [
+            [
+              "A · Wrong location",
+              "The review describes a named office at another address.",
+              "Public page showing the reviewed branch’s address (A1) and the other office’s public address page (A2)."
+            ],
+            [
+              "B · Private contact detail",
+              "The review includes what appears to be a worker’s private number.",
+              "Locator for the relevant passage (B1) and a public contact page showing the published business number (B2)."
+            ],
+            [
+              "C · Possible conflict",
+              "The author describes an employment dispute and says they worked at the branch.",
+              "Relevant passage locator (C1) and a dated public team announcement that may corroborate the relationship (C2)."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In case B, the contact page only establishes the published business number. It cannot establish who owns a different number. Ask the affected person to confirm privately whether the number is theirs and whether it is public. In case C, test the identity match before treating the announcement as corroboration. Use a direct Google route for the specific review if you decide to proceed."
+        }
+      ]
+    },
+    {
+      "title": "Decide what is ready before you commission help",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "A shared folder with three clear notes",
+          "text": "A fictional serviced-office operator opens one private folder and puts A, B and C into separate notes. The manager reuses the branch’s address reference only where the location is disputed. They give the employment claim a separate source and record the gaps in the private-number case before deciding whether to use an eligible appeal."
+        },
+        {
+          "type": "p",
+          "text": "If the facts still amount to a disagreement with an honest account, there may be no policy issue worth appealing. An assessment can help when you have an identifiable review, a relevant Google status and a specific question about how the evidence supports the concern. Google decides what stays online."
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "Worked study of source matching across three appeals",
+    "method": "The three reviews and six fact checks are fictional. Each review has two distinct slots to fill. Copying the location pack assigns A1 and A2 to all three reviews. The tailored pack assigns A1 and A2 to review A, B1 and B2 to B, and C1 and C2 to C. For each review count one point for each assigned source ID that matches one of that review’s two slots. Summing the three rows gives two of six matches for the copied pack and six of six for the tailored pack. This model measures whether a citation addresses the intended fact. It gives no removal or appeal prediction.",
+    "unit": "Evidence slots matched out of six in this fictional example",
+    "series": [
+      {
+        "label": "Copied pack",
+        "value": 2
+      },
+      {
+        "label": "Tailored pack",
+        "value": 6
+      }
+    ],
+    "headers": [
+      "Review",
+      "Target evidence IDs",
+      "Copied evidence IDs",
+      "Copied matches",
+      "Tailored evidence IDs",
+      "Tailored matches"
+    ],
+    "rows": [
+      [
+        "A",
+        "A1 A2",
+        "A1 A2",
+        2,
+        "A1 A2",
+        2
+      ],
+      [
+        "B",
+        "B1 B2",
+        "A1 A2",
+        0,
+        "B1 B2",
+        2
+      ],
+      [
+        "C",
+        "C1 C2",
+        "A1 A2",
+        0,
+        "C1 C2",
+        2
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Business Profile Help — reporting status and one-time appeal",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Describes the statuses, eligible appeal workflow and up to ten review selections."
+    },
+    {
+      "title": "Google Maps User Contributed Content Policy — prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Explains the policy categories used to assess each disputed item."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment before appealing",
+    "href": "/#assessment",
+    "text": "Send the public review links, their current statuses and a brief note of the concern for each. Describe where any personal information appears and keep the underlying detail private."
+  },
+  "related": [
+    "/guides/google-review-removal-appeal/",
+    "/blog/multi-location-google-review-removal/",
+    "/guides/fake-google-reviews/"
+  ]
+}

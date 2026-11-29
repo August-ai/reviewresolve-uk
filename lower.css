@@ -199,6 +199,7 @@
 .assessment-options[open] summary { border-bottom: 1px solid var(--rr-rule); }
 .assessment-option-fields { padding: 12px; }
 .form-panel .assessment-option-fields label:last-child { margin-bottom: 0; }
+.assessment-option-fields .option-help { display: block; margin-top: 5px; color: var(--rr-text); font-size: .85rem; font-weight: 400; line-height: 1.5; }
 .form-panel label { margin-bottom: 12px; color: var(--rr-navy); font-size: .92rem; font-weight: 550; }
 .form-panel :is(input:not([type=checkbox]), select, textarea) {
   min-width: 0;
@@ -275,3 +276,7 @@
 @media (max-width: 360px) {
   .assessment-count { flex-direction: column; align-items: flex-start; gap: 6px; }
 }
+
+.source-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.4rem; }
+.process-sources { margin-top: 20px; }
+.process-sources .guidance-link { margin: 0; }

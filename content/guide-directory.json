@@ -1,0 +1,101 @@
+{
+  "tasks": [
+    {
+      "id": "assess",
+      "title": "Check whether a review can be challenged",
+      "description": "Compare what the review claims with the customer’s experience, the business involved and Google’s rules."
+    },
+    {
+      "id": "evidence",
+      "title": "Gather evidence",
+      "description": "Find the review link, document what changed and organise evidence for each review or location."
+    },
+    {
+      "id": "report",
+      "title": "Report, track or appeal a review",
+      "description": "Identify who published the review, check a report’s status and prepare evidence for an eligible appeal."
+    },
+    {
+      "id": "respond",
+      "title": "Respond to a review",
+      "description": "Decide when a public reply helps, what to say and which details to handle privately."
+    },
+    {
+      "id": "safety",
+      "title": "Handle privacy issues or threats",
+      "description": "Choose a route when a review contains personal information, a threat or a demand for payment."
+    },
+    {
+      "id": "listing",
+      "title": "Fix a listing or ownership issue",
+      "description": "Check which profile a review belongs to after a move, takeover, merger or change of practitioner."
+    },
+    {
+      "id": "hire",
+      "title": "Decide whether to hire help",
+      "description": "Compare fees, define the work you are approving and check who can act for the business."
+    }
+  ],
+  "audiences": [
+    { "id": "all-businesses", "title": "General business guidance" },
+    { "id": "clinics", "title": "Clinics, pharmacies and vets" },
+    { "id": "hospitality", "title": "Hospitality and events" },
+    { "id": "trades", "title": "Trades and automotive" },
+    { "id": "multi-site", "title": "Multi-site businesses and franchises" },
+    { "id": "professional-services", "title": "Agencies and professional services" },
+    { "id": "retail-services", "title": "Retail and personal services" },
+    { "id": "education-childcare", "title": "Education and childcare" }
+  ],
+  "articles": {
+    "aesthetics-clinic-review-photos": { "task": "safety", "audience": "clinics", "keywords": "cosmetic treatment image photograph patient consent identifying picture removal" },
+    "agency-google-review-removal-handover": { "task": "hire", "audience": "professional-services", "keywords": "marketing agency outsource handoff case owner status permissions client approval" },
+    "boiler-warranty-google-review": { "task": "assess", "audience": "trades", "keywords": "heating engineer manufacturer warranty guarantee installation service responsibility" },
+    "clinic-booking-agency-google-review": { "task": "assess", "audience": "clinics", "keywords": "private healthcare third party appointment intermediary booking platform refund billing consultation" },
+    "conveyancing-other-party-google-review": { "task": "assess", "audience": "professional-services", "keywords": "solicitor legal firm property buyer seller opposite party no client genuine experience SRA" },
+    "dental-review-patient-information": { "task": "safety", "audience": "clinics", "keywords": "dentist patient names confidentiality disclosure personal data identifiable treatment privacy" },
+    "dentist-left-practice-google-review": { "task": "listing", "audience": "clinics", "keywords": "individual practitioner dental office moved separate profile departed dentist prior visit" },
+    "driving-school-test-examiner-google-review": { "task": "assess", "audience": "education-childcare", "keywords": "driving instructor learner lesson exam vehicle examiner test booking DVSA DVA Northern Ireland complaints" },
+    "duplicate-google-reviews-two-accounts": { "task": "evidence", "audience": "all-businesses", "keywords": "copied complaint repeated wording suspicious spam fake duplicate text multiple accounts" },
+    "fertility-clinic-edited-google-review": { "task": "safety", "audience": "clinics", "keywords": "IVF edited changed review private medical details disclosure patient confidentiality HFEA" },
+    "former-employee-google-review": { "task": "evidence", "audience": "all-businesses", "keywords": "ex-staff ex employee employment grievance dismissal conflict of interest insider biased evidence" },
+    "franchise-google-review-removal": { "task": "hire", "audience": "multi-site", "keywords": "franchisor franchisee head office authority written approval regional branch scope payer" },
+    "garage-mot-wrong-test-centre-review": { "task": "assess", "audience": "trades", "keywords": "mechanic garage vehicle inspection MOT station different address drop off DVSA DVA" },
+    "google-business-profile-merge-unfamiliar-reviews": { "task": "listing", "audience": "all-businesses", "keywords": "GBP GMB Google Maps duplicate profiles combined wrong listing separate businesses merge support" },
+    "google-review-affiliate-link": { "task": "assess", "audience": "retail-services", "keywords": "advertising referral commission sponsored promotion solicitation discount promo code retailer" },
+    "google-review-appeal-finished": { "task": "hire", "audience": "all-businesses", "keywords": "one-time appeal completed final decision denied rejected second opinion audit cost quote" },
+    "google-review-appeals-evidence-per-review": { "task": "report", "audience": "all-businesses", "keywords": "declined rejected multiple appeals citation evidence attachments one time report reviewed no policy violation" },
+    "google-review-disappeared-came-back": { "task": "report", "audience": "all-businesses", "keywords": "reappeared missing restored returned repost same link case status edit date case tracking" },
+    "google-review-extortion-evidence": { "task": "safety", "audience": "all-businesses", "keywords": "blackmail ransom extortion pay take down one-star fraud scam fake reviews merchant form message" },
+    "google-review-quote-only": { "task": "assess", "audience": "trades", "keywords": "prospective customer quotation cancelled estimate no purchase no work done sales enquiry" },
+    "google-review-refund-threat": { "task": "safety", "audience": "all-businesses", "keywords": "refund demand threat more reviews dispute settlement blackmail extortion conditional removal live review" },
+    "google-review-removal-quote": { "task": "hire", "audience": "all-businesses", "keywords": "price pricing fees upfront pay on success cost written scope preparation charge invoice comparison" },
+    "google-review-report-manager-left": { "task": "report", "audience": "all-businesses", "keywords": "lost access former manager departing staff handover authorised account case reference transfer permissions" },
+    "google-review-screenshot-no-link": { "task": "evidence", "audience": "all-businesses", "keywords": "missing URL review link copy share screenshot capture identify review Google Maps listing" },
+    "google-review-staff-private-phone": { "task": "safety", "audience": "all-businesses", "keywords": "doxxing private mobile number telephone switchboard personal data quoted email disclosure staff privacy" },
+    "google-reviewer-changed-display-name": { "task": "evidence", "audience": "all-businesses", "keywords": "different author alias renamed reviewer public profile name edit same review link report follow-up" },
+    "google-reviews-after-business-takeover": { "task": "listing", "audience": "all-businesses", "keywords": "buying business new owner transfer ownership legacy inherited old ratings rebrand change trading name" },
+    "google-reviews-every-branch": { "task": "evidence", "audience": "multi-site", "keywords": "chain multiple sites location mismatch repeated complaint same reviewer duplicate branch visits" },
+    "google-reviews-public-event-politics": { "task": "assess", "audience": "hospitality", "keywords": "political commentary off topic public event protest venue campaign review bombing experience" },
+    "gym-membership-branch-google-review": { "task": "assess", "audience": "multi-site", "keywords": "leisure centre health club old branch new branch transfer membership cancellation billing central support" },
+    "hearing-clinic-device-recall-review": { "task": "assess", "audience": "clinics", "keywords": "audiology hearing aid recall device manufacturer product fitting aftercare MHRA complaint" },
+    "holiday-let-cancelled-booking-google-review": { "task": "assess", "audience": "hospitality", "keywords": "short stay rental host guest booking cancelled before check in reservation website Airbnb" },
+    "hotel-third-party-google-review": { "task": "report", "audience": "hospitality", "keywords": "booking site travel platform aggregator external publisher wrong property hotel Google Maps EEA" },
+    "letting-agency-landlord-repairs-review": { "task": "assess", "audience": "professional-services", "keywords": "estate agent lettings property management maintenance repair tenant landlord agent responsibility" },
+    "multi-location-google-review-removal": { "task": "hire", "audience": "multi-site", "keywords": "several branches budget prioritise triage location evidence cost preparation maximum fees regional manager" },
+    "nursery-google-review-names-child": { "task": "safety", "audience": "education-childcare", "keywords": "childcare safeguarding early years child names minor photo identifiable family personal information" },
+    "one-star-google-rating-no-text": { "task": "assess", "audience": "all-businesses", "keywords": "one star 1 star rating only blank review no comment no words star average score" },
+    "pending-google-review-report": { "task": "report", "audience": "all-businesses", "keywords": "decision pending waiting status in progress how long no response pay now stuck report" },
+    "pharmacy-google-review-wrong-seller": { "task": "listing", "audience": "clinics", "keywords": "chemist online store domain similar name wrong website dispensary medicine seller business identity" },
+    "physiotherapy-review-wrong-clinic": { "task": "listing", "audience": "clinics", "keywords": "physio shared premises same building suite address wrong practice unrelated business location" },
+    "private-gp-google-review-reply": { "task": "respond", "audience": "clinics", "keywords": "GP doctor practice patient confidentiality public reply template healthcare consultation privacy" },
+    "private-scan-clinic-companion-google-review": { "task": "assess", "audience": "clinics", "keywords": "diagnostic imaging ultrasound MRI companion relative visitor firsthand secondhand appointment waiting room" },
+    "promotional-spam-google-reviews-across-businesses": { "task": "evidence", "audience": "all-businesses", "keywords": "spam advertising repeated sales pitch unrelated listings multiple businesses voucher copied promotion" },
+    "recruitment-agency-applicant-google-review": { "task": "assess", "audience": "professional-services", "keywords": "recruiter candidate rejected job interview unsuccessful applicant placement hiring client experience" },
+    "reply-while-google-review-report-open": { "task": "respond", "audience": "all-businesses", "keywords": "respond comment reply while pending report dispute open case template public response draft" },
+    "restaurant-delivery-google-review": { "task": "assess", "audience": "hospitality", "keywords": "takeaway missing order late delivery courier third party platform food app Just Eat kitchen" },
+    "salon-previous-tenant-google-reviews": { "task": "listing", "audience": "retail-services", "keywords": "barber hairdresser new salon same address former occupier relocated old ratings wrong profile" },
+    "subcontractor-google-review": { "task": "assess", "audience": "trades", "keywords": "construction builder main contractor subcontracting tradesperson roofer paving quoted work customer responsibility" },
+    "vet-practice-viral-google-reviews": { "task": "evidence", "audience": "clinics", "keywords": "vet veterinary animal clinic viral post social media review bombing coordinated one-star surge chronology" },
+    "wedding-venue-supplier-google-review": { "task": "assess", "audience": "hospitality", "keywords": "event venue wedding supplier vendor contract deposit booking dispute conflict guest experience" }
+  }
+}

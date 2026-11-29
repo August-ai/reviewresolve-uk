@@ -1,0 +1,171 @@
+{
+  "slug": "vet-practice-viral-google-reviews",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A viral post is sending one-star reviews to our vet practice. What should we record?",
+  "description": "Build a timeline for a sudden burst of Google reviews at a UK vet practice. Separate first-hand feedback, explicit non-client posts and uncertain ratings.",
+  "category": "Clinics and practices",
+  "audience": "Veterinary practice directors and managers",
+  "lead": "A sudden burst of one-star ratings is a reason to record what is happening. Start with the public post and the affected practice listing, then check what each review says about the writer’s experience. The burst may include genuine client complaints as well as campaign posts.",
+  "visual": {
+    "title": "A burst of one-star reviews",
+    "subtitle": "Record the timing, then check what each review says.",
+    "alt": "A mock social post and a sequence of one-star reviews grouped by whether they describe a visit, expressly disclaim a visit, or give too little information."
+  },
+  "sections": [
+    {
+      "title": "Build one timeline for the practice",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Assign one person to record the incident and give branches a way to flag new posts. Save the campaign post’s public link, when the practice first saw it, which branch it names and whether it tells people to leave reviews. For each Google review, record the link, the listing, visible wording and the time staff first saw it. Label a first-seen time as an observation. It may be later than publication."
+        },
+        {
+          "type": "p",
+          "text": "Record the sequence before drawing conclusions. A news story or a widely shared complaint can prompt past clients to describe real visits. A review saying that its author has never used the practice gives a more specific fact to check. Repeated wording may help explain the pattern when you can connect it to a public prompt. A one-star rating without text supplies less information and cannot by itself establish who posted it or why."
+        }
+      ]
+    },
+    {
+      "title": "Give each review a next step",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Review wording and the first action to consider",
+          "headers": [
+            "What you can see",
+            "What to record",
+            "First action"
+          ],
+          "rows": [
+            [
+              "A review describes a reception call or a visit.",
+              "Capture the review link and the aspect of the service described.",
+              "Send the feedback to the practice’s usual complaints route. Check any separate policy issue."
+            ],
+            [
+              "A reviewer says they have never used the practice and repeats wording from the public prompt.",
+              "Record the exact review link and the public post, with the relevant passages.",
+              "Check Google’s genuine-experience policy and report the individual review if the evidence supports it."
+            ],
+            [
+              "A one-star rating includes no text.",
+              "Record the listing and first-seen time. Note the gap in the record.",
+              "Review it with any other evidence that directly connects it to the conduct of concern."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A real complaint still belongs in the practice’s normal process. Apply the RCVS guidance on confidentiality to any public reply. For example, invite the person to contact the practice manager directly and keep appointment, treatment and client details out of the reply. If a review contains a threat or private information, record where it appears and assess that concern under the applicable policy."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s official review reporting instructions",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Use the timeline to hand over a case",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · a video names the wrong branch",
+          "text": "A public video names the town-centre branch of a fictional veterinary practice but shows a different site. One new review explicitly says the writer has never used the practice and repeats the video’s call to leave a rating. Another describes booking an appointment by phone. The practice logs both reviews once, reports the first with the public prompt and sends the second to the practice manager to check the booking experience."
+        },
+        {
+          "type": "p",
+          "text": "Give the profile manager the affected branch and a short note per review. Where nobody demanded anything in exchange for removing reviews, use the relevant ordinary reporting route. Google has a separate process for negative-review extortion where someone demands money, goods or services."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s dedicated route for a demand linked to negative reviews",
+          "href": "https://support.google.com/business/answer/16404809?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "Worked study of a fictional ninety-minute review log",
+    "method": "The example starts when the practice first sees a public post. Each row records the number of one-star reviews first seen in the next thirty minutes. The three wording categories are mutually exclusive in this example. “Visit or call described” records what the author says. “Explicitly says no contact” records the author’s own statement. The remaining reviews are unclear. Add the three counts in each row to reproduce its bar. Add each category down the table to reproduce the category totals. The hours, counts and posts are invented. The exercise measures what someone could record and gives no removal prediction.",
+    "unit": "One-star reviews first seen per thirty-minute window",
+    "series": [
+      {
+        "label": "09:00–09:29",
+        "value": 2
+      },
+      {
+        "label": "09:30–09:59",
+        "value": 7
+      },
+      {
+        "label": "10:00–10:29",
+        "value": 3
+      }
+    ],
+    "headers": [
+      "First-seen window",
+      "Visit or call described",
+      "Explicitly says no contact",
+      "Unclear",
+      "Total observed"
+    ],
+    "rows": [
+      [
+        "09:00–09:29",
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        "09:30–09:59",
+        2,
+        3,
+        2,
+        7
+      ],
+      [
+        "10:00–10:29",
+        1,
+        1,
+        1,
+        3
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Maps content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Covers genuine experiences, rating manipulation, harassment, personal information and off-topic posts."
+    },
+    {
+      "title": "Google Business Profile · review reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains individual reports, report statuses and the one-time appeal where eligible."
+    },
+    {
+      "title": "RCVS guidance on social media and client confidentiality",
+      "url": "https://www.rcvs.org.uk/veterinary-professionals/conduct-and-guidance/supporting-guidance/28-social-media-online-networking-and-public-life",
+      "note": "See paragraphs 28.6 and 28.8–28.13 on client confidentiality and practice protocols."
+    },
+    {
+      "title": "Google’s guidance for businesses affected by negative-review extortion",
+      "url": "https://support.google.com/business/answer/16404809?hl=en-GB",
+      "note": "Covers demands for money, goods or services in exchange for removing reviews."
+    }
+  ],
+  "next": {
+    "label": "Request an assessment of specific Google reviews",
+    "href": "/#assessment",
+    "text": "Send the practice’s public listing, links to the reviews of concern and a brief summary of the public sequence. Keep client and animal treatment information within the practice."
+  },
+  "related": [
+    "/blog/one-star-google-rating-no-text/",
+    "/blog/google-review-extortion-evidence/",
+    "/guides/fake-google-reviews/"
+  ],
+  "brief": 15
+}

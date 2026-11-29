@@ -1,0 +1,174 @@
+{
+  "slug": "restaurant-delivery-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 22,
+  "title": "Can a restaurant challenge a Google review about a delivery that never arrived?",
+  "description": "Check who accepted, prepared and delivered the order before responding. Use six worked scenarios to find evidence for a disputed UK restaurant review.",
+  "category": "UK business sectors",
+  "audience": "Restaurant and takeaway operators",
+  "lead": "Ordering through a delivery app can involve the kitchen, a courier and the platform’s support team. Draw a line through the recorded steps before you decide whether to reply, investigate or report. An authentic order can support a genuine review even when a third party handled the delivery.",
+  "visual": {
+    "title": "Who handled the delivery?",
+    "subtitle": "Order · kitchen · hand-off · doorstep",
+    "alt": "A one-star restaurant review above an illustrated route from kitchen preparation and handover to the courier’s delivery record."
+  },
+  "sections": [
+    {
+      "title": "Trace the order from acceptance to delivery",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "First identify the listing, the relevant branch and the approximate time. Use your own merchant dashboard and kitchen records to see whether the restaurant accepted and prepared the order. Then check whether your staff delivered it or handed it to a courier assigned by a platform. Some marketplaces support both arrangements, so the app logo alone does not establish who made the delivery."
+        },
+        {
+          "type": "p",
+          "text": "A hand-off record can establish that a bag left the kitchen. A status of delivered tells you what the app recorded. Neither item independently confirms that the customer received the bag. If your restaurant staffed the route, check your own dispatch and contact records. If a platform arranged the courier, use its merchant support and ask what dispatch events it can verify for the order."
+        },
+        {
+          "type": "link",
+          "label": "Open Just Eat’s order management guidance for restaurants",
+          "href": "https://partnerinfo.just-eat.co.uk/en/your-business/order-management"
+        }
+      ]
+    },
+    {
+      "title": "Separate the food complaint from the location claim",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · one review, two questions",
+          "text": "A Birmingham takeaway receives a one-star review saying its chef never started the order and the courier delivered to the wrong house. The kitchen ticket and collection log show when the order went out. The restaurant can investigate the first claim internally. Its record ends at collection, so it asks the app to check the second. It replies about the experience without naming the courier or repeating the delivery address."
+        },
+        {
+          "type": "p",
+          "text": "A different restaurant might find that the review describes a branch across town or a dish sold by an unrelated venue with a similar name. Compare public menus and listings, then check shared kitchens, app-only menus and former branch names. If these checks support a specific wrong-business concern, save the two public links and identify the passage that makes the distinction clear."
+        }
+      ]
+    },
+    {
+      "title": "Choose the response you can defend",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "For a genuine order complaint, offer a private route to investigate. Keep addresses, order references and phone numbers out of public replies. A possible reply is ‘We’d like to check what happened to the order. Please contact us or use the order’s support option in the app.’",
+            "If the incident is unclear, say what you checked and what remains unverified. A missing kitchen record by itself gives you little to report when the review names no branch or date.",
+            "For a plausible Google policy breach, record the review link, listing and a short explanation of the mismatched fact. Google decides whether it breaches policy. Use the platform’s own help for payment, delivery or refund issues."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "See how to report a review on Google",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "study": {
+    "title": "Worked study of six delivery complaints",
+    "method": "These six fictional rows apply a rule for choosing the first record to inspect. Choose Listing and menu first when the claim names a different branch, trading name or service. Otherwise choose Kitchen record for a claim about food or acceptance, Courier record for a claim about post-collection delivery, and Clarify the order if the wording identifies no order or stage. Each row has one first check. To reproduce the chart, group the rows by First check and count them. The counts are from the exercise, so they cannot estimate how common these incidents are or whether a report would succeed.",
+    "unit": "Fictional claims by the first check to make",
+    "series": [
+      {
+        "label": "Kitchen record",
+        "value": 2
+      },
+      {
+        "label": "Courier record",
+        "value": 1
+      },
+      {
+        "label": "Listing and menu",
+        "value": 2
+      },
+      {
+        "label": "Clarify the order",
+        "value": 1
+      }
+    ],
+    "headers": [
+      "Case",
+      "Review claim",
+      "First check",
+      "Record or question",
+      "What remains uncertain"
+    ],
+    "rows": [
+      [
+        "A",
+        "The restaurant accepted the order then cancelled it",
+        "Kitchen record",
+        "Compare the order log and any cancellation reason visible to the merchant",
+        "Who initiated the cancellation"
+      ],
+      [
+        "B",
+        "The bag had a different meal from the one ordered",
+        "Kitchen record",
+        "Compare the submitted order with the kitchen ticket",
+        "Whether packaging or hand-off changed the contents"
+      ],
+      [
+        "C",
+        "The app marked my delivery complete but I received nothing",
+        "Courier record",
+        "Check the post-collection status with the courier operator",
+        "Whether the customer received the bag"
+      ],
+      [
+        "D",
+        "Your city-centre branch refused to accept my order",
+        "Listing and menu",
+        "Check both addresses and the branch listed on the app",
+        "Whether the central kitchen handled either listing"
+      ],
+      [
+        "E",
+        "Your venue delivered a dish listed under a different trader",
+        "Listing and menu",
+        "Compare the trading names and menus shown to the customer",
+        "Whether the restaurants share a kitchen or trading name"
+      ],
+      [
+        "F",
+        "Your delivery never came",
+        "Clarify the order",
+        "Ask through a private support channel for the branch and rough time",
+        "Which order or stage the reviewer means"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "title": "Google Maps content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Google sets its rules for genuine experiences and contributions about a specific place."
+    },
+    {
+      "title": "Google Business Profile review reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains the report and appeal routes for reviews left on Google."
+    },
+    {
+      "title": "Just Eat partner guidance on order management",
+      "url": "https://partnerinfo.just-eat.co.uk/en/your-business/order-management",
+      "note": "Explains how partners can handle orders and raise order errors with the platform."
+    },
+    {
+      "title": "Just Eat for Business customer terms",
+      "url": "https://business.just-eat.co.uk/customer-terms",
+      "note": "The Delivery of Food Products section gives one UK example of how a platform distinguishes merchant and platform delivery."
+    }
+  ],
+  "next": {
+    "label": "Check which reviews you can challenge",
+    "href": "/guides/fake-google-reviews/",
+    "text": "If a public review points to a different business or a separate policy concern, compare the evidence with Google’s rules. You can then send the public link and a short account of the concern for assessment."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/blog/google-review-quote-only/",
+    "/blog/hotel-third-party-google-review/"
+  ]
+}

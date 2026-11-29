@@ -1,0 +1,7 @@
+"Case","Event noted in the review","Current home club","Dated event’s first check","Outcome"
+"A","Access recorded at old club before transfer","B","A","Different first check"
+"B","New club attended on transfer date","B","B","Same first check"
+"C","Cancellation handled through group app","B","Central","Different first check"
+"D","New club team dealt with a class complaint","B","B","Same first check"
+"E","Old club team logged a complaint after transfer","B","A","Different first check"
+"F","No club, date or channel mentioned","B","Unknown","Unknown"

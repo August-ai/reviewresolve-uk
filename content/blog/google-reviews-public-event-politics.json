@@ -1,0 +1,193 @@
+{
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "slug": "google-reviews-public-event-politics",
+  "brief": 48,
+  "title": "Political Google reviews appeared after a public event. Which posts can you report?",
+  "description": "Decide which reviews describe a visit and which raise an off-topic concern after a public event. Use a seven-post fictional example, chart and CSV.",
+  "category": "Policy and evidence",
+  "audience": "UK venues and shops receiving reviews after a public event",
+  "lead": "Read what each review says about the place. A post about access, queues or treatment at the venue can describe a genuine experience even when it mentions politics. Where a review consists of general political or social commentary with no clear link to an experience at the listing, consider Google’s off-topic policy.",
+  "visual": {
+    "title": "Event feedback or commentary?",
+    "subtitle": "Find the link to an experience at the venue.",
+    "alt": "A mock event ticket and star-rating card alongside groups for venue experience, commentary only and posts that need context."
+  },
+  "sections": [
+    {
+      "title": "Tie the words to the location",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google Maps asks for content based on experiences at the specific place and disallows general political or social commentary. Save the affected listing, public review link, short passage and capture time. Record the event date separately from the date shown on Maps. If the same venue has a café, a rooftop room and a ticket desk, note the part of the operation the writer describes."
+        },
+        {
+          "type": "table",
+          "caption": "Checks to run before flagging a post",
+          "headers": [
+            "What the post describes",
+            "Useful check",
+            "First action"
+          ],
+          "rows": [
+            [
+              "A queue, an access problem or service on the event date",
+              "Does the review say what happened to the person?",
+              "Address service feedback or note what you still need to verify."
+            ],
+            [
+              "A political argument with no stated visit or service",
+              "Can you point to the complete wording that shows the argument is detached from a venue experience?",
+              "Consider the off-topic reason for that post."
+            ],
+            [
+              "Criticism of a public event alongside a specific complaint about staff or facilities",
+              "Which statements concern the venue or an interaction, and which stand alone?",
+              "Keep both passages together for context and assess the exact concern."
+            ],
+            [
+              "A one-star rating without text",
+              "Can you identify an independent concern from public facts?",
+              "Record what you can see and leave the reason unknown."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Keep the pattern useful without labelling people",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · feedback after a hall hire",
+          "text": "After a public meeting at a hired hall in Bristol, the manager finds posts about what the speakers said as well as comments about a blocked ramp and a queue at the entrance. The queue and ramp complaints get logged for the venue team. Posts that explicitly discuss a broadcast without describing the place get a separate line in the review log. One post links a political criticism to an account of being turned away. The manager preserves that full context for a closer check."
+        },
+        {
+          "type": "p",
+          "text": "A burst of posts close together may help explain why the manager is reviewing the listing. Timing does not establish who visited, whether people coordinated their posts or whether Google will agree with an off-topic report. The most useful log points to each post’s wording and distinguishes what is public from what the business can verify."
+        },
+        {
+          "type": "p",
+          "text": "Check the correct Business Profile in Google’s reporting tool and select a reason that fits the individual item. If other content raises a distinct policy concern, such as a private staff number, make a note of the affected passage without repeating the personal detail. Keep service feedback available to colleagues responsible for the venue."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Use the example to assign work",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The exercise below assigns one first action to each invented post. The categories help managers hand cases to a service or reporting lead. A mixed or uncertain post may move after you see more context. The exercise does not determine authenticity or eligibility."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "The rules on genuine experiences, misrepresentation, off-topic content and privacy."
+    },
+    {
+      "title": "Google Business Profile reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "How businesses report a review, check the result and find an eligible appeal."
+    }
+  ],
+  "next": {
+    "label": "Ask for an assessment of the relevant reviews",
+    "href": "/#assessment",
+    "text": "Share specific review links if available, the venue listing, and the passages you believe are detached from a location experience. Keep unrelated attendee and staff information out of the enquiry."
+  },
+  "related": [
+    "/blog/vet-practice-viral-google-reviews/",
+    "/blog/one-star-google-rating-no-text/",
+    "/guides/fake-google-reviews/"
+  ],
+  "study": {
+    "title": "Worked study of seven fictional posts after an event",
+    "method": "Mark whether the wording states a venue interaction and whether it contains general political commentary. Assign a post with an interaction and no general commentary to venue experience. Assign commentary without a stated interaction to commentary only. If both appear, send it for a mixed-content check. If neither appears, mark too little context. Count the rows in each category to reproduce the chart. The entries are invented and the exercise is about routing work.",
+    "unit": "Fictional review posts by first check",
+    "series": [
+      {
+        "label": "Venue experience",
+        "value": 3
+      },
+      {
+        "label": "Commentary only",
+        "value": 2
+      },
+      {
+        "label": "Mixed-content check",
+        "value": 1
+      },
+      {
+        "label": "Too little context",
+        "value": 1
+      }
+    ],
+    "headers": [
+      "Post",
+      "Invented review wording",
+      "Venue interaction stated",
+      "General political commentary stated",
+      "First check"
+    ],
+    "rows": [
+      [
+        "A",
+        "We waited at the front desk for 20 minutes before our tickets were checked.",
+        "Yes",
+        "No",
+        "Venue experience"
+      ],
+      [
+        "B",
+        "I used the accessible entrance and the ramp was blocked.",
+        "Yes",
+        "No",
+        "Venue experience"
+      ],
+      [
+        "C",
+        "I came for the meeting. The hearing loop did not work at the back.",
+        "Yes",
+        "No",
+        "Venue experience"
+      ],
+      [
+        "D",
+        "Watched the speech online. I disagree with the party’s transport platform.",
+        "No",
+        "Yes",
+        "Commentary only"
+      ],
+      [
+        "E",
+        "The party’s tax policy is unfair and I hope it loses the vote.",
+        "No",
+        "Yes",
+        "Commentary only"
+      ],
+      [
+        "F",
+        "Their election policy is appalling and staff turned me away at the venue door.",
+        "Yes",
+        "Yes",
+        "Mixed-content check"
+      ],
+      [
+        "G",
+        "One-star rating with no written review.",
+        "No",
+        "No",
+        "Too little context"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "google-review-removal-quote",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "What Should a Written Quote for Google Review Removal Include?",
+  "description": "Compare written quotes for UK Google review removal. Check which reviews are covered, who reports them, what an appeal costs and when each fee is due.",
+  "category": "Hiring and pricing",
+  "audience": "Owners comparing quotes",
+  "brief": 1,
+  "lead": "A useful Google review removal quote identifies the exact reviews covered, the work you are approving and what you would pay if each review stays online. Check these terms against your Google Business Profile before agreeing to the work, especially if somebody has already reported one of the reviews.",
+  "visual": {
+    "title": "Read the quote per review",
+    "subtitle": "Scope • preparation • success fee",
+    "alt": "Illustration of a review removal quote with separate rows for identified reviews, preparation fees and success fees."
+  },
+  "sections": [
+    {
+      "title": "Start with the review reference",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Check that each line in the scope identifies a public review link and the affected Google Business Profile. A single trading name can cover two shops or practices. For a business with several locations, the branch address matters just as much as the name. If you gave the provider a list of three reviews and it assessed all three, the quote should still identify exactly which ones it is asking you to commission."
+        },
+        {
+          "type": "p",
+          "text": "Ask the provider to describe the concern in one sentence for each review. “One-star review” identifies a rating. “The wording identifies a different branch and names a service this branch never offered” gives you something to examine. The provider should tell you if a genuine customer complaint or an uncertain identity weakens the case."
+        }
+      ]
+    },
+    {
+      "title": "Check who does what at each stage",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Questions to resolve in writing before approving work",
+          "headers": [
+            "What to check",
+            "What to ask for"
+          ],
+          "rows": [
+            [
+              "Preparation",
+              "What public evidence will you review, and who produces the case note?"
+            ],
+            [
+              "First report",
+              "Which review will be reported, who submits it and what happens if I need to use my Business Profile account?"
+            ],
+            [
+              "Open report",
+              "How will you check the decision? Which update will I receive while Google considers it?"
+            ],
+            [
+              "Appeal",
+              "Does the price cover preparing an eligible one-time appeal? Who submits it, and will I approve the evidence first?"
+            ],
+            [
+              "Fee trigger",
+              "What do I owe if a review stays up, disappears temporarily, or is edited? How will you verify the outcome and when will you invoice?"
+            ],
+            [
+              "End of work",
+              "What does follow-up include? How are extra reviews, cancellation, refunds and any applicable tax handled?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Google provides a free route to report a review and check its status. Depending on the decision and eligibility, you may be able to use a one-time appeal. If your own account is needed, agree which action you will take. Keep your password and sign-in codes to yourself."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s reporting and appeals instructions",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Read the price against a mixed outcome",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example for a plumbing firm",
+          "text": "The firm sends three review links for assessment. It approves paid preparation for A and B. The third is a complaint about a real appointment and stays out of the paid scope. The quote covers the first report for A and a review of new evidence before any separately agreed follow-up for B, which Google has already evaluated."
+        },
+        {
+          "type": "p",
+          "text": "At ReviewResolve’s rates, preparation for two approved reviews is £58. The service fees total £58 if neither is removed, £157 if one is removed and £256 if both are removed. These figures are before any applicable tax. Ask each provider for the three corresponding totals payable before you compare the quotes."
+        },
+        {
+          "type": "link",
+          "label": "Compare removal fees and example outcomes",
+          "href": "/google-review-removal-cost/"
+        }
+      ]
+    },
+    {
+      "title": "Write one short confirmation",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After the provider sends its proposal, repeat the scope back in your own words. A useful confirmation names the branch, approved review links, the work included and the agreed maximum payable if every approved review is removed. Keep the written response with your case records."
+        },
+        {
+          "type": "example",
+          "title": "A confirmation you can adapt",
+          "text": "Please confirm your proposed work covers review links A and B on our Bristol branch profile. Confirm what you will handle on each review, whether any appeal work is included, and the total payable if zero, one or both are removed. Tell us which actions you need our profile owner to complete before work starts."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Business Profile Help — reporting and appealing review decisions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "Google Business Profile Help — business profile owners and managers",
+      "url": "https://support.google.com/business/answer/3403100?hl=en-GB",
+      "note": "Covers Google account roles and managing access without sharing a password."
+    },
+    {
+      "title": "ReviewResolve service terms and fees",
+      "url": "/terms.html"
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment",
+    "href": "/#assessment",
+    "text": "Share the affected UK business, the public review link if you have it and any report already made. We will explain the proposed work and fees before you decide whether to proceed."
+  },
+  "related": [
+    "/google-review-removal-cost/",
+    "/guides/google-review-removal-appeal/",
+    "/blog/multi-location-google-review-removal/"
+  ]
+}

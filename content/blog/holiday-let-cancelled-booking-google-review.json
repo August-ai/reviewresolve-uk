@@ -1,0 +1,119 @@
+{
+  "slug": "holiday-let-cancelled-booking-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 30,
+  "category": "UK business sectors",
+  "audience": "Holiday-let owners, hosts and property managers",
+  "title": "Can you challenge a Google review from someone whose holiday-let booking was cancelled?",
+  "description": "Separate booking and cancellation feedback from claims about an overnight stay. Check the property, timing and publisher before challenging a Google review.",
+  "lead": "A person can have a real experience of booking, messaging or cancellation even when they never spent a night at the property. Focus on what the review claims. If it describes an overnight stay that your records do not support, check the exact property, reservation and date before you report that passage.",
+  "visual": {
+    "title": "Cancelled before check-in",
+    "subtitle": "Separate the booking experience from any claim about a stay",
+    "alt": "A low-star holiday-let review above a timeline showing a booking, its cancellation and a check-in the host cannot confirm."
+  },
+  "sections": [
+    {
+      "title": "Identify the publisher and the property",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the public review and save the precise holiday let or management company listing where it appears. Check the named property, its public address and the booking channel. A letting agent may handle several cottages with similar names. Someone writing about the booking service may have dealt with the operator even if they never stayed at the cottage the review names."
+        },
+        {
+          "type": "p",
+          "text": "If the review comes from a booking website, check that publisher’s process. Airbnb, for example, describes different review options for bookings cancelled before the day of check-in and certain bookings cancelled on or after it. Airbnb’s eligibility rules apply to Airbnb reviews. For a Google review, use Google’s content and reporting rules."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s help on third-party reviews",
+          "href": "https://support.google.com/business/answer/10286840?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Write down the steps the guest actually experienced",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Evidence to check before responding to a cancelled-booking review",
+          "headers": [
+            "Claim or event",
+            "What to compare",
+            "How to use it"
+          ],
+          "rows": [
+            [
+              "‘They cancelled my weekend with little notice’",
+              "The confirmation, cancellation event and notice sent to the traveller.",
+              "Investigate the booking experience, even if there was no stay."
+            ],
+            [
+              "‘I waited outside and they never sent the code’",
+              "The messages, arrival window and whether the guest arrived or was redirected.",
+              "Check the possible arrival experience. Lack of overnight occupancy tells you little about a doorstep interaction."
+            ],
+            [
+              "‘The bedroom was damp during our two-night stay’",
+              "Whether the account identifies the correct property and whether there was access, a replacement booking or a stay via another channel.",
+              "Flag a precise property or stay mismatch only if the evidence supports it."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Fictional example · a cancelled Whitby booking",
+          "text": "A host cancels a Friday booking on Tuesday and messages the person who reserved it. Later, a one-star review criticises the notice and says the reviewer slept on a sofa bed at the cottage. The host checks whether someone in the booking party actually stayed under a replacement reservation. The cottage’s published room details also differ from the review. The host accepts that the cancellation exchange happened and records which claim about the stay remains in dispute."
+        }
+      ]
+    },
+    {
+      "title": "Keep the public reply separate from the report",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For a genuine cancellation or communication complaint, offer a private way to follow up. You might say, ‘We’d like to look into the booking and the notice you received. Please contact us through your original booking channel so we can check the details.’ Keep the booking reference, guest and access information out of the public response."
+        },
+        {
+          "type": "p",
+          "text": "If a specific claim about the property or stay appears inaccurate, compare the public listing and review wording and record what your authorised booking records establish. Distinguish a booking that was cancelled from a person who can confidently be shown to have had no access. Google decides whether its rules apply. Use the original booking support route for the reservation, payment or refund itself."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s instructions for reporting a review",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps policy on genuine experiences and the correct place",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google Business Profile review reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "Google’s guidance on reviews from other websites",
+      "url": "https://support.google.com/business/answer/10286840?hl=en-GB"
+    },
+    {
+      "title": "Airbnb Help Centre on reviews after a host cancels",
+      "url": "https://www.airbnb.co.uk/help/article/368",
+      "note": "One provider’s own review rules. It distinguishes cancellation before the check-in day from later host cancellations."
+    }
+  ],
+  "next": {
+    "label": "Request a free assessment",
+    "href": "/#assessment",
+    "text": "Send the public listing and review links and explain which part appears to describe the wrong property or an experience beyond the booking. Keep guest messages and booking identifiers private."
+  },
+  "related": [
+    "/blog/hotel-third-party-google-review/",
+    "/blog/google-review-quote-only/",
+    "/guides/fake-google-reviews/"
+  ]
+}

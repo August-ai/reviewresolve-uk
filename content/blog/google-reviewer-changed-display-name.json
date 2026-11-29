@@ -1,0 +1,126 @@
+{
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "slug": "google-reviewer-changed-display-name",
+  "brief": 49,
+  "title": "A Google reviewer changed their display name after we reported them. Can we still find the review?",
+  "description": "Use the direct review link, Google’s report status and dated observations to find a reported review after its display name changes.",
+  "category": "Policy and evidence",
+  "audience": "UK owners and branch managers following up a Google review report",
+  "lead": "Start with the review, the listing and the existing report. Google lets contributors choose and change the name and photo attached to public posts. The name shown today can differ from your original screenshot, so use the direct review link and report status to match the item.",
+  "visual": {
+    "title": "Same review, different name?",
+    "subtitle": "Compare the link, listing and report status.",
+    "alt": "Two dated star-rating cards show different display labels and the same review link, alongside a box showing the report status."
+  },
+  "sections": [
+    {
+      "title": "Match the item before interpreting the change",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open the original review from the case note and check that it points to the right Business Profile. A branch’s general Maps link may open the page without identifying the individual contribution. Look for the original report date, rating and a short excerpt that helps distinguish it from other reviews. Open Google’s Reviews Management Tool using the account associated with the business profile and check which item the tool shows."
+        },
+        {
+          "type": "table",
+          "caption": "Three ways an apparent name change can show up",
+          "headers": [
+            "What you can see",
+            "What to record",
+            "What to do next"
+          ],
+          "rows": [
+            [
+              "The saved direct review link opens the contribution on the right branch, with a different display label.",
+              "Both observation dates, the review link and what differs today.",
+              "Use the existing case and continue checking its status."
+            ],
+            [
+              "Both posts look alike but you can verify different direct review links.",
+              "Each link, wording and rating. Note which one was reported.",
+              "Keep separate records and check each review’s status on its own."
+            ],
+            [
+              "A saved link opens only the listing, and several posts match the old screenshot.",
+              "The listing, screenshot date, excerpt and what remains unresolved.",
+              "Find an identifiable contribution or report entry before making a follow-up claim."
+            ]
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Record the evidence instead of guessing who posted it",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · one review changes its label",
+          "text": "A repair shop reports a one-star review about a service provided by a different company. When the manager follows the original direct link a week later, the same contribution shows a new display label. The manager updates the case with the same link and the day the change was seen. Google’s tool still shows a pending report. The shop keeps the original report and avoids opening a second case just because a label changed."
+        },
+        {
+          "type": "p",
+          "text": "The review text and rating can change as well. Google says an edited review displays the last edit date. Keep your capture date separate from the date shown on Maps. A recent date on a similar review can reflect editing, though it can also belong to a separate contribution. Record the exact change you can see and avoid claiming why it happened."
+        },
+        {
+          "type": "p",
+          "text": "An altered display label provides no evidence on its own that someone impersonated another person or made a false statement. Leave identity guesses, profile searches and unrelated public posts outside the case note. If the review itself supports an impersonation concern, explain what it says and how that violates the relevant policy."
+        },
+        {
+          "type": "link",
+          "label": "See how Google allows custom public display names",
+          "href": "https://support.google.com/maps/answer/15294714?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Follow the current case status",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "If it remains pending, preserve the updated observation and check the existing report again. Record the reported date separately from the date shown on the review.",
+            "If Google found no policy violation and offers a one-time appeal, use the original link and describe the exact policy issue and any material content change.",
+            "If your record is incomplete, start from the right listing and report status. A saved screenshot can help identify the review, especially if it includes the branch, date or distinctive wording."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps and Search public profile settings",
+      "url": "https://support.google.com/maps/answer/15294714?hl=en-GB",
+      "note": "Explains custom public display names and photos and how contributors can edit them."
+    },
+    {
+      "title": "Google Maps review editing and sharing",
+      "url": "https://support.google.com/maps/answer/6230175?hl=en-GB",
+      "note": "Describes review edits, sharing and the display of dates after editing."
+    },
+    {
+      "title": "Google Business Profile reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "How businesses report a review, check the result and find an eligible appeal."
+    },
+    {
+      "title": "Google Maps prohibited and restricted content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "The rules on genuine experiences, misrepresentation, off-topic content and privacy."
+    }
+  ],
+  "next": {
+    "label": "Check the appeal options for this review",
+    "href": "/guides/google-review-removal-appeal/",
+    "text": "Use the review link, the current report status and the relevant policy concern to plan a follow-up. If you request help, describe what changed and leave out guesses about the reviewer."
+  },
+  "related": [
+    "/blog/google-review-disappeared-came-back/",
+    "/blog/google-review-screenshot-no-link/",
+    "/blog/google-review-appeals-evidence-per-review/"
+  ]
+}

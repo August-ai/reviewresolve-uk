@@ -11,6 +11,11 @@ const countInput = document.querySelector('#review-count');
 const formCount = document.querySelector('#form-count');
 const removedInput = document.querySelector('#removed-count');
 const reviewSteppers = document.querySelectorAll('[data-review-step]');
+// The initial estimate also works with a cached or unavailable configuration file.
+const fees = window.REVIEWRESOLVE_CONFIG?.fees ?? {
+  preparation: Number(document.querySelector('#upfront-total')?.textContent?.replace('£', '')),
+  removal: Number(document.querySelector('#success-total')?.textContent?.replace('£', ''))
+};
 const money = amount => new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP', maximumFractionDigits: 0 }).format(amount);
 const normaliseCount = value => Math.max(1, Math.min(50, Math.trunc(Number(value) || 1)));
 let previousCount = 1;
@@ -21,9 +26,9 @@ function updateEstimate(value, fromRange = false) {
   const removed = fromRange ? Number(removedInput.value) : wasAll ? count : Math.min(Number(removedInput.value), count);
   countInput.value = count; formCount.value = count; removedInput.max = count; removedInput.value = removed;
   document.querySelector('#removed-label').textContent = `${removed} ${removed === 1 ? 'review is' : 'reviews are'}`;
-  document.querySelector('#upfront-total').textContent = money(count * 29);
-  document.querySelector('#success-total').textContent = money(removed * 99);
-  document.querySelector('#estimate-total').textContent = money(count * 29 + removed * 99);
+  document.querySelector('#upfront-total').textContent = money(count * fees.preparation);
+  document.querySelector('#success-total').textContent = money(removed * fees.removal);
+  document.querySelector('#estimate-total').textContent = money(count * fees.preparation + removed * fees.removal);
   reviewSteppers.forEach(button => {
     const nextCount = count + Number(button.dataset.reviewStep);
     button.disabled = nextCount < 1 || nextCount > 50;
@@ -55,9 +60,11 @@ let downloadUrl;
 let pendingRequest;
 if (form) {
   submit.disabled = false;
-  if (live) {
-    document.querySelector('#preview-notice').hidden = true;
-    submit.textContent = 'Request my free assessment';
+  if (!live) {
+    const notice = document.querySelector('#preview-notice');
+    notice.hidden = false;
+    notice.textContent = 'Download a copy of your request in this preview.';
+    submit.textContent = 'Prepare my assessment request';
   }
 }
 form?.addEventListener('submit', async event => {
@@ -78,15 +85,15 @@ form?.addEventListener('submit', async event => {
       `Email: ${detail('email_address')}`,
       `Phone: ${detail('phone_number')}`,
       `Number of reviews: ${count}`,
-      `Public link: ${detail('review_url')}`,
+      `Google profile link or business details: ${detail('review_url')}`,
       '',
       `Review concern: ${detail('concern_category')}`,
       `Review links:\n${detail('review_links')}`,
       `Context: ${detail('reason')}`,
       '',
-      `Upfront service fees if approved: ${money(count * 29)}`,
-      'Success fees: £99 per successful removal',
-      `Total service fees if all removed: ${money(count * 128)}`,
+      `Upfront service fees if approved: ${money(count * fees.preparation)}`,
+      `Success fees: ${money(fees.removal)} per successful removal`,
+      `Total service fees if all removed: ${money(count * (fees.preparation + fees.removal))}`,
       'Any applicable tax and written terms must be confirmed before paid work.',
       '',
       'This request was prepared locally. It has not been sent to ReviewResolve.'

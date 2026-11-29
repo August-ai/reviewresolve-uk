@@ -1,0 +1,131 @@
+{
+  "slug": "fertility-clinic-edited-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "A fertility clinic’s Google review was edited to add private details. What should we save?",
+  "description": "Compare two versions of a fertility clinic’s Google review, safely note an identifying disclosure and find the reporting or appeal route for its current status.",
+  "category": "Clinics and practices",
+  "audience": "Fertility clinic operations and governance leads",
+  "lead": "Save the review link and the location of the new detail, then pass the concern to the clinic’s designated lead. A version log can help the person reporting the review show what changed without repeating a patient’s name or treatment information in a reply or general enquiry.",
+  "visual": {
+    "title": "One review, two versions",
+    "subtitle": "Mark the added disclosure without repeating it.",
+    "alt": "Two fictional snapshots of the same fertility clinic review with an opaque redaction on the added line in the second snapshot and a version note."
+  },
+  "sections": [
+    {
+      "title": "Record what changed and when you saw it",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Save the public profile and individual review links. Google says that when a reviewer edits a post, its displayed date changes to the latest edit date. Write down the date as displayed and separately note when staff observed each version. If staff never saw the earlier version, record that gap and work from the current content. Where the display says “a day ago”, keep that wording beside the time when staff saw it."
+        },
+        {
+          "type": "p",
+          "text": "Record the paragraph or sentence where the disclosure appears and describe the type of information. An example note is “A new sentence in the third paragraph links an identifiable third party to fertility treatment.” The designated clinic lead can decide whether a restricted internal copy is needed under the clinic’s own processes. Prepare a redacted summary for ordinary handoffs and share the minimum necessary through any approved reporting channel."
+        }
+      ]
+    },
+    {
+      "title": "Use a version record that a second person can check",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · a new sentence changes the concern",
+          "text": "A clinic receives a two-star review about slow replies. A staff member later notices an added sentence that identifies another person and refers to their treatment. The review link still opens the updated text. The clinic records the observation, restricts access to any necessary material and sends the annotated handoff to the colleague who manages the listing. The service complaint goes to a separate internal owner."
+        },
+        {
+          "type": "table",
+          "caption": "Fictional version log for one public review link",
+          "headers": [
+            "When staff saw it",
+            "Content summary with identities omitted",
+            "Action or open question"
+          ],
+          "rows": [
+            [
+              "Tuesday at 09:15",
+              "Version 1 describes slow replies.",
+              "Keep the existing service complaint reference."
+            ],
+            [
+              "Wednesday at 14:40",
+              "Version 2 adds a sentence linking a third party to treatment.",
+              "Record its location and check the current Google report status."
+            ],
+            [
+              "Wednesday at 15:10",
+              "Link still shows version 2. An earlier report decision is visible.",
+              "Establish which version the earlier report described and whether an appeal is available."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The Human Fertilisation and Embryology Authority’s Code of Practice contains guidance for licensed centres on confidentiality and privacy. Keep that internal governance work separate from the Google report. The addition of information by a reviewer does not, on its own, establish its source. Where the clinic suspects the information came from its own records, raise that concern through its incident procedures."
+        }
+      ]
+    },
+    {
+      "title": "Choose the reporting step for the current version",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "If this is the first report, identify the relevant current passage and check Google’s personal-information policy and report reasons.",
+            "If a report is pending, record what changed and retain the case reference. Check the current status before making further submissions.",
+            "If Google declined the earlier report and the tool offers an appeal, use the evidence note to explain exactly what the current review contains and what the earlier report addressed. Google describes this as a one-time appeal.",
+            "If the appeal is complete, retain the decision and verify the current version. An edit alone does not show that another appeal is available."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Check the review status in Google’s Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        },
+        {
+          "type": "p",
+          "text": "Keep any public reply general. A suitable response can invite people with concerns to contact the clinic privately without confirming that the writer or anyone named attended, or discussing care in public."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps content policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Covers genuine experiences, rating manipulation, harassment, personal information and off-topic posts."
+    },
+    {
+      "title": "Google Business Profile · review reporting and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains individual reports, report statuses and the one-time appeal where eligible."
+    },
+    {
+      "title": "Google’s guidance on edited reviews and their displayed dates",
+      "url": "https://support.google.com/maps/answer/6230175?hl=en-GB",
+      "note": "Explains how the latest edit changes the visible post date."
+    },
+    {
+      "title": "HFEA Code of Practice for licensed centres",
+      "url": "https://portal.hfea.gov.uk/media/yrkn55xa/2024-10-01-hfea-code-of-practice-v9-4.pdf",
+      "note": "See guidance note 30 on confidentiality and privacy."
+    },
+    {
+      "title": "HFEA guidance for clinics on incidents",
+      "url": "https://portal.hfea.gov.uk/knowledge-base/other-guidance/clinic-incidents/",
+      "note": "Supports the clinic’s separate process for assessing incidents."
+    }
+  ],
+  "next": {
+    "label": "Request an assessment of the edited review",
+    "href": "/#assessment",
+    "text": "Give us the public review link and any Google report status. Describe the affected paragraph and the kind of detail added. Leave patient names, treatment details and screenshots containing private information out of the initial enquiry."
+  },
+  "related": [
+    "/guides/google-review-removal-appeal/",
+    "/blog/google-review-disappeared-came-back/",
+    "/blog/dental-review-patient-information/"
+  ],
+  "brief": 17
+}

@@ -1,0 +1,14 @@
+# Also omit operational files if Pages is still using its branch-based Jekyll build.
+exclude:
+  - "*.md"
+  - "*.cjs"
+  - "*.json"
+  - apps-script
+  - content
+  - _planning
+  - preview
+  - dist
+  - node_modules
+  - scripts
+  - tools
+  - tests

@@ -1,0 +1,131 @@
+{
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "Clinics and practices",
+  "slug": "pharmacy-google-review-wrong-seller",
+  "title": "A Pharmacy’s Google Review Describes a Different Online Seller. How Can It Show the Difference?",
+  "description": "Check the exact website, seller details and fulfilment arrangement before reporting a Google review that appears to describe another pharmacy or shop.",
+  "audience": "Independent pharmacy owners",
+  "brief": 16,
+  "lead": "A Google review about a missing delivery may be meant for an online shop with a similar name. Compare the seller’s website and published business details with your pharmacy and any fulfilment partners. The strongest report explains precisely why the experience appears to belong elsewhere.",
+  "visual": {
+    "title": "Same name. Different online seller.",
+    "subtitle": "Match the review to the domain and published seller.",
+    "alt": "A one-star delivery review and two storefront cards showing different website domains for the local pharmacy and the online seller."
+  },
+  "sections": [
+    {
+      "title": "Check which business the reviewer describes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Find the pharmacy listing that shows the review and copy its public link. Note the exact website or trading name the review refers to if it provides one. A familiar-looking display name or logo is weak evidence. Look for a different domain, seller address, or description of a service that your pharmacy does not operate."
+        },
+        {
+          "type": "p",
+          "text": "Check your own public website, checkout and contact pages. Verify whether any online service or delivery partner trades under your name or sends parcels on your behalf. Customers sometimes know the name from checkout and see another name on a parcel. If your pharmacy handled any part of the service, the fact that a partner appears in the review does not establish it belongs to another business."
+        }
+      ]
+    },
+    {
+      "title": "Compare the public evidence",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Worked example · similar names, different sellers",
+          "text": "A fictional pharmacy in Swansea receives a one-star review about an online order from a shop with a similar name. The review identifies rivergate-online.example. The affected local pharmacy points customers to rivergate-pharmacy.example for its address and opening hours. The other domain’s public contact page lists a different seller and address, and the owner confirms that the local pharmacy has no relationship with it. Together the exact domain, distinct seller and lack of an arrangement support a possible listing mismatch."
+        },
+        {
+          "type": "table",
+          "caption": "What each check contributes to the fictional case",
+          "headers": [
+            "Check",
+            "What to record",
+            "What it cannot establish alone"
+          ],
+          "rows": [
+            [
+              "Exact domain in the review",
+              "Compare the full domain with the website on the affected Google listing.",
+              "Whether another domain acts on behalf of the pharmacy."
+            ],
+            [
+              "Public seller or operator details",
+              "Record the published trading name and business address.",
+              "Which company handled an individual order."
+            ],
+            [
+              "Pharmacy premises register where relevant",
+              "Compare the registered premises details with the public storefront.",
+              "Who processed checkout, shipped a parcel or sent a message."
+            ],
+            [
+              "Your own fulfilment arrangements",
+              "Confirm whether you, an agent or a delivery partner handled the type of order.",
+              "Whether the reviewer intended to post to a different listing."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Choose the route for the issue you found",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The MHRA’s FakeMeds guidance points to the General Pharmaceutical Council register for pharmacies in Great Britain and to online seller guidance for Northern Ireland. The Pharmaceutical Society of Northern Ireland has its own premises register. Check the relevant register if it helps identify the premises. A Google report deals with where the review belongs. A concern about an online medicines seller can go to the MHRA through its separate route."
+        },
+        {
+          "type": "p",
+          "text": "If the review itself appears misplaced, describe the mismatch using Google’s relevance and genuine-experience policy. Include the review reference, affected listing, public pages and a brief line on whether your pharmacy or a partner provides the service described. Keep order numbers, addresses of customers, prescription information and private correspondence out of your initial enquiry."
+        },
+        {
+          "type": "p",
+          "text": "When copying a web address from someone’s correspondence, use the public storefront or legal information page. Order-tracking links can contain tokens that reveal an individual order. If the evidence remains ambiguous, a neutral public reply can direct the reviewer to your published contact details without accepting responsibility for the sale or naming the other seller."
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s instructions for reporting a misplaced review",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Check or report a suspicious online medicines seller with the MHRA",
+          "href": "https://www.gov.uk/check-suspicious-online-medicine-seller"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps policy for genuine and relevant experiences",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google’s review reporting and appeals guidance",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "MHRA guide to checking registered pharmacies and online sellers",
+      "url": "https://fakemeds.campaign.gov.uk/"
+    },
+    {
+      "title": "Pharmaceutical Society of Northern Ireland’s pharmacy premises register information",
+      "url": "https://psni.org.uk/pharmacies-monthly-premises-register-upload/"
+    },
+    {
+      "title": "MHRA suspicious online medicines seller service",
+      "url": "https://www.gov.uk/check-suspicious-online-medicine-seller"
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "Send the Google listing, the disputed review reference and the public seller website if known. A short note on the domain mismatch and any fulfilment relationship will help us assess the right route."
+  },
+  "related": [
+    "/blog/physiotherapy-review-wrong-clinic/",
+    "/guides/fake-google-reviews/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

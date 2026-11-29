@@ -1,0 +1,133 @@
+{
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "Clinics and practices",
+  "slug": "private-gp-google-review-reply",
+  "title": "How Can a Private GP Practice Reply to a Google Review Without Confirming Who Is a Patient?",
+  "description": "A practical UK GP guide to public Google replies, including a copyable confidentiality-safe response and a separate checklist for reporting abuse.",
+  "audience": "Private GP practice managers",
+  "brief": 11,
+  "lead": "A practice can acknowledge that someone has raised a concern and point them to its private complaints route. Keep the public reply general, even when the reviewer appears to have shared their own details. If the post raises a Google policy concern, consider reporting it separately.",
+  "visual": {
+    "title": "Reply without confirming care",
+    "subtitle": "Acknowledge the concern. Move case details offline.",
+    "alt": "A one-star practice review, a general public reply and a separate private complaints route."
+  },
+  "sections": [
+    {
+      "title": "Decide who should see the review",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Give the review to the person responsible for practice feedback. Ask them to separate any issue for the internal complaints process from the decision to post a public reply. If an allegation needs urgent clinical or practice follow-up, use the practice’s usual process. A reply under the review does not investigate the complaint or make it suitable for a public exchange."
+        },
+        {
+          "type": "p",
+          "text": "The GMC’s guidance for medical professionals covers public criticism, including on social media. It says to protect confidential information and warns that a denial can reveal details by inference. If the review gives a date and a treatment, a reply that disputes only the treatment may appear to confirm the date. Apply the same care to a glowing account as to a one-star review."
+        }
+      ]
+    },
+    {
+      "title": "Test the draft against what a reader could infer",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Three common drafts and what a public reader could infer",
+          "headers": [
+            "Draft the practice considers",
+            "What readers might learn",
+            "A better handling route"
+          ],
+          "rows": [
+            [
+              "“We checked your notes and found no error.”",
+              "The practice has a record for this person.",
+              "Use the private complaints process."
+            ],
+            [
+              "“The doctor offered you another appointment.”",
+              "There was an appointment and further care was discussed.",
+              "Keep the content of the conversation private."
+            ],
+            [
+              "“We cannot discuss individual matters in public. Please use the complaints contact on our website.”",
+              "The practice gives the same general route to everyone.",
+              "A public acknowledgement may be appropriate."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Avoid addressing the reviewer as an established patient or quoting information they chose to post. Read the draft alongside the original review. Remove names, exact events and phrases that only make sense if the person used the service. Publish a short general reply when it helps someone find the right contact. A practice can also handle the concern privately without posting a reply."
+        },
+        {
+          "type": "p",
+          "text": "Have an authorised colleague review any draft that mentions the allegation. If the practice has already published a reply that identifies someone or reveals case details, Google’s reply tools allow the practice to edit or remove its own response. Take the issue to the practice’s information governance lead so they can decide what follow-up is appropriate."
+        }
+      ]
+    },
+    {
+      "title": "Use one response for any reviewer",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Worked example · a review about a promised callback",
+          "text": "A reviewer says a private GP practice failed to return a call and describes a consultation. The manager refers the callback concern through the practice’s complaints process. The public reply applies to anyone reading it: “We take feedback about communication seriously. Our practice cannot discuss individual matters in public. Please use the complaints contact on our website if you would like the practice to look into a concern.”"
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s instructions for posting or editing public replies",
+          "href": "https://support.google.com/business/answer/3474050?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Check whether the post raises a separate policy issue",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A complaint about a callback or cost may start a private complaints conversation. If the same review also publishes another person’s private details or contains a threat, identify that part of the post and check Google’s policy. Use the practice’s reporting access and describe the issue without repeating sensitive wording. If a report is already open, check its status before submitting another."
+        },
+        {
+          "type": "p",
+          "text": "Keep the affected practice listing, the public review reference if suitable and the status of any Google report. Leave patient identifiers, case details and screenshots with private information inside the practice’s secure handling process."
+        },
+        {
+          "type": "link",
+          "label": "Read Google’s review reporting and appeal instructions",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "GMC confidentiality guidance for responding to public criticism",
+      "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---responding-to-criticism-in-the-media",
+      "note": "Covers public criticism in print, broadcast and social media."
+    },
+    {
+      "title": "GMC guidance on social media and patient confidentiality",
+      "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/using-social-media-as-a-medical-professional/using-social-media-as-a-medical-professional",
+      "note": "See paragraphs 18–20 on confidentiality and how details can identify someone when combined."
+    },
+    {
+      "title": "Google Business Profile guidance on public replies",
+      "url": "https://support.google.com/business/answer/3474050?hl=en-GB"
+    },
+    {
+      "title": "Google Maps policy on private information and harassment",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "If a review may breach Google’s policy, share the practice listing and a brief description of the policy concern. Keep consultation details and patient records within the practice."
+  },
+  "related": [
+    "/blog/dental-review-patient-information/",
+    "/blog/private-scan-clinic-companion-google-review/",
+    "/guides/fake-google-reviews/"
+  ]
+}

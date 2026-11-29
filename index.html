@@ -12,13 +12,24 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://reviewresolve.co.uk/">
   <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="ReviewResolve">
+  <meta property="og:image" content="https://reviewresolve.co.uk/assets/high-street.webp">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="design.css">
   <link rel="stylesheet" href="lower.css">
   <script src="config.js" defer></script>
   <script src="app.js" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"ReviewResolve Google review removal","serviceType":"Google review removal assistance","url":"https://reviewresolve.co.uk/","areaServed":{"@type":"Country","name":"United Kingdom"},"provider":{"@type":"Organization","name":"ReviewResolve","url":"https://reviewresolve.co.uk/"},"description":"Assessment, report preparation and agreed follow-up for Google reviews that may violate policy. £29 upfront per review plus £99 per successful removal. Removal is not guaranteed."}</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {"@type": "Organization", "@id": "https://reviewresolve.co.uk/#organisation", "name": "ReviewResolve", "url": "https://reviewresolve.co.uk/"},
+      {"@type": "WebSite", "@id": "https://reviewresolve.co.uk/#website", "url": "https://reviewresolve.co.uk/", "name": "ReviewResolve", "inLanguage": "en-GB", "publisher": {"@id": "https://reviewresolve.co.uk/#organisation"}},
+      {"@type": "Service", "@id": "https://reviewresolve.co.uk/#service", "name": "ReviewResolve Google review removal", "serviceType": "Google review removal assistance", "url": "https://reviewresolve.co.uk/", "areaServed": {"@type":"Country","name":"United Kingdom"}, "provider": {"@id":"https://reviewresolve.co.uk/#organisation"}, "description": "Free assessment, report preparation and agreed follow-up. £29 upfront per approved review plus £99 per successful removal."}
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,7 +41,7 @@
   </div>
   <header class="masthead">
     <div class="container navigation">
-      <a class="rr-brand" href="index.html" aria-label="ReviewResolve home">
+      <a class="rr-brand" href="/" aria-label="ReviewResolve home">
         <img src="assets/favicon.svg" alt="" width="36" height="36">
         <span>Review<b>Resolve</b></span>
       </a>
@@ -39,7 +50,8 @@
         <a href="#reviews">Review eligibility</a>
         <a href="#how-it-works">How it works</a>
         <a href="#pricing">Fees</a>
-        <a href="#faq">FAQs</a>
+        <a href="/guides/">Review help directory</a>
+        <a href="/blog/">Blog</a>
         <a class="button mast-cta" href="#assessment">Free assessment</a>
       </nav>
     </div>
@@ -47,7 +59,10 @@
   <main id="main">
     <section class="lead-section" aria-labelledby="hero-title">
       <div class="lead-main">
-        <img class="lead-photo" src="assets/high-street.webp" alt="" width="1200" height="800" fetchpriority="high">
+        <picture>
+          <source media="(max-width: 690px)" srcset="/assets/high-street-mobile.webp">
+          <img class="lead-photo" src="assets/high-street.webp" alt="" width="1200" height="800" fetchpriority="high">
+        </picture>
         <div class="container lead-layout">
           <div class="lead-content">
             <p class="lead-specialism">Reputation services for UK businesses</p>
@@ -89,6 +104,7 @@
             <p class="rr-kicker">Service fees</p>
             <h2 id="pricing-title">What will it cost?</h2>
             <p>Use the calculator to compare outcomes for one review or several. We confirm any applicable tax and the total payable before you approve the work.</p>
+            <a class="guidance-link" href="/google-review-removal-cost/">See costs if only some reviews are removed</a>
             <div class="fee-breakdown">
               <div>
                 <strong>£29</strong>
@@ -153,8 +169,8 @@
           <label>Email address <span>*</span>
             <input type="email" name="email_address" autocomplete="email" maxlength="254" required>
           </label>
-          <label>Public Google profile or review link <span class="optional">(optional)</span>
-            <input name="review_url" type="url" placeholder="https://maps.app.goo.gl/" maxlength="2000">
+          <label>Google profile link or business details <span class="optional">(optional)</span>
+            <input name="review_url" type="text" placeholder="Google profile link or business location" maxlength="2000">
           </label>
           <div class="assessment-count">
             <label for="form-count">Number of reviews <span>*</span></label>
@@ -180,10 +196,11 @@
                 </select>
               </label>
               <label>Review links <span class="optional">(optional)</span>
-                <textarea name="review_links" rows="2" maxlength="4000" placeholder="Paste one public Google review link per line."></textarea>
+                <textarea name="review_links" rows="2" maxlength="4000" placeholder="Paste one review link per line, if available." aria-describedby="review-links-help"></textarea>
+                <small class="option-help" id="review-links-help">If you don’t have a link, use Additional context to tell us how to find the review.</small>
               </label>
               <label>Additional context <span class="optional">(optional)</span>
-                <textarea name="reason" rows="3" maxlength="5000" placeholder="Tell us what concerns you about the review."></textarea>
+                <textarea name="reason" rows="3" maxlength="5000" placeholder="Describe what happened."></textarea>
               </label>
               <label>Phone <span class="optional">(optional)</span>
                 <input type="tel" name="phone_number" autocomplete="tel" maxlength="50">
@@ -194,8 +211,8 @@
             <label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
           </div>
           <p class="form-disclosure">UK business locations only. See our <a href="privacy.html">privacy information</a> and <a href="terms.html">service terms</a>.</p>
-          <button class="button" id="submit-request" type="submit" disabled>Prepare my assessment request</button>
-          <p id="preview-notice" class="form-help">Download a copy of your request in this preview.</p>
+          <button class="button" id="submit-request" type="submit" disabled>Request my free assessment</button>
+          <p id="preview-notice" class="form-help" hidden></p>
           <p id="form-message" role="status" aria-live="polite"></p>
           <noscript><p>Enable JavaScript to prepare your assessment request.</p></noscript>
         </form>
@@ -228,7 +245,7 @@
             <p class="evidence-action"><strong>What to send</strong>The review and a public source showing the connection you want us to assess.</p>
           </article>
         </div>
-        <div class="evidence-foot"><p>Google makes the decision on each review. A low rating alone does not qualify.</p><a href="https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB">Read Google’s content policy</a></div>
+        <div class="evidence-foot"><p>Google makes the decision on each review. A low rating alone does not qualify.</p><div class="source-links"><a href="/guides/fake-google-reviews/">Assess a suspected fake review</a><a href="https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB">Google’s content policy</a></div></div>
       </div>
     </section>
 
@@ -238,7 +255,7 @@
           <p class="rr-kicker">Our process</p>
           <h2 id="process-title">What we handle for you</h2>
           <p>You choose whether to commission a report after the free assessment. We agree the work and its cost in writing before you pay.</p>
-          <a class="guidance-link" href="https://support.google.com/business/answer/4596773?hl=en-GB">Google’s reporting and appeals guide</a>
+          <div class="source-links process-sources"><a class="guidance-link" href="/guides/google-review-removal-appeal/">Check a rejected review report</a><a class="guidance-link" href="https://support.google.com/business/answer/4596773?hl=en-GB">Google’s reporting instructions</a></div>
         </div>
         <table class="scope-table">
           <caption>Service scope and outcomes</caption>
@@ -263,9 +280,9 @@
       <details><summary>Do you work with businesses outside the UK?</summary><p>ReviewResolve serves UK business locations only, including England, Scotland, Wales and Northern Ireland. For a business with international locations, this service covers its UK locations.</p></details>
     </div></div></section>
   </main>
-  <footer class="site-colophon"><div class="container footer-top"><a class="rr-brand" href="index.html" aria-label="ReviewResolve home">
+  <footer class="site-colophon"><div class="container footer-top"><a class="rr-brand" href="/" aria-label="ReviewResolve home">
         <img src="assets/favicon.svg" alt="" width="36" height="36">
         <span>Review<b>Resolve</b></span>
-      </a><p>Professional Google review removal.<br>Exclusively for UK businesses.</p><div><a href="#how-it-works">How it works</a><a href="#pricing">Fees</a><a href="#assessment">Free assessment</a></div></div><div class="container footer-bottom"><span>© 2026 ReviewResolve</span><p>An independent service. Not affiliated with Google.<br>Removal is subject to Google’s policies and decisions.</p><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div></footer>
+      </a><p>Professional Google review removal.<br>Exclusively for UK businesses.</p><div><a href="/guides/">Review help directory</a><a href="#pricing">Fees</a><a href="#faq">FAQs</a><a href="#assessment">Free assessment</a></div></div><div class="container footer-bottom"><span>© 2026 ReviewResolve</span><p>An independent service. Not affiliated with Google.<br>Removal is subject to Google’s policies and decisions.</p><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div></footer>
 </body>
 </html>

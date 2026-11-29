@@ -1,0 +1,111 @@
+{
+  "slug": "wedding-venue-supplier-google-review",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "brief": 23,
+  "title": "A wedding supplier reviewed our venue after a booking dispute. What should we check?",
+  "description": "Distinguish a supplier’s dispute with a wedding venue from their direct experience as a guest or customer. See what public evidence can support a Google review report.",
+  "category": "UK business sectors",
+  "audience": "Wedding venue directors and events teams",
+  "lead": "Identify what the person experienced and what interest they had in the transaction. A supplier may also have booked the venue or attended as a guest. A review arising from a commercial dispute may raise a conflict of interest if you can connect the reviewer, the relationship and the content of the post.",
+  "visual": {
+    "title": "Which role did the reviewer have?",
+    "subtitle": "Guest · contracted supplier · venue customer",
+    "alt": "An illustrated wedding venue review above two cards comparing the public supplier relationship and a separate guest or customer experience."
+  },
+  "sections": [
+    {
+      "title": "Find the role behind the complaint",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Start with the exact review, date and venue listing. Read what the author says they did. Someone describing a room they hired may be discussing a customer experience. Someone contesting an invoice for supplying a wedding may be writing about a commercial relationship. If the review covers both, identify which passage raises the concern."
+        },
+        {
+          "type": "p",
+          "text": "Google includes commercial relationships among the circumstances that may create a conflict of interest. An archived supplier page or public credit for the relevant event can help establish the relationship. A matching display name, a public supplier directory listing or the timing of a dispute can be useful clues. Each needs context before it can establish who wrote the review or what prompted it."
+        },
+        {
+          "type": "table",
+          "caption": "How a reviewer’s role changes the next check",
+          "headers": [
+            "What the review describes",
+            "What to check privately",
+            "What to put in a case note"
+          ],
+          "rows": [
+            [
+              "A guest’s experience with venue access",
+              "Which building or entrance did the event use?",
+              "Public venue details if the address or service is disputed."
+            ],
+            [
+              "A supplier’s dispute over payment or access to set up",
+              "Which organisation appointed the supplier? Do the public role and wording match?",
+              "A public credit or supplier listing and the passage that connects the review to the commercial dispute."
+            ],
+            [
+              "A supplier who also hired the space for another event",
+              "Are the dates and roles distinct? Which experience does the review address?",
+              "A short timeline distinguishing the bookings. Mark any unclear role rather than guessing."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Separate the payment dispute from the review",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example at a Bristol wedding venue",
+          "text": "A one-star review says a venue withheld money owed for lighting hire. The writer describes themselves as a disappointed guest. The venue finds the lighting business publicly credited on the event supplier’s own website. The credit places the business at an event. The reviewer’s role still needs checking. The venue records how the wording and public information connect the post to the invoice dispute. It leaves the couple’s identity and the payment amount out of the report."
+        },
+        {
+          "type": "p",
+          "text": "The venue keeps the original invoice thread in its normal commercial records and handles the payment dispute on that track. It saves the public review link and the public credit for the Google question. If the only surviving evidence is the supplier credit, further checks may be more useful than a report alleging that the author misrepresented their role."
+        }
+      ]
+    },
+    {
+      "title": "Choose the action the evidence supports",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Respond to a genuine event experience with a brief invitation to contact the venue, using a private channel for booking details.",
+            "Ask the venue team to check the role when the same person could have been both supplier and guest. Write down what each source establishes.",
+            "Report a plausible conflict or misrepresentation through Google’s review tool. Describe the relevant role and wording. Keep the couple’s identity, private correspondence and invoices out of the initial enquiry."
+          ]
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s review reporting instructions",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps policy on genuine experiences and conflicts of interest",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Explains fake engagement, misrepresentation and how a contractual relationship can be relevant."
+    },
+    {
+      "title": "Google Business Profile instructions for reports and appeals",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains that reviews are eligible for removal when they breach Google’s policies."
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "Send the public review link and the public evidence that connects the post to the supplier’s role. We can assess whether there is a case worth preparing."
+  },
+  "related": [
+    "/blog/former-employee-google-review/",
+    "/guides/fake-google-reviews/",
+    "/blog/google-review-quote-only/"
+  ]
+}

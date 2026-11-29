@@ -1,0 +1,130 @@
+{
+  "slug": "physiotherapy-review-wrong-clinic",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "title": "Two Physiotherapy Clinics Share a Building. Which One Does the Google Review Describe?",
+  "description": "Compare two same-address physiotherapy listings using public evidence and find the correct Google route for a misplaced review or merged profile.",
+  "category": "Clinics and practices",
+  "audience": "Physiotherapy practices in shared premises",
+  "brief": 13,
+  "lead": "A shared postcode rarely proves a review was posted to the wrong clinic. Compare the public booking details, signage and service references in the review before choosing between a review report and a Business Profile correction.",
+  "visual": {
+    "title": "Two clinics. One address.",
+    "subtitle": "Check which listing the review describes",
+    "alt": "Two clinic listings at one address. A review appears on the ground-floor listing and describes the first floor."
+  },
+  "sections": [
+    {
+      "title": "First establish whether there are two profiles",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Open your Business Profile and the other clinic’s public profile. Save both links if you can find them. Look for distinct practice names, suite numbers, entrances, booking websites and permanent signage. Google allows separate profiles at a shared address where the businesses are distinct, visibly differentiated and independently eligible. If Google marked two distinct businesses as duplicates or merged them incorrectly, follow its profile route. A review report deals with an individual post on the listing."
+        },
+        {
+          "type": "p",
+          "text": "Some buildings have several practitioners working under one practice or using the same reception. A different clinician’s name or a floor number alone may not establish that the reviewer dealt with a separate business. Check the relationship between the provider and the listed clinic before claiming the review is misplaced."
+        }
+      ]
+    },
+    {
+      "title": "Worked example with a rented treatment room",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Imagine that Clinic A manages the ground floor reception and lists sports rehabilitation sessions. Clinic B rents a first-floor room and directs patients to a side entrance under its own name. A review on Clinic A’s listing says the reviewer booked a weekday hand rehabilitation appointment through the website shown on the side entrance. Clinic B’s public directions identify that entrance and its website advertises hand appointments. The wording and two public sources point to Clinic B, but the buildings and reception overlap. The case note should say why the review appears to describe the other provider and show what remains uncertain."
+        },
+        {
+          "type": "table",
+          "caption": "Public evidence comparison for the two fictional practices",
+          "headers": [
+            "Review clue",
+            "Public evidence to compare",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "Same street address",
+              "Each listing’s postcode and unit",
+              "Confirms only a shared location"
+            ],
+            [
+              "Specific entrance or floor",
+              "Public directions and permanent sign",
+              "The reviewer may have visited both"
+            ],
+            [
+              "Specific service and booking site",
+              "Public service menu and booking link",
+              "Useful together, but services or arrangements can change"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Put the evidence in order before you report",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Prepare a short note with the affected review reference, both listing links and the public sources that connect the reviewer’s description to the other practice. Quote the location or service wording only when it contains no private details. Record when you checked the sources, especially if a booking site or room arrangement changed. Keep appointment records and patient identities inside the practice. The HCPC’s physiotherapy standards include maintaining confidentiality across digital platforms as well as clinical settings."
+        },
+        {
+          "type": "p",
+          "text": "Choose the Google route that matches the evidence. For an identifiable review that describes a different business, explain the mismatch in terms of Google’s requirements for relevant location-based contributions. For a listing that combines two different practices or was marked duplicate, use Google’s profile guidance. A review based on the reviewer’s real encounter with your shared reception may be relevant to your practice even if treatment happened elsewhere."
+        },
+        {
+          "type": "example",
+          "title": "Short case note",
+          "text": "The posted review is on Clinic A’s listing. It describes a specific booking service and the side entrance. Clinic B’s public service menu and directions match those details. Both providers share the address, and it is unclear whether the reviewer also used the ground-floor reception."
+        },
+        {
+          "type": "link",
+          "label": "Check Google’s route for a merged or duplicate profile",
+          "href": "https://support.google.com/business/answer/12756178?hl=en-GB"
+        },
+        {
+          "type": "link",
+          "label": "Report an individual review to Google",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "title": "Decide whether to ask for help",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When the names, profile histories or room arrangements overlap, send the affected listing, the public link for the other practice and a one-sentence description of the mismatch for a free assessment. Tell us whether Google has already decided a report. That lets us check whether the issue concerns the listing itself, the individual review or an appeal that is still available."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google’s guidance for distinct or merged profiles at the same address",
+      "url": "https://support.google.com/business/answer/12756178?hl=en-GB"
+    },
+    {
+      "title": "Google Maps policy on relevant location-based content",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google’s review reporting and appeals instructions",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "HCPC standards of proficiency for physiotherapists, section 6",
+      "url": "https://www.hcpc-uk.org/standards/standards-of-proficiency/physiotherapists/"
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "Share the two public listing links if available, the point of mismatch and any report status. Public practice details are enough for an initial enquiry."
+  },
+  "related": [
+    "/guides/fake-google-reviews/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}
