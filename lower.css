@@ -1,0 +1,284 @@
+/* Service pages use the same ink and claret as the masthead. */
+:root {
+  --rr-ink: #241e2a;
+  --rr-claret: #752d47;
+  --rr-paper: #fffdfa;
+  --rr-tint: #f2edf2;
+  --rr-rule: #d9d1d7;
+  --rr-body: #574e58;
+}
+.rr-kicker {
+  margin: 0 0 1.05rem;
+  color: var(--rr-claret);
+  font: 650 .8rem/1.5 var(--sans);
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+:is(.eligibility, .pricing, .case-process, .faq-section, .assessment-section) h2 {
+  max-width: 17ch;
+  color: var(--rr-ink);
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  line-height: 1.07;
+  letter-spacing: -.055em;
+}
+.eligibility, .pricing, .faq-section { background: var(--rr-paper); }
+.eligibility-layout, .pricing-grid, .faq-grid, .assessment-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr);
+  gap: clamp(38px, 7.5vw, 125px);
+}
+.eligibility-intro > p:not(.rr-kicker),
+.pricing .pricing-intro > p:not(.rr-kicker),
+.faq-grid .faq-intro > p:not(.rr-kicker),
+.assessment-section .assessment-intro > p:not(.rr-kicker) {
+  margin-top: 22px;
+  color: var(--rr-body);
+  max-width: 43ch;
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+.eligibility .text-link {
+  margin-top: 25px;
+  border-color: #ad7788;
+  color: var(--rr-claret);
+}
+.evidence-guide {
+  align-self: start;
+  border-top: 2px solid var(--rr-claret);
+}
+.evidence-guide details, .faq-list details {
+  border-bottom: 1px solid var(--rr-rule);
+}
+.evidence-guide summary, .faq-list summary {
+  color: var(--rr-ink);
+  font-weight: 600;
+  padding: 24px 46px 24px 0;
+}
+.evidence-guide summary { font-size: clamp(1.02rem, 1.5vw, 1.3rem); }
+.evidence-guide summary::after, .faq-list summary::after {
+  display: grid;
+  place-items: center;
+  color: var(--rr-claret);
+  border: 1px solid #c6b5bf;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  line-height: 1;
+  font-size: 1.1rem;
+}
+.evidence-guide details[open] summary,
+.faq-list details[open] summary { color: var(--rr-claret); }
+.evidence-detail { padding: 0 32px 22px 0; }
+.evidence-detail p {
+  margin: 0;
+  color: var(--rr-body);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.evidence-detail p + p {
+  border-left: 2px solid #b58296;
+  margin: 17px 0 0;
+  padding: 2px 0 2px 15px;
+  font-size: .92rem;
+}
+.evidence-detail strong { display: block; color: var(--rr-ink); }
+
+.case-process { background: var(--rr-ink); color: var(--rr-paper); }
+.case-process .rr-kicker { color: #e5b9c9; }
+.case-process h2 {
+  max-width: 21ch;
+  color: var(--rr-paper);
+}
+.case-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+  padding: 0;
+  margin: 50px 0 0;
+  list-style: none;
+  counter-reset: stage;
+}
+.case-steps li {
+  border-top: 1px solid #665966;
+  counter-increment: stage;
+}
+.case-steps li::before {
+  display: block;
+  width: fit-content;
+  padding: 4px 0 0;
+  border-top: 3px solid #cf9dad;
+  margin: -2px 0 22px;
+  content: "Step " counter(stage);
+  color: #e9bccb;
+  font-size: .85rem;
+  font-weight: 600;
+}
+.case-steps h3 {
+  color: var(--rr-paper);
+  font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+  margin-bottom: 12px;
+}
+.case-steps p {
+  color: #ddd4dd;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.pricing-grid { align-items: start; }
+.pricing .pricing-intro > .rr-kicker,
+.faq-grid .faq-intro > .rr-kicker,
+.assessment-section .assessment-intro > .rr-kicker {
+  color: var(--rr-claret);
+  margin: 0 0 1.05rem;
+  font-size: .8rem;
+}
+.fee-breakdown { margin-top: 32px; }
+.fee-breakdown > div {
+  display: grid;
+  grid-template-columns: minmax(60px, .35fr) 1fr;
+  gap: 20px;
+  align-items: start;
+  border-top: 1px solid var(--rr-rule);
+  padding: 22px 0;
+}
+.fee-breakdown strong {
+  font: 400 clamp(2.5rem, 3.5vw, 3.5rem)/1 var(--serif);
+  color: var(--rr-claret);
+  letter-spacing: -.055em;
+}
+.fee-breakdown h3 { font-size: 1.02rem; color: var(--rr-ink); }
+.fee-breakdown p { font-size: .95rem; color: var(--rr-body); margin: 5px 0 0; }
+.pricing .calculator {
+  background: #fff;
+  border: 1px solid #d5cbd1;
+  border-radius: 6px;
+  padding: clamp(22px, 3vw, 42px);
+  box-shadow: 0 8px 30px #3c213508;
+}
+.calculator-head {
+  padding-bottom: 19px;
+  border-bottom: 1px solid var(--rr-rule);
+}
+.calculator h3 { font-size: 1.3rem; color: var(--rr-ink); }
+.calculator-head > span {
+  background: var(--rr-tint);
+  color: var(--rr-claret);
+  font-size: .8rem;
+}
+.calculator > label, .outcomes label { color: var(--rr-ink); font-size: 1rem; }
+.quantity-row > span, .outcomes > div { font-size: .8rem; color: var(--rr-body); }
+.stepper, .stepper input, .quantity-presets button {
+  color: var(--rr-ink);
+  border-color: var(--rr-rule);
+}
+.stepper button, .estimate strong { color: var(--rr-ink); }
+.quantity-presets button { font-size: .85rem; min-height: 40px; }
+.quantity-presets button[aria-pressed=true] {
+  color: var(--rr-claret);
+  border-color: #9d6d82;
+  background: #f6eff3;
+}
+.outcomes input, .checkbox-label input { accent-color: var(--rr-claret); }
+.calculator .estimate {
+  background: #f6f2f5;
+  border-radius: 3px;
+  padding: 9px 18px;
+}
+.estimate p { font-size: .92rem; color: var(--rr-body); }
+.estimate-total strong { color: var(--rr-claret); }
+.calculator > .small-text { font-size: .8rem !important; color: var(--rr-body); }
+
+.faq-section { border-top: 1px solid var(--rr-rule); }
+.faq-list details:first-child { border-top: 2px solid var(--rr-claret); }
+.faq-list summary { font-size: 1rem; }
+.faq-list details p { color: var(--rr-body); font-size: 1rem; }
+.assessment-section {
+  background: var(--rr-tint);
+  border-color: var(--rr-rule);
+}
+.assessment-section .assessment-intro { padding-top: 0; }
+.coverage-note {
+  max-width: 390px;
+  border-top: 1px solid #cdbec9;
+  margin-top: 34px;
+  padding: 20px 0;
+}
+.coverage-note h3 { font-size: .98rem; color: var(--rr-ink); }
+.coverage-note p { margin-top: 8px; color: var(--rr-body); font-size: .95rem; }
+.assessment-section .form-panel {
+  padding: clamp(22px, 3vw, 42px);
+  border-color: #d5cbd1;
+  color: var(--rr-ink);
+  border-radius: 6px;
+}
+.form-panel h3 { font-size: 1.6rem; color: var(--rr-ink); }
+.form-panel .form-intro { font-size: .9rem; color: var(--rr-body); }
+.form-panel label { font-size: .9rem; }
+.form-panel :is(input:not([type=checkbox]), select, textarea) {
+  color: var(--rr-ink);
+  border-color: #c7bac3;
+  min-width: 0;
+  font-size: 1rem;
+}
+.form-panel :is(input, textarea)::placeholder { color: #68616a; font-size: .92rem; }
+.form-panel .optional, .form-panel .checkbox-label span, .form-panel .form-disclosure, .form-panel .form-help {
+  color: var(--rr-body);
+  font-size: .82rem;
+}
+.form-panel .preview-notice {
+  font-size: .84rem;
+  background: var(--rr-tint);
+  color: var(--rr-body);
+  border-left-color: #a8798c;
+}
+:is(.calculator, .form-panel) .button {
+  background: var(--rr-claret);
+  border-color: var(--rr-claret);
+  color: white;
+}
+:is(.calculator, .form-panel) .button:hover { background: #592137; }
+.site-colophon {
+  background: var(--rr-ink);
+  color: var(--rr-paper);
+}
+.site-colophon :is(p, .footer-bottom) { color: #d7cdd5; }
+.site-colophon .footer-top .rr-brand { color: white; }
+.site-colophon .rr-brand img { background: white; border-radius: 6px; }
+.site-colophon .footer-bottom {
+  border-color: #574a56;
+  font-size: .85rem;
+}
+.site-colophon .footer-top > p, .site-colophon .footer-top > div,
+.site-colophon .footer-bottom p { font-size: .85rem; }
+.site-colophon :is(.footer-top, .footer-bottom) a:hover { text-decoration: underline; }
+
+@media (max-width: 850px) {
+  .eligibility-layout, .pricing-grid, .faq-grid, .assessment-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .pricing .calculator, .assessment-section .form-panel { max-width: none; }
+  .case-steps { gap: 22px; }
+  .case-steps p { font-size: .95rem; }
+  .fee-breakdown { max-width: 540px; }
+  .coverage-note { max-width: none; padding-bottom: 0; }
+}
+@media (max-width: 620px) {
+  .case-steps { grid-template-columns: 1fr; gap: 27px; margin-top: 32px; }
+  .case-steps li { position: relative; padding: 19px 0 0 62px; }
+  .case-steps li::before { position: absolute; left: 0; top: 0; padding-top: 19px; }
+  .case-steps p { font-size: 1rem; }
+  .case-steps h3 { margin-bottom: 7px; }
+  .evidence-guide summary, .faq-list summary { padding-block: 19px; }
+  .evidence-detail { padding-right: 4px; }
+  .fee-breakdown > div { grid-template-columns: 75px 1fr; }
+  .calculator .quantity-presets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+  .quantity-presets button { padding-inline: 2px; }
+}
+@media (max-width: 380px) {
+  .pricing .calculator, .assessment-section .form-panel { padding: 17px; }
+  .quantity-row { flex-wrap: wrap; gap: 8px; }
+}
