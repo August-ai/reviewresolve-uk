@@ -10,12 +10,19 @@ const properties = new Map();
 const cache = new Map();
 const rows = [];
 const timestampNotes = new Map();
+const notificationNotes = new Map();
 const timestampFormats = new Map();
+const owner = 'uk-enquiries@example.invalid';
+const emails = [];
+let failMail = false;
+let quota = 100;
+let quotaChecks = 0;
 let sheetExists = false;
 let sheetTimeZone = 'Europe/London';
 let canLock = true;
 let locked = false;
 let failWrite = false;
+let failMailStatusClear = false;
 let flushed = false;
 let maxRows = 2;
 const sheet = {
@@ -28,25 +35,35 @@ const sheet = {
     maxRows += count;
   },
   setFrozenRows: count => assert.equal(count, 1),
-  getRange(row, column, length, columns = 1) {
+  getRange(row, column, length = 1, columns = 1) {
     const start = row - 1;
     const offset = column - 1;
     assert.ok(start + length <= maxRows, 'The range must fit within the sheet grid');
+    const notes = column === 1 ? timestampNotes : notificationNotes;
     return {
       getValues: () => rows.slice(start, start + length).map(r => r.slice(offset, offset + columns)),
+      getDisplayValues() {
+        return this.getValues().map(values => values.map(value => String(value).replace(/^'(?=[=+@-])/, '')));
+      },
       getValue: () => rows[start]?.[offset] ?? '',
       getNotes() {
-        assert.equal(column, 1);
+        assert.ok(column === 1 || column === 2);
         assert.equal(columns, 1);
-        return Array.from({ length }, (_, index) => [timestampNotes.get(row + index) ?? '']);
+        return Array.from({ length }, (_, index) => [notes.get(row + index) ?? '']);
       },
+      getNote() { return notes.get(row) ?? ''; },
       setNote(note) {
         assert.ok(locked);
-        assert.equal(column, 1);
+        assert.ok(column === 1 || column === 2);
         assert.equal(length, 1);
         assert.equal(columns, 1);
-        timestampNotes.set(row, note);
+        if (note) notes.set(row, note);
+        else notes.delete(row);
         flushed = false;
+      },
+      clearNote() {
+        if (column === 2 && failMailStatusClear) throw new Error('Simulated failure after email acceptance');
+        this.setNote(null);
       },
       setNumberFormat(format) {
         assert.equal(column, 1);
@@ -84,6 +101,18 @@ const spreadsheet = {
   }
 };
 const context = vm.createContext({
+  MailApp: {
+    getRemainingDailyQuota() { quotaChecks++; return quota; },
+    sendEmail(message) {
+      assert.equal(message.to, owner);
+      if (message.replyTo) {
+        assert.ok(flushed, 'A lead must be saved before its owner email');
+        assert.ok(rows.some(row => row[4] === message.replyTo), 'The email should refer to the saved lead');
+      }
+      if (failMail || quota === 0) throw new Error('Simulated mail failure');
+      emails.push(message);
+    }
+  },
   SpreadsheetApp: {
     getActiveSpreadsheet: () => spreadsheet,
     openById(id) {
@@ -132,7 +161,7 @@ const context = vm.createContext({
       }
     })
   },
-  console: { error: () => {} }
+  console: { error: () => {}, warn: () => {}, info: () => {}, log: () => {} }
 });
 vm.runInContext(source, context);
 
@@ -160,16 +189,24 @@ const post = (fields, type = 'application/x-www-form-urlencoded;charset=UTF-8') 
 
 assert.deepEqual(JSON.parse(context.doGet()), { result: 'error', code: 'post_required' });
 const health = () => JSON.parse(context.doGet({ parameter: { health: '1' } }));
-assert.deepEqual(health(), { result: 'success', version: '2026-11-29-form-v2', ready: false });
+assert.deepEqual(health(), { result: 'success', version: '2026-11-30-owner-mail-v1', ready: false });
 assert.deepEqual(post(payload), { result: 'error', code: 'unavailable' });
+assert.throws(() => context.setupReviewResolve(), /email|inbox|recipient/i);
+properties.set('NOTIFICATION_EMAIL', owner + ', second@example.invalid');
+assert.throws(() => context.setupReviewResolve(), /email|inbox|recipient/i);
+properties.set('NOTIFICATION_EMAIL', owner);
+quota = 0;
 context.setupReviewResolve();
+assert.ok(quotaChecks > 0);
+quota = 100;
 context.setupReviewResolve();
 assert.equal(properties.get('REVIEWRESOLVE_SPREADSHEET_ID'), 'mock-spreadsheet');
 assert.deepEqual(rows[0], headers);
 assert.equal(rows.length, 1);
-assert.deepEqual(health(), { result: 'success', version: '2026-11-29-form-v2', ready: true });
+assert.deepEqual(health(), { result: 'success', version: '2026-11-30-owner-mail-v1', ready: true });
 assert.equal(sheetTimeZone, 'America/Toronto');
 assert.equal(JSON.parse(readFileSync(path.join(__dirname, 'appsscript.json'), 'utf8')).timeZone, sheetTimeZone);
+assert.ok(JSON.parse(readFileSync(path.join(__dirname, 'appsscript.json'), 'utf8')).oauthScopes.includes('https://www.googleapis.com/auth/script.send_mail'));
 const torontoTime = new Intl.DateTimeFormat('en-GB', { timeZone: sheetTimeZone, timeStyle: 'medium', hourCycle: 'h23' });
 assert.equal(torontoTime.format(new Date('2026-01-15T12:00:00Z')), '07:00:00');
 assert.equal(torontoTime.format(new Date('2026-07-15T12:00:00Z')), '08:00:00');
@@ -183,9 +220,16 @@ for (const invalid of [{ request_id: 'not-a-uuid' }, { website: 'spam' }, { asse
 }
 assert.deepEqual(post(payload, 'application/json'), { result: 'error', code: 'invalid_input' });
 assert.equal(rows.length, 1);
+assert.equal(emails.length, 0);
 
 const success = { result: 'success', reference: payload.request_id };
-assert.deepEqual(post(payload), success);
+assert.deepEqual(post({ ...payload, to: 'other@example.invalid', NOTIFICATION_EMAIL: 'other@example.invalid' }), success);
+assert.equal(emails.length, 1);
+assert.equal(emails[0].replyTo, payload.email_address);
+for (const value of [payload.full_name, payload.email_address, payload.review_url, ...payload.review_links.split('\n'), payload.reason]) {
+  assert.ok(emails[0].body.includes(value));
+}
+assert.doesNotMatch(emails[0].body, /request_id|untrusted input|selected plan|traffic source|phone:/i);
 assert.ok(flushed && !locked);
 assert.equal(timestampNotes.get(2), payload.request_id);
 assert.ok(isDate(rows[1][0]) && Number.isFinite(rows[1][0].getTime()));
@@ -196,6 +240,7 @@ assert.deepEqual(rows[1].slice(1), [
 ]);
 assert.deepEqual(post(payload), success);
 assert.equal(rows.length, 2);
+assert.equal(emails.length, 1);
 
 const other = { ...payload, request_id: '1e286afe-8ec3-44a4-9228-149fefd145b8' };
 canLock = false;
@@ -207,6 +252,7 @@ assert.equal(locked, false);
 assert.equal(rows.length, 2);
 assert.equal(maxRows, 3);
 assert.equal(timestampNotes.get(3), other.request_id);
+assert.equal(emails.length, 1);
 failWrite = false;
 assert.deepEqual(post({ ...other, review_count: '1', review_url: '=1+1' }), { result: 'success', reference: other.request_id });
 assert.equal(rows.length, 3);
@@ -221,6 +267,7 @@ for (let suffix = 1; suffix <= 5; suffix++) {
 }
 const unrecorded = { ...other, request_id: '1e286afe-8ec3-44a4-9228-149fefd145b9' };
 assert.deepEqual(post(unrecorded), { result: 'error', code: 'throttled' });
+assert.equal(emails.length, 7);
 assert.equal(rows.length, 8);
 assert.deepEqual(post(payload), success);
 assert.equal(rows.length, 8);
@@ -239,6 +286,7 @@ const minimum = {
   email_address: ' jo+reviews@example.invalid '
 };
 assert.deepEqual(post(minimum), { result: 'success', reference: minimum.request_id });
+assert.doesNotMatch(emails.at(-1).body, /links?:|context:|not provided|none provided|N\/A/i);
 assert.deepEqual(rows.at(-1).slice(1), ['Google review removal · 1 review', 'Jo Example', 'A & B Café', 'jo+reviews@example.invalid', '', '', '']);
 const optional = {
   ...minimum,
@@ -254,12 +302,68 @@ assert.equal(rows.at(-1)[1], 'Google review removal · 1 review');
 assert.equal(rows.at(-1)[5], 'Brighton BN1 A & B Café');
 assert.equal(rows.at(-1)[6], 'Example review 1\nExample review 2');
 assert.equal(rows.at(-1)[7], 'a'.repeat(4999));
-console.log('Passed: setup, lead validation, fixed sheet, literal text, duplicate retries, rate limits and write failures.');
+const beforeTestMail = { emails: emails.length, rows: rows.length };
+context.sendReviewResolveTestEmail();
+assert.equal(emails.length, beforeTestMail.emails + 1);
+assert.equal(rows.length, beforeTestMail.rows);
+assert.match(emails.at(-1).subject, /test/i);
+
+const pending = {
+  ...payload, request_id: '1e286afe-8ec3-44a4-9228-149fefd145e1',
+  email_address: 'brighton@example.invalid',
+  reason: 'This is about Brighton.\nReview concern: Off-topic content\nPhone: +44 7700 900123'
+};
+const pendingSuccess = { result: 'success', reference: pending.request_id };
+const sentBeforeFailure = emails.length;
+failMail = true;
+assert.deepEqual(post(pending), pendingSuccess, 'Saving a lead still succeeds when mail fails');
+const pendingRow = rows.length;
+assert.equal(notificationNotes.get(pendingRow), 'email:pending');
+assert.equal(emails.length, sentBeforeFailure);
+assert.deepEqual(post({ ...pending, email_address: 'someone-else@example.invalid', reason: 'Changed on retry' }), pendingSuccess);
+assert.equal(rows.length, pendingRow);
+failMail = false;
+assert.deepEqual(post(pending), pendingSuccess);
+assert.equal(emails.length, sentBeforeFailure, 'A public retry cannot trigger mail, even for a pending lead');
+context.retryReviewResolveEmails();
+assert.equal(emails.length, sentBeforeFailure + 1);
+assert.equal(emails.at(-1).replyTo, pending.email_address);
+assert.ok(emails.at(-1).body.includes('This is about Brighton.'));
+assert.ok(emails.at(-1).body.includes('Off-topic content'));
+assert.doesNotMatch(emails.at(-1).body, /7700 900123|Changed on retry/);
+assert.equal(rows[pendingRow - 1][7], pending.reason, 'UK phone and concern still reach the full sheet');
+assert.ok(!notificationNotes.get(pendingRow));
+context.retryReviewResolveEmails();
+assert.deepEqual(post(pending), pendingSuccess);
+assert.equal(emails.length, sentBeforeFailure + 1, 'Exclude sent and historical rows');
+
+properties.delete('NOTIFICATION_EMAIL');
+const missingInbox = { ...pending, request_id: '1e286afe-8ec3-44a4-9228-149fefd145e2' };
+assert.deepEqual(post(missingInbox), { result: 'success', reference: missingInbox.request_id });
+assert.equal(emails.length, sentBeforeFailure + 1);
+assert.equal(notificationNotes.get(rows.length), 'email:pending');
+properties.set('NOTIFICATION_EMAIL', owner);
+context.retryReviewResolveEmails();
+assert.equal(emails.length, sentBeforeFailure + 2);
+failMailStatusClear = true;
+const uncertain = {
+  ...pending, request_id: '1e286afe-8ec3-44a4-9228-149fefd145e3',
+  reason: 'Phone: the caller threatened us.'
+};
+assert.deepEqual(post(uncertain), { result: 'success', reference: uncertain.request_id });
+assert.ok(emails.at(-1).body.includes(uncertain.reason), 'The field prefix alone must not hide a customer comment');
+assert.equal(notificationNotes.get(rows.length), 'email:sending');
+failMailStatusClear = false;
+assert.equal(emails.length, sentBeforeFailure + 3);
+context.retryReviewResolveEmails();
+assert.equal(emails.length, sentBeforeFailure + 3, 'An interrupted status update must not duplicate an accepted notification');
+console.log('Passed: setup, lead validation, fixed sheet, duplicate retries, rate limits, owner email and pending notification recovery.');
 
 async function checkFormRetry() {
   rows[0][0] = headers[0];
   cache.clear();
   const startingRows = rows.length;
+  const startingEmails = emails.length;
   const selector = id => elements.get(id);
   const elements = new Map([
     '#assessment-form', '#form-message', '#submit-request', '#request-result',
@@ -319,6 +423,12 @@ async function checkFormRetry() {
     payload.reason, 'Review concern: ' + payload.concern_category,
     'Phone: ' + payload.phone_number, 'Business details: ' + payload.review_url
   ].join('\n'));
+  assert.equal(emails.length, startingEmails + 1);
+  assert.equal(emails.at(-1).replyTo, formFields.email_address);
+  for (const detail of [payload.full_name, payload.review_url, payload.concern_category, payload.reason]) {
+    assert.ok(emails.at(-1).body.includes(detail), 'The real form preserves customer details in the owner email');
+  }
+  assert.ok(!emails.at(-1).body.includes(payload.phone_number));
   assert.equal(form.hidden, true);
   assert.equal(result.hidden, false);
   assert.equal(result.focused, true);

@@ -2,7 +2,8 @@ const LEADS_TAB = 'Leads';
 const SHEET_PROPERTY = 'REVIEWRESOLVE_SPREADSHEET_ID';
 const LEADS_TIME_ZONE = 'America/Toronto';
 const RECEIVED_TIME_FORMAT = 'yyyy-mm-dd hh:mm:ss';
-const FORM_VERSION = '2026-11-29-form-v2';
+const FORM_VERSION = '2026-11-30-owner-mail-v1';
+const PENDING_EMAIL = 'email:pending';
 const LEAD_HEADERS = [
   'Received time',
   'Service + number of reviews',
@@ -30,6 +31,8 @@ function setupReviewResolve() {
   if (!spreadsheet) throw new Error('Open Apps Script from the ReviewResolve spreadsheet first.');
 
   const properties = PropertiesService.getScriptProperties();
+  notificationInbox_();
+  MailApp.getRemainingDailyQuota(); // Request the send-mail permission during owner setup.
   const existingId = properties.getProperty(SHEET_PROPERTY);
   if (existingId && existingId !== spreadsheet.getId()) {
     throw new Error('This project already points to a different spreadsheet.');
@@ -95,6 +98,7 @@ function doPost(event) {
     const receivedTime = sheet.getRange(row, 1, 1, 1);
     receivedTime.setNote(lead.request_id);
     receivedTime.setNumberFormat(RECEIVED_TIME_FORMAT);
+    sheet.getRange(row, 2, 1, 1).setNote(PENDING_EMAIL);
     SpreadsheetApp.flush();
     sheet.getRange(row, 1, 1, LEAD_HEADERS.length).setValues([[
       new Date(),
@@ -107,6 +111,12 @@ function doPost(event) {
       textCell_(lead.reason)
     ]]);
     SpreadsheetApp.flush();
+    // A saved enquiry succeeds even if its email must be delivered later.
+    try {
+      deliverLeadEmail_(sheet, row, lead);
+    } catch (error) {
+      console.error('ReviewResolve owner notification needs attention on Leads row ' + row + '.');
+    }
     return json_({ result: 'success', reference: lead.request_id });
   } catch (error) {
     // Do not send storage details or log visitor data.
@@ -115,6 +125,98 @@ function doPost(event) {
   } finally {
     if (locked) lock.releaseLock();
   }
+}
+
+function notificationInbox_() {
+  const inbox = (PropertiesService.getScriptProperties().getProperty('NOTIFICATION_EMAIL') || '').trim();
+  if (!EMAIL_ADDRESS.test(inbox) || /[,;:]/.test(inbox)) {
+    throw new Error('Set NOTIFICATION_EMAIL to one monitored owner inbox in Script Properties.');
+  }
+  return inbox;
+}
+
+function ownerMessage_(lead) {
+  const lines = ['Name: ' + lead.full_name, 'Business name: ' + lead.business_name, 'Email: ' + lead.email_address];
+  const links = new Set();
+  const addLinks = value => value.split('\n').map(line => line.trim()).filter(Boolean).forEach(line => links.add(line));
+  addLinks(lead.review_url);
+  addLinks(lead.review_links);
+  const notes = lead.reason.split('\n');
+  // A previous form revision moved a plain-text business location to the last line.
+  if (!lead.review_url && notes[notes.length - 1].startsWith('Business details: ')) {
+    addLinks(notes.pop().slice('Business details: '.length));
+  }
+  // Ignore a trailing phone number added by the form, but keep prose such as
+  // "Phone: the reviewer called us" if it was part of the customer's comment.
+  if (notes.length && /^Phone: (?=[^\n]*\d)[+\d() ./-]+(?:\s*(?:ext\.?|extension|x)\s*\d+)?$/i.test(notes[notes.length - 1])) notes.pop();
+  const context = notes.filter(line => {
+    const entry = line.trim();
+    if (!/^(?:https?:\/\/|www\.)\S+$/i.test(entry)) return true;
+    links.add(entry);
+    return false;
+  }).join('\n').trim();
+  if (links.size) lines.push('', 'Links or business details:', ...links);
+  if (context) lines.push('', 'Extra context:', context);
+  return lines.join('\n');
+}
+
+// The caller holds the script lock. Keep a distinct state while sending so a
+// failure clearing the note after MailApp accepts a message cannot send it twice.
+function deliverLeadEmail_(sheet, row, lead) {
+  const message = {
+    to: notificationInbox_(),
+    subject: 'ReviewResolve UK enquiry – ' + lead.business_name,
+    body: ownerMessage_(lead)
+  };
+  if (EMAIL_ADDRESS.test(lead.email_address) && !/[,;:]/.test(lead.email_address)) message.replyTo = lead.email_address;
+  const status = sheet.getRange(row, 2, 1, 1);
+  status.setNote('email:sending');
+  SpreadsheetApp.flush();
+  try {
+    MailApp.sendEmail(message);
+  } catch (error) {
+    status.setNote(PENDING_EMAIL);
+    SpreadsheetApp.flush();
+    throw error;
+  }
+  status.clearNote();
+  SpreadsheetApp.flush();
+}
+
+// Run in the editor, or with an hourly time-driven trigger. Only new leads
+// explicitly marked pending are eligible. Historic rows have no delivery note.
+function retryReviewResolveEmails() {
+  const sheet = leadSheet_(PropertiesService.getScriptProperties().getProperty(SHEET_PROPERTY));
+  if (!sheet) throw new Error('Run setupReviewResolve first.');
+  const count = sheet.getLastRow() - 1;
+  if (count < 1) return;
+  const pending = sheet.getRange(2, 2, count, 1).getNotes();
+  let sent = 0;
+  for (let index = 0; index < count && sent < 10; index++) {
+    if (pending[index][0] !== PENDING_EMAIL) continue;
+    const row = index + 2;
+    const lock = LockService.getScriptLock();
+    if (!lock.tryLock(5000)) return;
+    try {
+      if (sheet.getRange(row, 2, 1, 1).getNote() !== PENDING_EMAIL) continue;
+      const [values] = sheet.getRange(row, 1, 1, LEAD_HEADERS.length).getDisplayValues();
+      if (!values[0]) continue; // Ignore a marker left by an unsuccessful sheet write.
+      const [, , full_name, business_name, email_address, review_url, review_links, reason] = values;
+      deliverLeadEmail_(sheet, row, { full_name, business_name, email_address, review_url, review_links, reason });
+      sent++;
+    } finally {
+      lock.releaseLock();
+    }
+  }
+}
+
+// Owner-operated delivery test. It creates no lead or sheet row.
+function sendReviewResolveTestEmail() {
+  MailApp.sendEmail({
+    to: notificationInbox_(),
+    subject: 'ReviewResolve UK – notification test',
+    body: 'This is the inbox configured for UK lead notifications. No customer enquiry was submitted.'
+  });
 }
 
 function hasSavedLead_(sheet, lastRow, requestId) {

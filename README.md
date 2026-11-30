@@ -26,14 +26,19 @@ Open the [local homepage](http://127.0.0.1:4187/) or the [review help directory]
 The assessment form sends enquiries to a dedicated Google Apps Script web app. The minimum is a name, a business name and a reply email. The review count defaults to one. The web app records each enquiry on the `Leads` tab of the bound spreadsheet. Columns A to H are Received time (Toronto), Service + number of reviews, Name, Business name, Email, Business link, Review link, and Additional context. The Business link column can contain a link or plain-text business details. A retry of the same submission keeps the same request reference and writes one row.
 
 1. Open [ReviewResolve UK Leads](https://docs.google.com/spreadsheets/d/1EuCL171-xTixbFXiMRtgl4LXT1NNa_-xOrc-k5wnJi4/edit) and choose **Extensions → Apps Script**.
-2. Paste `apps-script/Code.gs` into `Code.gs`. In **Project Settings**, enable **Show "appsscript.json" manifest file in editor**, then replace its contents with `apps-script/appsscript.json`.
-3. Save, select `setupReviewResolve`, and click **Run**. Authorise the spreadsheet access so the script can write to the bound `Leads` tab.
-4. Choose **Deploy → New deployment → Web app**. Select **Me** under **Execute as** and **Anyone** under **Who has access** so visitors can submit without a Google login. For an existing deployment, use **Deploy → Manage deployments → Edit → New version** to retain the same URL. Keep the spreadsheet sharing private. Copy the web app URL ending in `/exec`. [Google Apps Script web app deployment](https://developers.google.com/apps-script/guides/web)
-5. Open the deployed `/exec` URL with `?health=1` appended. The response identifies the active revision and returns `ready: true` when it can read the expected lead headers. Set `enquiryEndpoint` in `config.js` to the `/exec` URL and rebuild using `npm run build`. Test the form on the preview with a synthetic enquiry, verify that one row appears in `Leads`, then publish the configured site and repeat the check on the public origin.
+2. In that existing UK project, replace `Code.gs` with [apps-script/Code.gs](apps-script/Code.gs). In **Project Settings**, enable **Show "appsscript.json" manifest file in editor**, then replace the manifest with [apps-script/appsscript.json](apps-script/appsscript.json). It includes the spreadsheet and send-mail permissions.
+3. In **Project Settings → Script properties**, set `NOTIFICATION_EMAIL` to the single inbox where you want to receive UK leads. Save the project, select `setupReviewResolve` and click **Run**. Authorise spreadsheet access and permission to send email from the account running the web app.
+4. To check delivery to that inbox, run `sendReviewResolveTestEmail` once in the editor and look for the test message, including in spam. This test does not create a lead.
+5. Under **Deploy → Manage deployments**, edit the current UK web app, choose **New version** and click **Deploy**. Keep the existing UK `/exec` URL configured in `config.js`, with **Me** as the executing account and **Anyone** as the access setting. [Google Apps Script web app deployment](https://developers.google.com/apps-script/guides/web)
+6. Open the existing `/exec` URL with `?health=1` appended. For this release, look for `version: "2026-11-30-owner-mail-v1"` and `ready: true`. The readiness check verifies access to the lead sheet and its expected headers. Use the inbox test in step 4 to check email delivery.
+
+The handler saves each new lead and marks its notification as pending before sending the owner email. If sending fails, the enquiry stays in the sheet. To retry pending notifications, run `retryReviewResolveEmails` in the Apps Script editor. For automatic retries, add an hourly trigger under **Triggers → Add trigger → retryReviewResolveEmails → Time-driven → Hour timer → Every hour**.
+
+If a note in column B stays at `email:sending` after an interrupted execution, check the owner inbox for that enquiry before retrying. If the email is missing, change that cell's **note** to `email:pending` and run the retry function. Rows created before email notifications were enabled are excluded.
 
 An empty `enquiryEndpoint` keeps the preview in download mode. The privacy notice uses `support@reviewresolve.co.uk` for enquiries about personal information. Verify that the address receives mail before enabling public submissions. Keep spreadsheet credentials in Google and use only the public web app URL in `config.js`.
 
-Review the `Leads` tab regularly and remove assessment-only enquiries within 90 days of receipt. Keep any required paid work records under the applicable service and business retention arrangements.
+Review the `Leads` tab and owner inbox regularly and remove assessment-only enquiries from both within 90 days of receipt. Keep any required paid work records under the applicable service and business retention arrangements.
 
 ## Domain and publication
 
