@@ -14,7 +14,7 @@ for (const [, address] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
 if (!pages.has('/')) throw new Error('The sitemap must include the homepage.');
 
 const files = new Set([
-  ...pages.values(), '404.html', 'privacy.html', 'terms.html', 'robots.txt', 'sitemap.xml', 'CNAME',
+  ...pages.values(), '404.html', 'privacy.html', 'terms.html', 'robots.txt', 'sitemap.xml', 'BingSiteAuth.xml', 'CNAME',
   'styles.css', 'design.css', 'lower.css', 'resource-pages.css', 'app.js', 'config.js',
   'assets/favicon.svg', 'assets/luke-hapher.webp', 'assets/high-street.webp', 'assets/high-street-mobile.webp',
   'assets/dm-sans-latin.woff2', 'assets/lora-italic-latin.woff2', 'assets/DM-Sans-OFL.txt', 'assets/Lora-OFL.txt'
