@@ -111,6 +111,24 @@ function doPost(event) {
       textCell_(lead.reason)
     ]]);
     SpreadsheetApp.flush();
+    if (typeof queueCrmLead_ === 'function') {
+      try {
+        queueCrmLead_(sheet, row, 'reviewresolve', {
+          requestRef: lead.request_id,
+          name: lead.full_name,
+          businessName: lead.business_name,
+          email: lead.email_address,
+          pricingPlan: 'Google review removal',
+          businessProfile: lead.review_url,
+          reviewCount: lead.review_count,
+          reviewLinks: lead.review_links,
+          context: lead.reason,
+          source: 'ReviewResolve UK website'
+        });
+      } catch (_) {
+        console.error('ReviewResolve lead saved; CRM delivery could not be queued.');
+      }
+    }
     // A saved enquiry succeeds even if its email must be delivered later.
     try {
       deliverLeadEmail_(sheet, row, lead);
@@ -125,6 +143,14 @@ function doPost(event) {
   } finally {
     if (locked) lock.releaseLock();
   }
+}
+
+// Install an owner-run time-driven trigger for this function after webhook setup.
+function retryCrmLeadForwarding() {
+  const spreadsheetId = PropertiesService.getScriptProperties().getProperty(SHEET_PROPERTY);
+  const sheet = spreadsheetId && leadSheet_(spreadsheetId);
+  if (!sheet) throw new Error('Run setupReviewResolve first.');
+  return drainCrmLeads_(sheet, 'reviewresolve');
 }
 
 function notificationInbox_() {
