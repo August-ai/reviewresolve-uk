@@ -551,14 +551,20 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
   ${[...otherEntries, ...blogEntries].join('\n  ')}
 </urlset>`);
 
+function withoutBlankLineIndentation(value) {
+  return value.replace(/\r\n/g, '\n').replace(/^[ \t]+$/gm, '');
+}
+
 for (const [file, value] of outputs) {
   const target = path.join(root, file);
+  const rendered = withoutBlankLineIndentation(value);
+  const existing = fs.existsSync(target) ? withoutBlankLineIndentation(fs.readFileSync(target, 'utf8')) : null;
   if (check) {
-    assert.ok(fs.existsSync(target), file + ' missing. Run npm run blog.');
-    assert.ok(fs.readFileSync(target, 'utf8').replace(/\r\n/g, '\n') === value, file + ' is stale. Run npm run blog.');
-  } else {
+    assert.ok(existing !== null, file + ' missing. Run npm run blog.');
+    assert.ok(existing === rendered, file + ' is stale. Run npm run blog.');
+  } else if (existing !== rendered) {
     fs.mkdirSync(path.dirname(target), { recursive: true });
-    fs.writeFileSync(target, value);
+    fs.writeFileSync(target, rendered);
   }
 }
 for (const post of posts) assert.ok(fs.existsSync(path.join(root, imageFor(post))), post.slug + ' is missing its lead illustration');
