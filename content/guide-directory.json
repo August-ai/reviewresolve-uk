@@ -38,7 +38,7 @@
   ],
   "audiences": [
     { "id": "all-businesses", "title": "General business guidance" },
-    { "id": "clinics", "title": "Clinics, pharmacies and vets" },
+    { "id": "clinics", "title": "Clinics, care homes, pharmacies and vets" },
     { "id": "hospitality", "title": "Hospitality and events" },
     { "id": "trades", "title": "Trades and automotive" },
     { "id": "multi-site", "title": "Multi-site businesses and franchises" },
@@ -47,6 +47,8 @@
     { "id": "education-childcare", "title": "Education and childcare" }
   ],
   "articles": {
+    "care-home-google-review-names-resident": { "task": "safety", "audience": "clinics", "keywords": "care home resident named personal information health details safeguarding complaints CQC England privacy visitor Google review report" },
+    "parcel-shop-google-review-lost-parcel": { "task": "assess", "audience": "retail-services", "keywords": "parcel shop lost parcel Post Office missing return proof of posting carrier tracking drop off wrong branch scan Royal Mail" },
     "hotel-google-review-photo-wrong-property": { "task": "evidence", "audience": "hospitality", "keywords": "hotel guest photo media room image wrong accommodation origin stock photograph matching features report" },
     "wedding-guest-one-star-google-reviews": { "task": "assess", "audience": "hospitality", "keywords": "wedding reception guest family attended venue six one star burst payer booking firsthand experience event" },
     "google-review-reveals-home-address": { "task": "safety", "audience": "trades", "keywords": "google maps home residential address hidden service area tradesperson privacy report data doxxing photograph settings" },

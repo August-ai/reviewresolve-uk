@@ -111,6 +111,11 @@
   background: #f1f5fb;
 }
 .checker-next p { margin-top: 6px; }
+.checker-result-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
 .checker-evidence { margin-top: 20px; }
 .checker-evidence ul { margin: 8px 0 0; padding-left: 22px; color: var(--article-ink); }
 .checker-evidence li + li { margin-top: 5px; }

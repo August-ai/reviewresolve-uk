@@ -1,0 +1,132 @@
+{
+  "slug": "care-home-google-review-names-resident",
+  "published": "2026-12-01",
+  "title": "A Google review names a care-home resident. What should the manager do?",
+  "searchTitle": "Google review names a care-home resident | UK manager guide",
+  "description": "Handle the care complaint privately, record a possible disclosure without repeating it, and check the Google review reporting route for a UK care home.",
+  "category": "Clinics and practices",
+  "audience": "Care-home managers and staff who handle resident complaints",
+  "brief": 72,
+  "lead": "Pass the care concern to the manager responsible for complaints. If the review also identifies a resident and reveals private details, ask the person responsible for privacy to check that passage and consider a Google report. Any safeguarding concern needs its own response while the review is still online.",
+  "visual": {
+    "title": "A care-home review names a resident",
+    "subtitle": "Handle the care complaint and the public disclosure separately.",
+    "alt": "A mock one-star care-home review with a visitor complaint and a redacted resident detail. One route goes to the manager handling the care complaint and the other to a review of the public disclosure."
+  },
+  "sections": [
+    {
+      "title": "Read for both a care concern and a disclosure",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A visitor can have first-hand feedback about what happened during their visit. They may also mention another resident by name, or add enough details for people who know the home to identify that person. Google’s Maps policy covers another person’s personal information posted without consent and also covers medical information. The question for the report is what the specific post reveals and whose information it is."
+        },
+        {
+          "type": "example",
+          "title": "Fictional example from a care home in England",
+          "text": "A relative says they waited at reception, then adds another resident’s full name and a detail about that person’s health. The manager assigns the wait complaint for private follow-up. The privacy lead checks the public passage and whether the apparent disclosure gives grounds for a Google report. Staff use the same complaints process for a genuine reception complaint that includes no identifying detail."
+        },
+        {
+          "type": "table",
+          "caption": "Who should handle each concern?",
+          "headers": ["What appears in the review", "Who handles it", "What to do first"],
+          "rows": [
+            ["A visitor describes waiting at reception", "The home’s complaints lead", "Check what happened and offer a private contact route."],
+            ["A passage identifies a resident and mentions their health", "The home’s privacy lead and Business Profile manager", "Record a brief locator and check Google’s personal information policy."],
+            ["The words suggest abuse, neglect or an immediate risk", "The person responsible for safeguarding or the duty manager", "Follow the applicable safeguarding or emergency procedure straight away."]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Make a restricted handover without circulating the review",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use the home’s approved system for the handover. Include the public listing, when you first saw the review, where the passage appears, who owns the next action and any Google report status. If your process requires the direct review link or a copy, keep it accessible only to the people handling the case. Use separate approved records for the care concern and for any safeguarding action."
+        },
+        {
+          "type": "example",
+          "title": "Handover note for the next manager",
+          "text": "The second paragraph of the current review appears to identify another resident and give a health detail. The identifying words are omitted here. The privacy lead is checking whether to report it. The reception complaint has been assigned through the home’s complaints procedure."
+        },
+        {
+          "type": "p",
+          "text": "The ICO’s data minimisation guidance says to limit personal data to what is needed for the purpose. Keep care notes, medication records, room numbers and identifiable screenshots out of routine emails and external assessment forms. If the detail may have come from the home’s own records, raise that possibility internally with the person responsible for data protection so they can assess it."
+        }
+      ]
+    },
+    {
+      "title": "Report the review through Google and keep any reply brief",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use the account that manages the listing. Find the review in Google’s Reviews Management Tool, choose the available reason that best describes the disclosure and keep a note of the status. If Google declines the report, check whether the tool offers a one-time appeal. If it does, explain the position and nature of the detail and avoid repeating it in your explanation. Google decides whether the post meets its removal criteria."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s Reviews Management Tool",
+          "href": "https://support.google.com/business/workflow/9945796?hl=en-GB"
+        },
+        {
+          "type": "example",
+          "title": "Public reply, if a reply is appropriate",
+          "text": "Thank you for raising your concerns. Please contact the home manager using the details on our website so we can look into them privately."
+        },
+        {
+          "type": "p",
+          "text": "Use a reply like this only if it helps direct the visitor to the right person. Leave out names, details of the visit and anything that confirms who lives at the home or receives care there."
+        }
+      ]
+    },
+    {
+      "title": "Continue the care and safeguarding response",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In England, the Care Quality Commission (CQC) advises people to complain first to the service provider and explains when a local council may also be the route. The CQC can receive information about poor care and use it in its regulatory work. The CQC’s safeguarding guidance asks providers to follow their local procedures when concerns about abuse arise. For Scotland, Wales or Northern Ireland, follow the complaints and safeguarding arrangements for your nation."
+        },
+        {
+          "type": "p",
+          "text": "Continue handling the complaint and any safety concern even if the review is edited or disappears. On the next shift, check who owns the care concern and when the Google case needs a status check."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Maps policy on personal information and medical details",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB"
+    },
+    {
+      "title": "Google’s guidance on reporting and appealing Business Profile reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB"
+    },
+    {
+      "title": "ICO guidance on data minimisation",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/"
+    },
+    {
+      "title": "CQC guidance on adult social care complaints in England",
+      "url": "https://www.cqc.org.uk/contact-us/how-complain/complain-about-adult-social-care-service"
+    },
+    {
+      "title": "CQC safeguarding guidance for providers in England",
+      "url": "https://www.cqc.org.uk/guidance-regulation/providers/regulations-service-providers-and-managers/health-social-care-act/regulation-13"
+    },
+    {
+      "title": "CQC’s remit for health and adult social care in England",
+      "url": "https://www.cqc.org.uk/about-us/care-workers-guide"
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "If you want help assessing the public post against Google’s policy, share the home’s public listing, a generic locator such as ‘the second paragraph’, and the report status if known. Keep names, health information and any link that reveals an identifiable resident inside the home’s approved process."
+  },
+  "related": [
+    "/blog/dental-review-patient-information/",
+    "/blog/private-gp-google-review-reply/",
+    "/guides/google-review-removal-appeal/"
+  ]
+}

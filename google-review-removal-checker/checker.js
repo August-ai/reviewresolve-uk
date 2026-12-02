@@ -231,9 +231,10 @@
   const stageNote = byId('checker-result-stage');
   const next = byId('checker-result-next');
   const link = byId('checker-result-link');
+  const assessment = byId('checker-result-assessment');
   const guide = byId('checker-result-guide');
   const reset = byId('checker-reset');
-  if (![form, fields, concern, stage, result, title, summary, evidence, stageNote, next, link, guide, reset].every(Boolean)) return;
+  if (![form, fields, concern, stage, result, title, summary, evidence, stageNote, next, link, assessment, guide, reset].every(Boolean)) return;
 
   const shortcuts = Array.from(form.querySelectorAll('button[data-checker-choice]'));
 
@@ -283,6 +284,7 @@
     stageNote.hidden = !note;
     next.textContent = reviewStage?.next || selected.next;
     setLink(link, links[selected.route || 'report']);
+    assessment.hidden = Boolean(selected.route) || !['', 'new', 'declined'].includes(stage.value);
     setLink(guide, reviewStage?.guide || selected.guide);
     result.hidden = false;
     title.focus({ preventScroll: true });

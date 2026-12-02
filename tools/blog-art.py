@@ -305,6 +305,26 @@ def render(post):
         flow(draw, 244, [("Kitchen", "Meal prepared"), ("Handover", "Collection status"), ("Courier", "Delivery record")])
         panel(draw, 385, 169, "Match the complaint to the evidence",
               ("A kitchen ticket can confirm preparation.", "The delivery outcome needs a different record."))
+    elif slug == "parcel-shop-google-review-lost-parcel":
+        panel(draw, 56, 143, "Google review of a parcel shop",
+              ("“The counter kept my return.”", "Check where it was last recorded."), 1, RUST)
+        draw.rounded_rectangle((556, 223, 1136, 425), 15, fill=WHITE, outline=RULE, width=2)
+        label(draw, (600, 242), "Counter receipt", 23, BLUE, True)
+        draw.polygon(((629, 281), (727, 281), (727, 362), (718, 353), (709, 362), (700, 353),
+                      (690, 362), (680, 353), (670, 362), (660, 353), (651, 362), (641, 353),
+                      (629, 362)), fill=SOFT, outline=BLUE, width=2)
+        for row, end in [(304, 711), (319, 694), (334, 704)]:
+            draw.line((645, row, end, row), fill=BLUE, width=3)
+        label(draw, (595, 378), "Accepted at the shop", 20, NAVY)
+        draw.line((758, 326, 895, 326), fill=RULE, width=3)
+        draw.polygon(((897, 326), (887, 321), (887, 331)), fill=BLUE)
+        label(draw, (921, 242), "Carrier tracking", 23, BLUE, True)
+        draw.rounded_rectangle((953, 288, 1039, 360), 5, fill=SOFT, outline=BLUE, width=2)
+        draw.polygon(((984, 289), (1006, 289), (1006, 326), (995, 318), (984, 326)), fill=GOLD)
+        draw.line((969, 343, 982, 343), fill=BLUE, width=3)
+        label(draw, (918, 378), "Later scan at depot", 20, NAVY)
+        flow(draw, 460, [("Counter", "Check the visit"), ("Carrier", "Trace the onward scan"),
+                          ("Listing", "Match the outlet")])
     elif slug == "google-review-screenshot-no-link":
         panel(draw, 56, 152, "Cropped screenshot", ("Stars and part of a review are visible.", "Save when and where it was captured."), 1, RUST)
         for x, direction in [(570, 1), (1122, -1)]:
@@ -634,6 +654,21 @@ def render(post):
         flow(draw, 243, [("Event visit", "First-hand account"), ("Commentary", "General politics"), ("Mixed", "Read both claims")])
         panel(draw, 382, 175, "Compare public posts from the same event",
               ("Treat a service complaint on its own facts.", "Document commentary that describes no visit."))
+    elif slug == "care-home-google-review-names-resident":
+        panel(draw, 55, 158, "Public care-home review", ("“I waited at reception.”", ""), 1, RUST)
+        draw.rounded_rectangle((608, 156, 1014, 189), 5, fill=NAVY)
+        label(draw, (621, 160), "Resident’s name and health detail omitted", 18, WHITE)
+        draw.line((846, 213, 846, 251), fill=BLUE, width=3)
+        draw.line((693, 251, 998, 251), fill=BLUE, width=3)
+        for x, heading, text, tone in [
+            (556, "Care complaint", "Send the visitor’s concern to the home’s complaints lead.", BLUE),
+            (861, "Public disclosure", "Record where it appears and check Google’s privacy policy.", RUST),
+        ]:
+            draw.line((x + 137, 251, x + 137, 283), fill=BLUE, width=3)
+            draw.rounded_rectangle((x, 283, x + 275, 458), 14, fill=WHITE, outline=RULE, width=2)
+            label(draw, (x + 18, 304), heading, 24, tone, True)
+            multiline(draw, x + 18, 355, text, 21, 235, NAVY)
+        panel(draw, 487, 103, "Public reply", ("Give a private contact route.",))
     else:
         for i, (title, lines, rating) in enumerate(PANELS[slug]):
             panel(draw, 56 + 175 * i, 149, title, lines, rating, RUST if rating == 1 else BLUE)

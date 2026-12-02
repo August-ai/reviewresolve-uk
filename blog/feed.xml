@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">
-  <title>ReviewResolve blog</title><id>https://reviewresolve.co.uk/blog/</id><updated>2026-11-29T12:00:00Z</updated>
+  <title>ReviewResolve blog</title><id>https://reviewresolve.co.uk/blog/</id><updated>2026-12-01T12:00:00Z</updated>
   <link href="https://reviewresolve.co.uk/blog/feed.xml" rel="self"/><link href="https://reviewresolve.co.uk/blog/"/>
   <author><name>ReviewResolve editorial team</name><uri>https://reviewresolve.co.uk/blog/editorial/</uri></author>
-  <entry><id>https://reviewresolve.co.uk/blog/google-ads-shop-rating-vs-maps-reviews/</id><title>Our Google Ad Shows Fewer Stars Than Our Shop on Maps. Which Reviews Can We Challenge?</title>
+  <entry><id>https://reviewresolve.co.uk/blog/care-home-google-review-names-resident/</id><title>A Google review names a care-home resident. What should the manager do?</title>
+  <link href="https://reviewresolve.co.uk/blog/care-home-google-review-names-resident/"/><published>2026-12-01T12:00:00Z</published>
+  <updated>2026-12-01T12:00:00Z</updated><summary>Handle the care complaint privately, record a possible disclosure without repeating it, and check the Google review reporting route for a UK care home.</summary></entry>
+<entry><id>https://reviewresolve.co.uk/blog/parcel-shop-google-review-lost-parcel/</id><title>A Google review blames your parcel shop for a lost parcel. What should you check?</title>
+  <link href="https://reviewresolve.co.uk/blog/parcel-shop-google-review-lost-parcel/"/><published>2026-12-01T12:00:00Z</published>
+  <updated>2026-12-01T12:00:00Z</updated><summary>Check the counter receipt, carrier scan and Google listing before responding to a lost-parcel review. A practical evidence guide for UK parcel shops.</summary></entry>
+<entry><id>https://reviewresolve.co.uk/blog/google-ads-shop-rating-vs-maps-reviews/</id><title>Our Google Ad Shows Fewer Stars Than Our Shop on Maps. Which Reviews Can We Challenge?</title>
   <link href="https://reviewresolve.co.uk/blog/google-ads-shop-rating-vs-maps-reviews/"/><published>2026-11-29T12:00:00Z</published>
   <updated>2026-11-29T12:00:00Z</updated><summary>Your Google ad and shop listing show different stars. Trace the rating to the UK domain, branch or review publisher before paying to challenge a review.</summary></entry>
 <entry><id>https://reviewresolve.co.uk/blog/letting-agency-deposit-dispute-google-review/</id><title>A Deposit Adjudicator Agreed With Our Letting Agency. Will Google Remove the Tenant’s Review?</title>

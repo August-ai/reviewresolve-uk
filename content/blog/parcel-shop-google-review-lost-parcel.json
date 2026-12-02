@@ -1,0 +1,139 @@
+{
+  "slug": "parcel-shop-google-review-lost-parcel",
+  "published": "2026-12-01",
+  "brief": 71,
+  "title": "A Google review blames your parcel shop for a lost parcel. What should you check?",
+  "searchTitle": "Lost parcel Google review: what should your parcel shop check?",
+  "description": "Check the counter receipt, carrier scan and Google listing before responding to a lost-parcel review. A practical evidence guide for UK parcel shops.",
+  "category": "UK business sectors",
+  "audience": "UK parcel shops, Post Office branches and collection-point operators",
+  "lead": "Start with the claim the review makes about your shop. Check where the customer handed over the parcel, which carrier the label names and where the next event was recorded. Those details help you separate a genuine counter complaint from a delivery enquiry or a review about a different outlet.",
+  "visual": {
+    "title": "Where did the parcel go?",
+    "subtitle": "Counter receipt · carrier scan · Google listing",
+    "alt": "An illustrated one-star parcel shop review above a counter receipt and parcel, with checks for the counter, the carrier and the Google listing."
+  },
+  "sections": [
+    {
+      "title": "Read the receipt and the tracking history together",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Record the public review link and the listing it appears on. If a customer then contacts the shop, confirm the branch, approximate time, carrier and service privately. Ask for only the details needed to find the relevant transaction. A parcel label created online may predate the drop-off, so check whether the record shows label creation, counter acceptance or a later event in the carrier’s network."
+        },
+        {
+          "type": "p",
+          "text": "Match the tracking reference to the receipt through the carrier’s official tracking page. Some services provide fewer tracking events than others. A long gap after a counter scan leaves the next handover uncertain. A later scan at a carrier depot gives you a recorded point beyond the shop, but you will still need the carrier’s help to check what happened after it."
+        },
+        {
+          "type": "link",
+          "label": "Find the carrier-specific tracking route from Post Office",
+          "href": "https://www.postoffice.co.uk/track-trace"
+        }
+      ]
+    },
+    {
+      "title": "A single review can raise two separate issues",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Fictional example · a prepaid return in York",
+          "text": "A one-star review says a York parcel shop kept a return after its queue took 25 minutes. The customer’s receipt identifies that counter and the tracking history shows a scan at a carrier depot the following morning. The shop can investigate the queue and check who accepted the parcel. It can also help the customer identify the retailer’s return process and the carrier recorded in the receipt. The later scan gives the manager a better basis to discuss the handover. The customer still describes a real experience at the counter."
+        }
+      ]
+    },
+    {
+      "title": "Use three checks to decide who handles the next step",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Counter experience. If the review describes a queue, staff conduct, label handling or a refused drop-off, check your own service record. Acknowledge the concern and offer a private way to investigate the visit.",
+            "Carrier or retailer enquiry. If the concern is about delivery after handover, check who provided the label and where tracking stops. For a parcel the customer posted themselves, point them to the relevant carrier. For an order whose delivery was arranged by a retailer, start with that retailer. Check the retailer’s own instructions for a prepaid return.",
+            "Possible wrong business. Compare the public Google listings and the carrier’s drop-off directory if the review identifies a different outlet. Check for old trading names, a move or a collection desk inside another shop. If a specific mismatch remains, save the public evidence and consider a Google report."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Post Office’s own guidance separates feedback about a branch from enquiries about lost, delayed or damaged mail carried by Royal Mail or Parcelforce. Identify the actual operator before choosing a route. A shop can host several carriers, and a customer’s wording may use the shop and carrier names interchangeably."
+        },
+        {
+          "type": "link",
+          "label": "Check Post Office’s branch and postal enquiry routes",
+          "href": "https://www.postoffice.co.uk/contact-us/posting"
+        }
+      ]
+    },
+    {
+      "title": "Reply privately on the parcel details",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "A public reply for an unresolved handover",
+          "text": "We’d like to check what the counter recorded and help you find the right next contact. Please reach us through the shop’s published support details so we can look into this privately."
+        },
+        {
+          "type": "p",
+          "text": "Keep names, tracking numbers, receipt images, order details and delivery addresses in the appropriate private support channel. For an assessment of the Google review, share the public listing, direct review link, date and a short description of the issue. Summarise a tracking event without including the tracking number or a screenshot of the customer’s account."
+        }
+      ]
+    },
+    {
+      "title": "Report a specific mismatch Google can check",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google’s policy expects a review to reflect genuine experience with the relevant business. A carrier scan after handover can clarify one part of the complaint. A potentially reportable mismatch calls for evidence about which business or location the reviewer actually describes. For example, note the public addresses if the review identifies an unrelated outlet with a similar name. If the review describes your counter and a disputed later event, continue the service investigation and assess any separate policy concern on its own evidence."
+        },
+        {
+          "type": "link",
+          "label": "Open Google’s review reporting and appeal instructions",
+          "href": "https://support.google.com/business/answer/4596773?hl=en-GB"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Post Office — sending letters and parcels support",
+      "url": "https://www.postoffice.co.uk/contact-us/posting",
+      "note": "Separates Post Office branch queries from carrier enquiries and provides the appropriate help routes."
+    },
+    {
+      "title": "Post Office — track an item",
+      "url": "https://www.postoffice.co.uk/track-trace",
+      "note": "Explains how to find a receipt reference and use the appropriate carrier’s tracking route."
+    },
+    {
+      "title": "Royal Mail — lost items, parcels and letters",
+      "url": "https://www.royalmail.com/help/lost-items-parcels-letters",
+      "note": "Royal Mail links this support route from its Click & Drop help centre for items that still need investigation after tracking."
+    },
+    {
+      "title": "Ofcom — parcel companies",
+      "url": "https://www.ofcom.org.uk/make-a-complaint/complain-about-postal-services/parcelforce",
+      "note": "Explains when to contact a retailer or parcel company about a delivery problem."
+    },
+    {
+      "title": "Google Maps contribution policy",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en-GB",
+      "note": "Sets Google’s rules for genuine experiences and contributions that describe the correct place or business."
+    },
+    {
+      "title": "Google Business Profile — report inappropriate reviews",
+      "url": "https://support.google.com/business/answer/4596773?hl=en-GB",
+      "note": "Explains how businesses can report a review and check appeal options."
+    }
+  ],
+  "next": {
+    "label": "Request a free review assessment",
+    "href": "/#assessment",
+    "text": "If the review points to another outlet or raises a specific Google policy concern, send the public review and listing links with a brief account of what you checked."
+  },
+  "related": [
+    "/google-review-removal-checker/",
+    "/guides/fake-google-reviews/",
+    "/blog/garage-mot-wrong-test-centre-review/",
+    "/blog/restaurant-delivery-google-review/"
+  ]
+}
