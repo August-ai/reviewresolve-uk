@@ -1,12 +1,14 @@
 # ReviewResolve blog and submission register
 
-Last checked 30 November 2026, Toronto time.
+Sprint appended 1 December 2026, Toronto time. Prior verification dates are preserved in each section.
 
 - [70 ReviewResolve blog posts](#blog-posts)
 - [95 directory records](#business-directory-listings)
 - [70 publisher pitches](#publisher-outreach), with 10 replies and 1 failed delivery
-- [20 off-site articles published for free](#off-site-articles-published-for-free)
+- [20 earlier off-site articles published for free](#off-site-articles-published-for-free)
+- [1 December UK sprint and two more off-site articles](#1-december-uk-seo-sprint)
 - [Paid placements for review](#paid-placements-for-review)
+- [3 December marketplace publisher pricing enquiries](#3-december-marketplace-publisher-pricing-enquiries)
 - [Listing attempts without a verified receipt](#listing-attempts-without-a-verified-receipt)
 
 ## Blog posts
@@ -330,6 +332,92 @@ These attempts are recorded for follow-up and excluded from the 95 directory rec
 | [ViralGo](<https://www.viralgo.lol/submit>) | Send unverified | The free form was submitted once. It showed no receipt, and the public sitemap did not show a ReviewResolve profile on recheck. |
 | [Edinburgh Daily](<https://edinburghdaily.uk/submit/business>) | Send unverified | The free listing form was submitted once and returned no receipt. Requested Edinburgh as an online service area. |
 | [Gevu Services Directory](<https://gevu.co.uk/services/apply>) | Send unverified | The nationwide consultancy form was submitted once and showed no confirmed receipt. |
+
+## 1 December UK SEO sprint
+
+Six UK editorial emails verified in Sent. The sender was the connected Gmail account and replies were set to arthur@reviewresolve.co.uk. The recipients and organisations were checked against earlier records for all three sites and Gmail Sent. No spend.
+
+| Outlet | Contact | Pitch | Evidence |
+| --- | --- | --- | --- |
+| [Property Professional / Propertymark](https://www.propertymark.co.uk/membership/knowledge-hub/property-professional.html) | ppm@propertymark.co.uk | Who handles a repair complaint posted on the letting agent’s profile? | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a234967bbaad4ca) |
+| [Scottish Dental](https://www.sdmag.co.uk/about-us/) | will@sdmag.co.uk | Practice workflow when a review identifies someone else in the waiting room. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23496777b8b8be) |
+| [Find a Restaurant](https://findarestaurant.co.uk/write-for-us/) | editor@findarestaurant.co.uk | A shift handover for delivery complaints and wrong-location reviews. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23496742b432e4) |
+| [BDJ Team](https://www.nature.com/bdjteam/forauthors) | bdjteam@nature.com | Who owns a review response when the named dentist leaves the practice? | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23496733ff7963) |
+| [Care Home Magazine](https://carehomemagazine.co.uk/contact/) | press@carehomemagazine.co.uk | A care complaint, possible disclosure and Google report handled by the right people. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a2349ad4602948d) |
+| [Talk Retail](https://talk-retail.co.uk/contact-us/) | editorial@talk-retail.co.uk | January handover for reviews about marketplace returns and shop visits. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a2349ad265155da) |
+| [Murray Digital](https://murraydigital.co.uk/write-for-us/) | Contributor form | Free guest pitch for a review incident log for Glasgow and West Scotland service-area trades. | Form returned “Got it, thanks.” |
+
+Two new public articles were verified on ReviewResolve Business Briefing. Both have canonical URLs, directory links, sitemap and RSS entries. Both worked examples are fictional.
+
+- [A Google review says you were closed at Christmas. What did your listing tell customers?](https://reviewresolve-business-briefing.piledmotor16.chatgpt.site/articles/google-reviews-christmas-opening-hours/)
+- [A Google review says your shop refused a return. Which policy did the buyer see?](https://reviewresolve-business-briefing.piledmotor16.chatgpt.site/articles/google-review-shop-returns-policy/)
+
+The care-home and parcel-shop guides are ready in the local project. The [GitHub pull request](https://github.com/krisocre/WebsiteResolve./pull/1) closed without merging. The [sprint report](UK-SEO-SPRINT-2026-12-01.md) records testing and release access.
+
+## 2 December off-site publishing batch
+
+Three Blogger posts were published on the new free [UK Customer Feedback Notes](https://ukcustomerfeedbacknotes.blogspot.com/) blog. All three returned HTTP 200 and had the planned ReviewResolve link on the public page. The older UK Blogger publication was outside the available account’s editing access.
+
+| Platform | Article | Verification |
+| --- | --- | --- |
+| Blogger | [A guest says the key box failed. What should a short-let manager check?](https://ukcustomerfeedbacknotes.blogspot.com/2026/12/a-guest-says-key-box-failed-what-should.html) | Live and link verified |
+| Blogger | [A used-car buyer disputes a reservation deposit in a Google review](https://ukcustomerfeedbacknotes.blogspot.com/2026/12/a-used-car-buyer-disputes-reservation.html) | Live and link verified |
+| Blogger | [What an accountancy firm can say when a Google review alleges a late tax return](https://ukcustomerfeedbacknotes.blogspot.com/2026/12/what-accountancy-firm-can-say-when.html) | Live and link verified |
+
+The 15 original drafts are saved in [this batch folder](offsite-2026-12-02/). Each has one editorially relevant ReviewResolve link. The following batches are tracked separately from the live posts.
+
+| Platform | Articles | Status |
+| --- | ---: | --- |
+| WordPress.com | 3 | Imported into UK Review Workbench. The [feed](https://ukreviewworkbench.wordpress.com/feed/) includes all three articles and their links. Individual pages show the coming-soon screen until the account email is confirmed and the site is launched. |
+| Medium | 3 | Free account set up. The first story was held in the editor after the paste changed parts of the text. The clean versions are in the batch folder. |
+| Substack | 3 | Account set up. Substack requires a CAPTCHA to create the publication at the URL-claim step. The posts are still local drafts. |
+| Wix | 3 | Free workspace created. A three-post [Wix Blog import file](offsite-2026-12-02/wix-blog-import.xml) is ready. The browser lost its connection during Wix Blog setup. |
+
+A public recheck on 2 December verified the three Blogger links inside their article bodies. The three WordPress entries still appear in the feed, and their individual URLs show the coming-soon screen. The batch has three verified public article pages out of 15.
+
+The [main-site blog](https://reviewresolve.co.uk/blog/) is a separate collection. All 70 articles in the live sitemap returned their article content. The [care-home privacy guide](../blog/care-home-google-review-names-resident/index.html) and [parcel-shop review guide](../blog/parcel-shop-google-review-lost-parcel/index.html) pass the local build check and still return 404 on the public site.
+
+## 2 December competitor backlink outreach
+
+Seven first-contact enquiries were verified in Gmail Sent. The connected Gmail account sent them with replies directed to arthur@reviewresolve.co.uk. Exact addresses and recipient domains were checked across the account. Each of the seven showed only the new message. The cap for any article quote is **US$150 total**. No order, payment or placement was secured in this round.
+
+| Publisher or directory | Existing competitor backlink | Public contact | Request | Evidence |
+| --- | --- | --- | --- | --- |
+| Reputation Response | [Igniyte](https://reputationresponse.co.uk/specialists/igniyte) | hello@reputationresponse.co.uk | Asked for a UK fake-review specialist profile and provider vetting terms. Strongest buyer-intent match. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a2394480e50da78) |
+| Reputation Insider | [Igniyte](https://www.reputation-insider.com/igniyte-review/) | contact@reputation-insider.com | Pitched a worked-example article on reviewing evidence in disputed Google reviews. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a2394483a6536ab) |
+| Prolific North | [Igniyte](https://www.prolificnorth.co.uk/profile/igniyte/) | news@prolificnorth.co.uk | Pitched a wrong-branch review handover guide for agencies serving Northern businesses. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a239453b33120fa) |
+| ReviewTactic | [Igniyte](https://reviewtactic.com/resources/blog/best-reputation-management-companies/) | hello@reviewtactic.com | Asked for consideration in a future editorial refresh. The publisher excludes paid comparison inclusions. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a2394541713dfed) |
+| ProvenExpert UK | [Reputation Detect](https://www.provenexpert.com/en-gb/reputation-detect2/) | support@provenexpert.com | Requested free UK listing guidance and confirmation that the free profile can show the business website. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a239470890fbbf1) |
+| Clutch | [United Press](https://clutch.co/profile/best-online-reputation-crisis-management-agency-uk-unitedpressuk) | content@clutch.co | Asked about an editorial contribution and supplied a published sample. The comparable profile's website button uses Clutch Verified. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a239470c5244b6a) |
+| Reputation Advisor | [KwikChex](https://www.reputation-advisor.com/firms/kwikchex) | hello@reputation-advisor.com | Requested its Basic Free listing. The public inbox rejected delivery. Its [free form](https://www.reputation-advisor.com/list-your-company) is the alternate route. The competitor link has `nofollow`. | [Gmail Sent](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a239453f7939ff1) · [550 recipient not found](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23945540ff489e) |
+
+AgencyIndex, ReVerb and DesignRush were excluded from this round because Gmail already showed outreach to their domains. The [G2 free profile route](https://sell.g2.com/create-a-profile) is an additional candidate with a [comparable Erasures profile](https://www.g2.com/sellers/erasures). G2 and the Reputation Advisor replacement form remain unsubmitted because the browser connection was unavailable.
+
+## 3 December marketplace publisher pricing enquiries
+
+The shortlists from PRPosting, Vefogix and Bit Rebels contained **16 distinct publishers**. Ten first-contact enquiries were sent from `hanzdeanblack@gmail.com` and verified in Gmail Sent in two rounds. Five publishers had already received direct enquiries, and the sixth was covered by the existing parent publisher’s title-specific quote. The marketplace prices are listed article prices. Total spend was US$0.
+
+| Publisher | Official contact | Marketplace benchmark | Outreach status | Evidence |
+| --- | --- | ---: | --- | --- |
+| Down News | `editor@downnews.co.uk` · [Publisher route](https://downnews.co.uk/down-news-continues-to-grow-into-2026/) | US$84.50 | First direct enquiry sent and verified in Gmail Sent on 3 December. Asked about an article for County Down businesses on suspicious one-star reviews. The earlier Deadline News pitch named Deadline News only. Its reply listed Down News in a network rate card. | [Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23ad21254fa80f) |
+| Business Money | `sophie@business-money.com` · [Publisher route](https://www.business-money.com/wp-content/uploads/2025/02/Media-Pack-2025.pdf#page=6) | US$64.35 | First direct enquiry sent and verified in Gmail Sent on 3 December. Asked about a practical article for SME owners on fake reviews and customer enquiries. | [Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23ad215d05ffca) |
+| PAD Magazine | `advertise@padmagazine.co.uk` · [Publisher route](https://www.padmagazine.co.uk/contact-pad/) | US$71.50 | First direct enquiry sent and verified in Gmail Sent on 3 December. Asked about an article for estate and lettings agents handling reviews about the wrong branch or property. | [Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23ad218560c64c) |
+| London Daily News | `editorial@londondaily.news` · [Publisher route](https://www.londondaily.news/publish-to-london-daily-news/) | US$50.57 | First direct enquiry sent and verified in Gmail Sent on 3 December. Asked whether a review-incident article qualifies for the free route and requested the current price and terms for any paid option. | [Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23ad21a11485e5) |
+| Daily Business | `dbmediaservices@yahoo.com` · [Publisher commercial page](https://dailybusinessgroup.co.uk/dbadvertising/) | US$128.70 | Already emailed on 29 November about fake reviews affecting Scottish SMEs. | [Prior Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a22aaab79316af7) |
+| The Devon Daily | `ted@thedailyuk.com` · [Publisher contact page](https://www.thedevondaily.co.uk/contact-us) | US$109.58 | Already emailed on 29 November about a fake-review response plan for Devon hospitality businesses. | [Prior Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a22aabc1ad16183) |
+| Business in the News | `advertising@newsfromwales.co.uk` · [Publishing network](https://needtoseeitnews.co.uk/our-news-sites/) | US$126.44 | The parent publisher was contacted on 29 November under its News from Wales title. Its 30 November reply attached a rate card naming Business in the News at £75 for a general article and £125 for a niche article. The title had no separate enquiry before this round and was covered by that quote. | [Prior network email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a22ab75477a4020) · [Reply and rate card](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a22b8fd881bfbf2) |
+
+| Business Age | `editor@businessage.com` · [Publisher route](https://www.businessage.com/commercial-opportunities) | US$35 on Bit Rebels | First direct enquiry sent and verified in Gmail Sent on 3 December. | [Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23adf256d106c4) |
+| Roofing Today | `faye@roofingtoday.co.uk` · [Publisher route](https://roofingtoday.co.uk/us/about-us/) | US$170 on Bit Rebels | First direct enquiry sent and verified in Gmail Sent on 3 December. | [Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23adf2633d1922) |
+| Grapevine Birmingham | `info@grapevinebirmingham.com` · [Publisher route](https://www.grapevinebirmingham.com/contact/) | US$100 on Bit Rebels | First direct enquiry sent and verified in Gmail Sent on 3 December. | [Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23adf2b96e6b54) |
+| The European Business Review | `info@europeanbusinessreview.com` · [Publisher route](https://www.europeanbusinessreview.com/contact-us/) | US$125 on Bit Rebels | First direct enquiry sent and verified in Gmail Sent on 3 December. | [Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23adf2ea13c50d) |
+| Today News | `david@todaynews.co.uk` · [Publisher route](https://todaynews.co.uk/about/) | US$48 on Vefogix | First direct enquiry sent and verified in Gmail Sent on 3 December. | [Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23adf3182acdac) |
+| Psychreg | `dennis@psychreg.org` · [Publisher route](https://www.psychreg.org/contact-us/) | US$32 on Vefogix | First direct enquiry sent and verified in Gmail Sent on 3 December. | [Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23adf353cd8839) |
+| Business Matters | `advertising.bm@cbmeg.co.uk` · [Publisher contact](https://bmmagazine.co.uk/contact/) | US$150 on Vefogix | Already emailed on 29 November about a denied Google review report. | [Prior Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a225ced3dac07ab) |
+| London Loves Business | `advertising@londonlovesbusiness.com` · [Publisher](https://londonlovesbusiness.com/ABOUT-US/) | US$135 on Vefogix | Already emailed on 29 November about customer trust on Google Maps. | [Prior Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a22aaac0a333c23) |
+| UK Construction Blog | `ukconstructionblog@gmail.com` · [Publisher](https://ukconstructionblog.co.uk/) | US$114 on Vefogix | Already emailed on 29 November about a fake-review checklist for builders and tradespeople. | [Prior Sent email](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a22aaab92aaec55) |
+
+Business Money replied with a direct UK price of **£30 plus VAT** and a worldwide price of **£30 or US$45**. It requires a sponsored label and uses `rel="sponsored"` on advertiser links. The publisher directed any manuscript submission to `bmp@business-money.com`. [Pricing reply](https://mail.google.com/mail/u/?authuser=hanzdeanblack%40gmail.com#all/1a23ad4d48ffe081)
 
 ## Updating the register
 

@@ -2,7 +2,7 @@ const LEADS_TAB = 'Leads';
 const SHEET_PROPERTY = 'REVIEWRESOLVE_SPREADSHEET_ID';
 const LEADS_TIME_ZONE = 'America/Toronto';
 const RECEIVED_TIME_FORMAT = 'yyyy-mm-dd hh:mm:ss';
-const FORM_VERSION = '2026-11-30-owner-mail-v1';
+const FORM_VERSION = '2026-12-02-lead-summary';
 const PENDING_EMAIL = 'email:pending';
 const LEAD_HEADERS = [
   'Received time',
@@ -162,28 +162,31 @@ function notificationInbox_() {
 }
 
 function ownerMessage_(lead) {
-  const lines = ['Name: ' + lead.full_name, 'Business name: ' + lead.business_name, 'Email: ' + lead.email_address];
   const links = new Set();
-  const addLinks = value => value.split('\n').map(line => line.trim()).filter(Boolean).forEach(line => links.add(line));
-  addLinks(lead.review_url);
-  addLinks(lead.review_links);
-  const notes = lead.reason.split('\n');
-  // A previous form revision moved a plain-text business location to the last line.
-  if (!lead.review_url && notes[notes.length - 1].startsWith('Business details: ')) {
-    addLinks(notes.pop().slice('Business details: '.length));
+  const isLink = value => /^(?:https?:\/\/[^\s<>"]+|(?:[\da-z-]+\.)+[a-z]{2,63}(?:[/?#][^\s<>"]*)?)$/i.test(value);
+  const isReviewLink = /^(?:https?:\/\/)?(?:(?:share\.google|maps\.app\.goo\.gl|g\.page)\/|g\.co\/kgs\/|(?:www\.)?google\.(?:com|ca|co\.uk)\/maps(?:[/?#]|$)|maps\.google\.(?:com|ca|co\.uk)\/|search\.google\.com\/local\/(?:reviews|writereview)(?:[/?#]|$))/i;
+  const linkWords = line => line.trim().split(/\s+/).map(word => word
+    .replace(/[.!,;]+$/, '')
+    .replace(/^[<("'“‘\[](.+)[)"'”’>\]]$/, '$1'));
+  for (const word of linkWords(lead.review_url + '\n' + lead.review_links)) {
+    if (isLink(word)) links.add(word);
   }
-  // Ignore a trailing phone number added by the form, but keep prose such as
-  // "Phone: the reviewer called us" if it was part of the customer's comment.
-  if (notes.length && /^Phone: (?=[^\n]*\d)[+\d() ./-]+(?:\s*(?:ext\.?|extension|x)\s*\d+)?$/i.test(notes[notes.length - 1])) notes.pop();
-  const context = notes.filter(line => {
-    const entry = line.trim();
-    if (!/^(?:https?:\/\/|www\.)\S+$/i.test(entry)) return true;
-    links.add(entry);
-    return false;
-  }).join('\n').trim();
-  if (links.size) lines.push('', 'Links or business details:', ...links);
-  if (context) lines.push('', 'Extra context:', context);
-  return lines.join('\n');
+  // Include standalone links and Google review links embedded in a comment.
+  for (const line of lead.reason.split('\n')) {
+    const words = linkWords(line);
+    const candidates = words.every(isLink) ? words : words.filter(word => isReviewLink.test(word));
+    candidates.forEach(link => links.add(link));
+  }
+  return [
+    'Website: ReviewResolve.co.uk',
+    'Name: ' + lead.full_name,
+    'Business: ' + lead.business_name,
+    'Email: ' + lead.email_address,
+    'Links: ' + ([...links].join('\n') || 'Not provided'),
+    'Reviews requested: ' + (lead.review_count || 'N/A'),
+    // This site does not collect a paid or organic traffic signal.
+    'Paid: Unknown'
+  ].join('\n');
 }
 
 // The caller holds the script lock. Keep a distinct state while sending so a
@@ -227,8 +230,11 @@ function retryReviewResolveEmails() {
       if (sheet.getRange(row, 2, 1, 1).getNote() !== PENDING_EMAIL) continue;
       const [values] = sheet.getRange(row, 1, 1, LEAD_HEADERS.length).getDisplayValues();
       if (!values[0]) continue; // Ignore a marker left by an unsuccessful sheet write.
-      const [, , full_name, business_name, email_address, review_url, review_links, reason] = values;
-      deliverLeadEmail_(sheet, row, { full_name, business_name, email_address, review_url, review_links, reason });
+      const [, service, full_name, business_name, email_address, review_url, review_links, reason] = values;
+      const count = /· (\d+) reviews?$/.exec(service);
+      deliverLeadEmail_(sheet, row, {
+        full_name, business_name, email_address, review_url, review_links, reason, review_count: count ? count[1] : ''
+      });
       sent++;
     } finally {
       lock.releaseLock();

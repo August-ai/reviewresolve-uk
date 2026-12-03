@@ -189,7 +189,7 @@ const post = (fields, type = 'application/x-www-form-urlencoded;charset=UTF-8') 
 
 assert.deepEqual(JSON.parse(context.doGet()), { result: 'error', code: 'post_required' });
 const health = () => JSON.parse(context.doGet({ parameter: { health: '1' } }));
-assert.deepEqual(health(), { result: 'success', version: '2026-11-30-owner-mail-v1', ready: false });
+assert.deepEqual(health(), { result: 'success', version: '2026-12-02-lead-summary', ready: false });
 assert.deepEqual(post(payload), { result: 'error', code: 'unavailable' });
 assert.throws(() => context.setupReviewResolve(), /email|inbox|recipient/i);
 properties.set('NOTIFICATION_EMAIL', owner + ', second@example.invalid');
@@ -203,7 +203,7 @@ context.setupReviewResolve();
 assert.equal(properties.get('REVIEWRESOLVE_SPREADSHEET_ID'), 'mock-spreadsheet');
 assert.deepEqual(rows[0], headers);
 assert.equal(rows.length, 1);
-assert.deepEqual(health(), { result: 'success', version: '2026-11-30-owner-mail-v1', ready: true });
+assert.deepEqual(health(), { result: 'success', version: '2026-12-02-lead-summary', ready: true });
 assert.equal(sheetTimeZone, 'America/Toronto');
 assert.equal(JSON.parse(readFileSync(path.join(__dirname, 'appsscript.json'), 'utf8')).timeZone, sheetTimeZone);
 assert.ok(JSON.parse(readFileSync(path.join(__dirname, 'appsscript.json'), 'utf8')).oauthScopes.includes('https://www.googleapis.com/auth/script.send_mail'));
@@ -226,10 +226,12 @@ const success = { result: 'success', reference: payload.request_id };
 assert.deepEqual(post({ ...payload, to: 'other@example.invalid', NOTIFICATION_EMAIL: 'other@example.invalid' }), success);
 assert.equal(emails.length, 1);
 assert.equal(emails[0].replyTo, payload.email_address);
-for (const value of [payload.full_name, payload.email_address, payload.review_url, ...payload.review_links.split('\n'), payload.reason]) {
-  assert.ok(emails[0].body.includes(value));
-}
-assert.doesNotMatch(emails[0].body, /request_id|untrusted input|selected plan|traffic source|phone:/i);
+const expectedBody = [
+  'Website: ReviewResolve.co.uk', 'Name: Jamie Example', 'Business: =Example Store',
+  'Email: jamie@example.invalid', 'Links: https://maps.app.goo.gl/example-one',
+  'https://maps.app.goo.gl/example-two', 'Reviews requested: 2', 'Paid: Unknown'
+].join('\n');
+assert.equal(emails[0].body, expectedBody);
 assert.ok(flushed && !locked);
 assert.equal(timestampNotes.get(2), payload.request_id);
 assert.ok(isDate(rows[1][0]) && Number.isFinite(rows[1][0].getTime()));
@@ -286,7 +288,10 @@ const minimum = {
   email_address: ' jo+reviews@example.invalid '
 };
 assert.deepEqual(post(minimum), { result: 'success', reference: minimum.request_id });
-assert.doesNotMatch(emails.at(-1).body, /links?:|context:|not provided|none provided|N\/A/i);
+assert.equal(emails.at(-1).body, [
+  'Website: ReviewResolve.co.uk', 'Name: Jo Example', 'Business: A & B Café',
+  'Email: jo+reviews@example.invalid', 'Links: Not provided', 'Reviews requested: 1', 'Paid: Unknown'
+].join('\n'));
 assert.deepEqual(rows.at(-1).slice(1), ['Google review removal · 1 review', 'Jo Example', 'A & B Café', 'jo+reviews@example.invalid', '', '', '']);
 const optional = {
   ...minimum,
@@ -311,7 +316,8 @@ assert.match(emails.at(-1).subject, /test/i);
 const pending = {
   ...payload, request_id: '1e286afe-8ec3-44a4-9228-149fefd145e1',
   email_address: 'brighton@example.invalid',
-  reason: 'This is about Brighton.\nReview concern: Off-topic content\nPhone: +44 7700 900123'
+  review_url: 'maps.app.goo.gl/profile',
+  reason: 'This is about Brighton.\nhttps://maps.app.goo.gl/example-one\nhttps://share.google/extra\nReview concern: Off-topic content\nPhone: +44 7700 900123'
 };
 const pendingSuccess = { result: 'success', reference: pending.request_id };
 const sentBeforeFailure = emails.length;
@@ -328,9 +334,13 @@ assert.equal(emails.length, sentBeforeFailure, 'A public retry cannot trigger ma
 context.retryReviewResolveEmails();
 assert.equal(emails.length, sentBeforeFailure + 1);
 assert.equal(emails.at(-1).replyTo, pending.email_address);
-assert.ok(emails.at(-1).body.includes('This is about Brighton.'));
-assert.ok(emails.at(-1).body.includes('Off-topic content'));
-assert.doesNotMatch(emails.at(-1).body, /7700 900123|Changed on retry/);
+const retryBody = [
+  'Website: ReviewResolve.co.uk', 'Name: Jamie Example', 'Business: =Example Store',
+  'Email: brighton@example.invalid', 'Links: maps.app.goo.gl/profile', 'https://maps.app.goo.gl/example-one',
+  'https://maps.app.goo.gl/example-two', 'https://share.google/extra', 'Reviews requested: 2', 'Paid: Unknown'
+].join('\n');
+assert.equal(emails.at(-1).body, retryBody);
+assert.equal(context.ownerMessage_(pending), retryBody, 'Fresh and retried notifications have the same summary');
 assert.equal(rows[pendingRow - 1][7], pending.reason, 'UK phone and concern still reach the full sheet');
 assert.ok(!notificationNotes.get(pendingRow));
 context.retryReviewResolveEmails();
@@ -351,7 +361,8 @@ const uncertain = {
   reason: 'Phone: the caller threatened us.'
 };
 assert.deepEqual(post(uncertain), { result: 'success', reference: uncertain.request_id });
-assert.ok(emails.at(-1).body.includes(uncertain.reason), 'The field prefix alone must not hide a customer comment');
+assert.ok(!emails.at(-1).body.includes(uncertain.reason), 'Customer comments live in the sheet');
+assert.equal(rows.at(-1)[7], uncertain.reason);
 assert.equal(notificationNotes.get(rows.length), 'email:sending');
 failMailStatusClear = false;
 assert.equal(emails.length, sentBeforeFailure + 3);
@@ -425,15 +436,26 @@ async function checkFormRetry() {
   ].join('\n'));
   assert.equal(emails.length, startingEmails + 1);
   assert.equal(emails.at(-1).replyTo, formFields.email_address);
-  for (const detail of [payload.full_name, payload.review_url, payload.concern_category, payload.reason]) {
-    assert.ok(emails.at(-1).body.includes(detail), 'The real form preserves customer details in the owner email');
-  }
-  assert.ok(!emails.at(-1).body.includes(payload.phone_number));
+  assert.equal(emails.at(-1).body, expectedBody.replace(payload.email_address, formFields.email_address));
   assert.equal(form.hidden, true);
   assert.equal(result.hidden, false);
   assert.equal(result.focused, true);
   assert.match(selector('#result-title').textContent, /has been received/);
-  console.log('Passed: legacy plain-text rejection, lost-response recovery and one saved row after retry.');
+  formFields.review_url = '';
+  formFields.review_links = '';
+  for (const link of ['https://share.google/example', 'maps.app.goo.gl/Example']) {
+    form.hidden = false;
+    formFields.reason = 'I meant this review: ' + link + '. This is the same one (' + link + '). A separate site is https://example.invalid/omit.';
+    const before = emails.length;
+    await submit(event);
+    assert.equal(emails.length, before + 1);
+    assert.equal(emails.at(-1).body, [
+      'Website: ReviewResolve.co.uk', 'Name: Jamie Example', 'Business: =Example Store',
+      'Email: ' + formFields.email_address, 'Links: ' + link, 'Reviews requested: 2', 'Paid: Unknown'
+    ].join('\n'));
+    assert.ok(rows.at(-1)[7].includes(formFields.reason));
+  }
+  console.log('Passed: legacy form recovery, duplicate retries and review links supplied only in a comment.');
 }
 
 checkFormRetry().catch(error => {

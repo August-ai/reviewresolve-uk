@@ -25,12 +25,14 @@ Open the [local homepage](http://127.0.0.1:4187/) or the [review help directory]
 
 The assessment form sends enquiries to a dedicated Google Apps Script web app. The minimum is a name, a business name and a reply email. The review count defaults to one. The web app records each enquiry on the `Leads` tab of the bound spreadsheet. Columns A to H are Received time (Toronto), Service + number of reviews, Name, Business name, Email, Business link, Review link, and Additional context. The Business link column can contain a link or plain-text business details. A retry of the same submission keeps the same request reference and writes one row.
 
+The owner email lists the website, name, business, email address, submitted links, number of reviews requested and paid status. UK enquiries show `Paid: Unknown` because the UK form does not collect ad attribution.
+
 1. Open [ReviewResolve UK Leads](https://docs.google.com/spreadsheets/d/1EuCL171-xTixbFXiMRtgl4LXT1NNa_-xOrc-k5wnJi4/edit) and choose **Extensions → Apps Script**.
 2. In that existing UK project, replace `Code.gs` with [apps-script/Code.gs](apps-script/Code.gs). In **Project Settings**, enable **Show "appsscript.json" manifest file in editor**, then replace the manifest with [apps-script/appsscript.json](apps-script/appsscript.json). It includes the spreadsheet and send-mail permissions.
 3. In **Project Settings → Script properties**, set `NOTIFICATION_EMAIL` to the single inbox where you want to receive UK leads. Save the project, select `setupReviewResolve` and click **Run**. Authorise spreadsheet access and permission to send email from the account running the web app.
 4. To check delivery to that inbox, run `sendReviewResolveTestEmail` once in the editor and look for the test message, including in spam. This test does not create a lead.
 5. Under **Deploy → Manage deployments**, edit the current UK web app, choose **New version** and click **Deploy**. Keep the existing UK `/exec` URL configured in `config.js`, with **Me** as the executing account and **Anyone** as the access setting. [Google Apps Script web app deployment](https://developers.google.com/apps-script/guides/web)
-6. Open the existing `/exec` URL with `?health=1` appended. For this release, look for `version: "2026-11-30-owner-mail-v1"` and `ready: true`. The readiness check verifies access to the lead sheet and its expected headers. Use the inbox test in step 4 to check email delivery.
+6. Open the existing `/exec` URL with `?health=1` appended. For this release, look for `version: "2026-12-02-lead-summary"` and `ready: true`. The readiness check verifies access to the lead sheet and its expected headers. Use the inbox test in step 4 to check email delivery.
 
 The handler saves each new lead and marks its notification as pending before sending the owner email. If sending fails, the enquiry stays in the sheet. To retry pending notifications, run `retryReviewResolveEmails` in the Apps Script editor. For automatic retries, add an hourly trigger under **Triggers → Add trigger → retryReviewResolveEmails → Time-driven → Hour timer → Every hour**.
 
