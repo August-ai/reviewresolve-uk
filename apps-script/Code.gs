@@ -2,7 +2,7 @@ const LEADS_TAB = 'Leads';
 const SHEET_PROPERTY = 'REVIEWRESOLVE_SPREADSHEET_ID';
 const LEADS_TIME_ZONE = 'America/Toronto';
 const RECEIVED_TIME_FORMAT = 'yyyy-mm-dd hh:mm:ss';
-const FORM_VERSION = '2026-12-02-lead-summary';
+const FORM_VERSION = '2026-12-04-direct-crm';
 const PENDING_EMAIL = 'email:pending';
 const LEAD_HEADERS = [
   'Received time',
@@ -72,6 +72,8 @@ function doPost(event) {
 
   let lock;
   let locked = false;
+  let sheet;
+  let row;
   try {
     const spreadsheetId = PropertiesService.getScriptProperties().getProperty(SHEET_PROPERTY);
     if (!spreadsheetId) return json_({ result: 'error', code: 'unavailable' });
@@ -80,7 +82,7 @@ function doPost(event) {
     locked = lock.tryLock(5000);
     if (!locked) return json_({ result: 'error', code: 'unavailable' });
 
-    const sheet = leadSheet_(spreadsheetId);
+    sheet = leadSheet_(spreadsheetId);
     if (!sheet) return json_({ result: 'error', code: 'unavailable' });
 
     const lastRow = sheet.getLastRow();
@@ -92,7 +94,7 @@ function doPost(event) {
       return json_({ result: 'error', code: 'throttled' });
     }
 
-    const row = lastRow + 1;
+    row = lastRow + 1;
     if (row > sheet.getMaxRows()) sheet.insertRowsAfter(lastRow, 1);
     // Record the reference first so a lost response cannot duplicate a saved lead.
     const receivedTime = sheet.getRange(row, 1, 1, 1);
@@ -135,7 +137,6 @@ function doPost(event) {
     } catch (error) {
       console.error('ReviewResolve owner notification needs attention on Leads row ' + row + '.');
     }
-    return json_({ result: 'success', reference: lead.request_id });
   } catch (error) {
     // Do not send storage details or log visitor data.
     console.error('ReviewResolve could not save an enquiry.');
@@ -143,6 +144,15 @@ function doPost(event) {
   } finally {
     if (locked) lock.releaseLock();
   }
+
+  if (typeof forwardQueuedCrmLead_ === 'function') {
+    try {
+      forwardQueuedCrmLead_(sheet, row, 'reviewresolve', lead.request_id);
+    } catch (_) {
+      console.error('ReviewResolve lead saved; CRM delivery will use the retry queue.');
+    }
+  }
+  return json_({ result: 'success', reference: lead.request_id });
 }
 
 // Install an owner-run time-driven trigger for this function after webhook setup.

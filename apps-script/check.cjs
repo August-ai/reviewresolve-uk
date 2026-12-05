@@ -189,7 +189,7 @@ const post = (fields, type = 'application/x-www-form-urlencoded;charset=UTF-8') 
 
 assert.deepEqual(JSON.parse(context.doGet()), { result: 'error', code: 'post_required' });
 const health = () => JSON.parse(context.doGet({ parameter: { health: '1' } }));
-assert.deepEqual(health(), { result: 'success', version: '2026-12-02-lead-summary', ready: false });
+assert.deepEqual(health(), { result: 'success', version: '2026-12-04-direct-crm', ready: false });
 assert.deepEqual(post(payload), { result: 'error', code: 'unavailable' });
 assert.throws(() => context.setupReviewResolve(), /email|inbox|recipient/i);
 properties.set('NOTIFICATION_EMAIL', owner + ', second@example.invalid');
@@ -203,7 +203,7 @@ context.setupReviewResolve();
 assert.equal(properties.get('REVIEWRESOLVE_SPREADSHEET_ID'), 'mock-spreadsheet');
 assert.deepEqual(rows[0], headers);
 assert.equal(rows.length, 1);
-assert.deepEqual(health(), { result: 'success', version: '2026-12-02-lead-summary', ready: true });
+assert.deepEqual(health(), { result: 'success', version: '2026-12-04-direct-crm', ready: true });
 assert.equal(sheetTimeZone, 'America/Toronto');
 assert.equal(JSON.parse(readFileSync(path.join(__dirname, 'appsscript.json'), 'utf8')).timeZone, sheetTimeZone);
 assert.ok(JSON.parse(readFileSync(path.join(__dirname, 'appsscript.json'), 'utf8')).oauthScopes.includes('https://www.googleapis.com/auth/script.send_mail'));
@@ -369,6 +369,50 @@ assert.equal(emails.length, sentBeforeFailure + 3);
 context.retryReviewResolveEmails();
 assert.equal(emails.length, sentBeforeFailure + 3, 'An interrupted status update must not duplicate an accepted notification');
 console.log('Passed: setup, lead validation, fixed sheet, duplicate retries, rate limits, owner email and pending notification recovery.');
+
+const crmLead = { ...payload, request_id: '1e286afe-8ec3-44a4-9228-149fefd145f1', email_address: 'crm-check@example.invalid' };
+const crmDeliveries = new Map();
+const crmAttempts = [];
+let crmAvailable = true;
+context.queueCrmLead_ = (savedSheet, row, brand, data) => {
+  assert.equal(savedSheet, sheet);
+  assert.ok(locked && flushed, 'The CRM queue requires a committed sheet row');
+  assert.equal(brand, 'reviewresolve');
+  assert.equal(timestampNotes.get(row), data.requestRef);
+  assert.equal(rows[row - 1][4], data.email);
+  crmDeliveries.set(row, data.requestRef);
+};
+context.forwardQueuedCrmLead_ = (savedSheet, row, brand, reference) => {
+  assert.equal(savedSheet, sheet);
+  assert.ok(!locked, 'The sheet lock must be released before the CRM fetch');
+  assert.equal(brand, 'reviewresolve');
+  assert.equal(crmDeliveries.get(row), reference);
+  crmAttempts.push(reference);
+  if (!crmAvailable) throw new Error('Simulated CRM outage');
+  crmDeliveries.delete(row);
+};
+context.drainCrmLeads_ = (savedSheet, brand) => {
+  const queued = [...crmDeliveries];
+  for (const [row, reference] of queued) context.forwardQueuedCrmLead_(savedSheet, row, brand, reference);
+  return { delivered: queued.length };
+};
+assert.deepEqual(post(crmLead), { result: 'success', reference: crmLead.request_id });
+assert.deepEqual(post(crmLead), { result: 'success', reference: crmLead.request_id });
+assert.deepEqual(crmAttempts, [crmLead.request_id]);
+assert.equal(crmDeliveries.size, 0);
+
+const crmRetry = { ...crmLead, request_id: '1e286afe-8ec3-44a4-9228-149fefd145f2' };
+crmAvailable = false;
+assert.deepEqual(post(crmRetry), { result: 'success', reference: crmRetry.request_id });
+assert.equal(crmDeliveries.get(rows.length), crmRetry.request_id);
+crmAvailable = true;
+assert.deepEqual(context.retryCrmLeadForwarding(), { delivered: 1 });
+assert.deepEqual(crmAttempts, [crmLead.request_id, crmRetry.request_id, crmRetry.request_id]);
+assert.equal(crmDeliveries.size, 0);
+delete context.queueCrmLead_;
+delete context.forwardQueuedCrmLead_;
+delete context.drainCrmLeads_;
+console.log('Passed: immediate CRM delivery, duplicate submissions and CRM outage recovery.');
 
 async function checkFormRetry() {
   rows[0][0] = headers[0];
