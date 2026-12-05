@@ -1,8 +1,7 @@
 {
-  "name": "reviewresolve-uk",
+  "name": "uk-website",
   "version": "1.0.0",
   "private": true,
-  "description": "ReviewResolve.co.uk — Google review removal for UK businesses",
   "scripts": {
     "preview": "node server.cjs",
     "blog": "node tools/build-blog.cjs",

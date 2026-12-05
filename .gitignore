@@ -1,4 +1,7 @@
 dist/
+/README.md
+/_planning/
+/preview/
 .release-*/
 node_modules/
 .DS_Store

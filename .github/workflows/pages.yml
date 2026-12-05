@@ -1,4 +1,4 @@
-name: Publish ReviewResolve
+name: Publish site
 
 on:
   push:
